@@ -1,0 +1,125 @@
+{
+  "provider": "xai-grok",
+  "display_name": "xAI Grok",
+  "tier_order": [
+    "free",
+    "paid",
+    "business",
+    "api"
+  ],
+  "regional_note": "The Europe Privacy Policy Addendum and the Europe Specific Terms (a section of the Consumer Terms) apply only to users in the EEA, UK and Switzerland.",
+  "tiers": {
+    "free": {
+      "label": "Free",
+      "short": "Free",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Consumer",
+          "url": "https://x.ai/legal/terms-of-service",
+          "doc_id": "consumer-tos",
+          "why": "Applies to \"Grok, Grokipedia, and SpaceXSI’s other services for individuals\". Its \"Paid Accounts\" section covers paid subscriptions, and its \"Europe Specific Terms\" section covers residents of the EEA, UK and Switzerland."
+        },
+        {
+          "name": "SpaceXSI Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy",
+          "doc_id": "privacy-policy",
+          "why": "Covers \"the Grok mobile app (iOS or Android) or the Grok.com website\" and states it \"does not apply to data that we process on behalf of customers of our business offerings, such as the SpaceXSI API\"."
+        },
+        {
+          "name": "Europe Privacy Policy Addendum",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "doc_id": "europe-privacy-addendum",
+          "why": "Applies only to users in the EEA, UK and Switzerland: \"If you are in Europe, this Europe Privacy Policy Addendum is a continuation of the main Privacy Policy\"."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "Checked: the consumer documents draw no data-use distinction between free and paid use. The Consumer Terms add that logged-out use grants \"full rights to use any data you provide to or obtain from our Service for product development and model training purposes\"."
+      ]
+    },
+    "paid": {
+      "label": "Paid personal (SuperGrok)",
+      "short": "SuperGrok",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Consumer",
+          "url": "https://x.ai/legal/terms-of-service",
+          "doc_id": "consumer-tos",
+          "why": "Applies to \"Grok, Grokipedia, and SpaceXSI’s other services for individuals\". Its \"Paid Accounts\" section covers paid subscriptions, and its \"Europe Specific Terms\" section covers residents of the EEA, UK and Switzerland."
+        },
+        {
+          "name": "SpaceXSI Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy",
+          "doc_id": "privacy-policy",
+          "why": "Covers \"the Grok mobile app (iOS or Android) or the Grok.com website\" and states it \"does not apply to data that we process on behalf of customers of our business offerings, such as the SpaceXSI API\"."
+        },
+        {
+          "name": "Europe Privacy Policy Addendum",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "doc_id": "europe-privacy-addendum",
+          "why": "Applies only to users in the EEA, UK and Switzerland: \"If you are in Europe, this Europe Privacy Policy Addendum is a continuation of the main Privacy Policy\"."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "Checked separately for this tier: the Consumer Terms' \"Paid Accounts\" section covers billing, renewal and cancellation only. The Terms refer to separate \"Bundled Subscription Terms\" for bundled plans, which have not been reviewed."
+      ]
+    },
+    "business": {
+      "label": "Business (Grok Enterprise)",
+      "short": "Business",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Enterprise",
+          "url": "https://x.ai/legal/terms-of-service-enterprise",
+          "doc_id": "enterprise-tos",
+          "why": "\"These terms are for enterprise (business) users of the SpaceXSI API and related SpaceXSI Services (including Grok)\". The Consumer Terms state that an organisation's \"Grok Enterprise subscription\" is governed by the Enterprise Terms of Service."
+        },
+        {
+          "name": "SpaceXSI Data Processing Addendum",
+          "url": "https://x.ai/legal/data-processing-addendum",
+          "doc_id": "dpa",
+          "why": "\"incorporated into and forms a part of the Terms of Service - Enterprise\"; applies to Personal Data provided \"through our API or other business services\" and controls where it conflicts with the Enterprise Terms."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "The Enterprise Terms and DPA apply to both business use of Grok and the API. They describe Zero Data Retention only as \"ZDR-Enabled APIs\", and the DPA states \"Customer agrees that it will process Personal Data through the Services only using SpaceXSI’s ZDR-Enabled API\". The documents do not say how this applies to business use of the Grok app.",
+        "The Consumer Terms state that where an account is linked to an organisation's Grok Enterprise subscription, \"the organization’s administrator may access, monitor and control your account in accordance with SpaceXSI’s Enterprise Terms of Service\"."
+      ]
+    },
+    "api": {
+      "label": "API",
+      "short": "API",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Enterprise",
+          "url": "https://x.ai/legal/terms-of-service-enterprise",
+          "doc_id": "enterprise-tos",
+          "why": "The Consumer Terms state: \"Our Enterprise Terms of Service govern the use of our Services for developers and businesses, including SpaceXSI APIs and PromptIDE.\" The Enterprise Terms grant the right to \"use SpaceXSI’s application programming interfaces (“APIs”) to develop integrations\"."
+        },
+        {
+          "name": "SpaceXSI Data Processing Addendum",
+          "url": "https://x.ai/legal/data-processing-addendum",
+          "doc_id": "dpa",
+          "why": "\"incorporated into and forms a part of the Terms of Service - Enterprise\"; applies to Personal Data provided \"through our API or other business services\" and controls where it conflicts with the Enterprise Terms."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "Zero Data Retention is described as \"ZDR-Enabled APIs\"; the DPA requires Personal Data to be processed only through the ZDR-Enabled API."
+      ]
+    }
+  },
+  "known_gaps": [
+    "Grok on X is out of scope. The Privacy Policy states that use of \"Grok on the X platform, is governed by the X Privacy Policy and X Terms\".",
+    "Bundled Subscription Terms (referred to in the Consumer Terms for bundled plans) have not been reviewed.",
+    "The Acceptable Use Policy and Cookie Policy are referred to but not reviewed, since they don't govern the eight dimensions.",
+    "The documents point to Consumer FAQs, Enterprise FAQs and the Help Center for training details. These are help articles, so they are not used as sources.",
+    "Neither the Privacy Policy (which excludes data processed \"on behalf of customers of our business offerings\") nor the DPA (which covers Personal Data provided \"as User Content\") says which document governs data about business users themselves, such as account and billing data."
+  ],
+  "watch_for": [
+    "The Enterprise Terms list previous versions (May 12, 2026; April 10, 2026; earlier). They can be filed through the inbox as history.",
+    "The company name changed again in October 2026 (SpaceXAI LLC → SpaceX Super Intelligence LLC); watch for further changes that follow from it."
+  ]
+}

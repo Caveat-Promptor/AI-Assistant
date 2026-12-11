@@ -1,0 +1,289 @@
+{
+  "provider": "instinct",
+  "display_name": "Instinct",
+  "tiers": {
+    "free": {
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Generally, yes, the terms permit using Materials, including Inputs, to train AI models, with an opt-out that leaves out safety-flagged material.",
+          "detail": "The terms state Materials may be used to develop, provide, maintain and improve Instinct and other products and services, including training AI models. The user can opt out going forward at app.instinct.com/settings, but Materials flagged for safety review may still be used for training, and models already trained on the Materials may still be used. The terms state that Materials added to the \"Vault\" are used only to provide Instinct to the user and not to train AI models.",
+          "quote": "Inputs and Outputs are collectively referred to in these Terms as \"Materials\".\nYou agree that we may use Materials to develop, provide, maintain, and improve Instinct and our other products and services, including training AI models, and for any purpose specified in our Privacy Policy, subject to your opt out rights and the restrictions on our use of Vault materials as outlined below. For Materials that you add to our feature of Instinct known as the \"Vault\", we will only use such Materials to provide Instinct to you and will not use such Materials to train AI models.\nIf you do not want us to use your Materials to train AI models, you may opt out, on a going-forward basis, by visiting app.instinct.com/settings. Even if you opt out, we may still use your Materials for AI model training when your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research. We may still use AI models previously trained, fine-tuned, or improved on your Materials prior to your opting out.",
+          "clause_ref": "3. Using Instinct: Materials",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Generally, yes, the training permission covers Materials, which the terms define as Inputs and Outputs.",
+          "detail": "The terms define Output as responses, data, instructions and other materials Instinct generates from Input, and Materials as Inputs and Outputs together. Materials may be used for training AI models, subject to the opt-out at app.instinct.com/settings and the Vault restriction.",
+          "quote": "Instinct will use artificial intelligence and machine learning (“AI”) tools and functionalities to generate responses, data, instructions, and other materials based on your Input (\"Output\")\nInputs and Outputs are collectively referred to in these Terms as \"Materials\".\nYou agree that we may use Materials to develop, provide, maintain, and improve Instinct and our other products and services, including training AI models\nsubject to your opt out rights and the restrictions on our use of Vault materials as outlined below\nyou may opt out, on a going-forward basis, by visiting app.instinct.com/settings.",
+          "clause_ref": "3. Using Instinct: Inputs, outputs, and actions; Materials",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "No period stated; data from Connected Services other than Google Workspace is kept after they are disconnected.",
+          "detail": "The terms state that after a Connected Service other than Google Workspace is disconnected, data previously collected from it is retained, including in the conversation history. After Google Workspace is disconnected, its data is no longer retained or used, except as law requires; no duration is given for other data.",
+          "quote": "For other Connected Services, we retain data that we previously collected from that Connected Service, including information previously included in your conversation history with Instinct.\nif you disconnect our access to your Google Workspace account, we will no longer retain or use data collected from that account, except to the extent and for as long as required by applicable law or regulation.",
+          "clause_ref": "3. Using Instinct: Third party services and materials",
+          "retrieved_at": "2026-12-11",
+          "category": "stated",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Generally, yes, for a disconnected Google Workspace account; for account deletion the terms only reserve a right to delete Materials.",
+          "detail": "The terms state that data from a disconnected Google Workspace account is no longer retained or used, except to the extent and for as long as law requires. On account cancellation or deletion the terms reserve the right to delete Materials, except where retention is required or permitted by law, and disclaim responsibility for failure to delete or for deletion; the user can request deletion of their data at privacy@instinct.com.",
+          "quote": "In the event of Account cancellation or deletion for any reason, we reserve the right to delete your Materials except where we are required or permitted to retain your Materials under applicable law. We shall not be responsible for the failure to delete or deletion of your Materials.\nif you disconnect our access to your Google Workspace account, we will no longer retain or use data collected from that account, except to the extent and for as long as required by applicable law or regulation.\ncan request that we delete your data by submitting a request to privacy@instinct.com.",
+          "clause_ref": "10. Termination of license and your account; 3. Third party services and materials",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_conditional",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Generally, yes, the terms authorize sharing relevant information, including a payment method, with Third Party Services when Instinct acts there.",
+          "detail": "The user authorizes Instinct to access, copy, collect and index data from Third Party Services, exchange data with them and take Actions there, including sharing relevant information and a payment method for a purchase. Third party large language models are among the Third Party Materials used to provide Instinct, and de-identified or aggregated Usage Data may be used or disclosed for any lawful purpose. Data from a connected Google Workspace account is not to be transferred, sold or used for serving ads.",
+          "quote": "You hereby authorize Instinct to access and interact with Third Party Services on your behalf, including to access, copy, collect, and index data from Third Party Services, exchange data with Third Party Services, and take Actions on Third Party Services.\nyou authorize Instinct to share your relevant information with the Third Party Service or their payment provider, including your payment method in connection with any purchase\nThird Party Materials include third party software, such as third party large language models, that are incorporated into or otherwise used to provide Instinct.\nWe may use or disclose Usage Data in de-identified or aggregated forms for any lawful purpose\nWith respect to data collected from your Google Workspace account that you have connected to Instinct, we will not transfer, sell or use such data for serving ads, including retargeting, personalized, or interest-based advertising.",
+          "clause_ref": "3. Third party services and materials; Actions and user oversight; 7. Usage data",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Generally, yes, the terms claim no ownership in Materials, which include Output, but give no assurance that copyright vests in Output.",
+          "detail": "The terms state no ownership is claimed in the user's Materials, while Instinct and the technologies used to generate Outputs remain owned by the provider, its affiliates or licensors. They make no representation that copyright or other intellectual property rights will vest in any Output, and other users may create similar or identical output.",
+          "quote": "We do not claim any ownership in your Materials; provided that, for clarity, we, our affiliates, or our respective licensors own and will continue to own Instinct and all technologies that were used to generate Outputs or take Actions. We make no representation or warranty to you that any copyright or other intellectual property rights will vest in any Output. Other users may create and use their own output that is similar to or the same as your Output",
+          "clause_ref": "3. Using Instinct: Materials",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_conditional",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Instinct Terms of Service",
+          "source_url": "https://instinct.com/terms",
+          "answer": "Generally, yes, the terms name a training opt-out, the Vault, disconnecting Connected Services and requesting deletion.",
+          "detail": "The named controls are: opting out of training at app.instinct.com/settings; the Vault, whose Materials are not used for training; disconnecting a Connected Service at app.instinct.com/workspace; requesting deletion at privacy@instinct.com; removing Instinct from a group chat; managing Push Message preferences; and opting out of the arbitration provisions by notice to notices@instinct.com within 30 days. The terms also place on the user responsibility for configuring safeguards on Actions using available settings.",
+          "quote": "you may opt out, on a going-forward basis, by visiting app.instinct.com/settings.\nFor Materials that you add to our feature of Instinct known as the \"Vault\", we will only use such Materials to provide Instinct to you and will not use such Materials to train AI models.\nYou can disconnect a Connected Service by visiting app.instinct.com/workspace, and can request that we delete your data by submitting a request to privacy@instinct.com.\nYou may remove Instinct from the group chat at any time to opt out of its continued participation.\nYou may manage your preferences for Push Messages through Instinct or your mobile device's operating system.\nYou have the right to opt out and not be bound by the arbitration provisions set forth in these Terms by sending written notice of your decision to opt out to notices@instinct.com.\nyou remain responsible for configuring any additional safeguards or restrictions on Actions using available settings\nThe notice must be sent to us within thirty (30) days of your first registering to use Instinct or of the effective date of any updates to these arbitration terms\nIf you are a Consumer in the EU or UK, Section 9 does not apply to you.",
+          "clause_ref": "3. Using Instinct; 6. Mobile access; 9. Opt out",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Generally, yes, the policy lists training AI models among the uses of personal information, with an opt-out that leaves out safety-flagged information.",
+          "detail": "The policy lists training and improving the AI models that power its products among its purposes, subject to an opt-out at app.instinct.com/settings that applies going forward and only to model training. Information flagged for safety review may still be used for training and models already trained may still be used; the policy states that Vault information and information received directly from Google Workspace are not used to train AI models.",
+          "quote": "To train and improve the AI models that power our products and services, subject to your ability to opt out of this training as described in the “Opt out of model training” section below;\nIf you do not want us to use your information to train AI models, you can opt out by visiting app.instinct.com/settings. Even if you opt out, we may still use your information for AI model training when that information is flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research. This opt out applies on a go-forward basis and applies only to model training and not, for clarity, other types of improvements to the Services. We may still use AI models previously trained, fine-tuned, or improved on your information prior to your opting out.\nFor information that you add to our feature of Instinct known as the \"Vault\", we will only use such information to provide Instinct to you and will not use such information to train AI models.\nWe do not use information received directly from Google Workspace to evaluate, fine-tune, train, or improve AI models",
+          "clause_ref": "How we use your personal information; Opt out of model training",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "As long as reasonably necessary; account deletion may take up to 90 days, with longer retention in some cases.",
+          "detail": "The policy states information is kept as long as reasonably necessary for its stated purposes. After an account deletion request, deleting associated personal information may take up to 90 days; information may be kept longer where law requires or permits, for example for bans, legal holds and payment records, and de-identified information disassociated from the account may be retained.",
+          "quote": "We retain your information for as long as is reasonably necessary for the purposes specified in this Privacy Policy.\nIf you request that we delete your account, it may take up to 90 days to delete the personal information associated with your account, unless we need to retain it for longer as described below. Information that has already been de-identified and disassociated from your account, including where you have allowed us to use your content to improve our models, may also be retained.\nIn some cases, we need to retain personal information for longer even after you delete your account, as required or permitted under applicable law\nIf specific content, or your account, is banned because of violations of our Terms of Service, we may retain that data to protect our services from fraud, abuse, or other violations of our policies.\nIf we are legally required to retain your data (for instance, we receive a lawful subpoena), then we may retain it for the duration of the relevant legal or regulatory obligation.\nWe may retain payment-related and transaction-related information to meet our accounting, dispute resolution, and regulatory compliance purposes.",
+          "clause_ref": "Data retention",
+          "retrieved_at": "2026-12-11",
+          "category": "stated",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Generally, yes, the policy states account deletion may take up to 90 days, but de-identified data, including content used for models, may be kept.",
+          "detail": "The policy states personal information associated with a deleted account may take up to 90 days to delete, unless it must be kept longer, and that de-identified information disassociated from the account, including content the user allowed to be used to improve models, may be retained. It states that device contacts are deleted from the servers when access is turned off, that Google Workspace data is no longer retained once disconnected except as law requires, and that data from other disconnected Connected Services is retained, including in the conversation history.",
+          "quote": "If you request that we delete your account, it may take up to 90 days to delete the personal information associated with your account, unless we need to retain it for longer as described below. Information that has already been de-identified and disassociated from your account, including where you have allowed us to use your content to improve our models, may also be retained.\nif you disconnect the app’s ability to access device contacts or turn off the app’s access to contacts in your device settings, we stop syncing your contacts and delete the copy of your device contacts stored on our servers.\nFor other Connected Services (other than device contacts, as described in the “Data retention” section), we retain data that we previously collected from that Connected Service, including information previously included in your conversation history with Instinct.\nwe will no longer retain or use data collected from your Google Workspace account if you disconnect our access to that account, except as required by applicable law or regulation.",
+          "clause_ref": "Data retention",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_conditional",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Generally, yes, the policy permits disclosure to service providers, including third party AI model providers, and to third parties when carrying out requests.",
+          "detail": "The named recipients are: vendors and service providers (hosting, payment processing, security, analytics, and third party AI model providers); third parties Instinct interacts with to carry out requests; other Instinct users, depending on settings; third parties at the user's direction; recipients for legal compliance and protection, including professional advisors; affiliates; and parties to a business transaction. Service providers and affiliates are required to protect the information with an equivalent level of protection, and raw or derived Workspace or Photos API data is not to be disclosed to third party AI services for model training or secondary purposes.",
+          "quote": "We disclose your information to vendors and other service providers who help us provide the Services, including for system administration, third party hosting, payment processing, security, and analytics purposes. Depending on the Services and features you use, this also includes third party AI model providers who help operate the technology that powers our Services.\nTo help you complete everyday tasks, Instinct may interact with third parties on your behalf, including to carry out tasks you request or otherwise take actions to accomplish the goals and instructions you provide.\nDepending on your settings and how you use Instinct, we may allow other Instinct users to see that you use Instinct or connect with you through features designed to help users discover and interact with one another.\nWe also disclose information to third parties at your request or when you direct us to do so\nWe may disclose your information where necessary to comply with applicable law or legal process\nWe disclose your information to our affiliates or others within our corporate group\nWe may disclose or transfer your information in connection with, or in anticipation of, a business transaction\nWe require our service providers (including third party AI model providers that act on our behalf) and affiliates to protect the personal information they receive from us with an equivalent level of protection as described in this Privacy Policy.\nThis may also involve disclosing your information to professional advisors\nwe do not disclose raw or derived Workspace or Photos API user data to third party AI services, including third party AI model providers, for model training or secondary purposes.",
+          "clause_ref": "How we disclose your information",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Instinct Privacy Policy",
+          "source_url": "https://instinct.com/privacy-policy",
+          "answer": "Generally, yes, the policy names a training opt-out, contact-discovery settings, Connector controls and a list of rights.",
+          "detail": "The named controls are: opting out of model training at app.instinct.com/settings; Settings > Privacy > Who can find me by number; stopping device-contact sharing at Settings > Connectors or in device settings; disconnecting Connected Services at Settings > Connectors or app.instinct.com/workspace; revoking Google Workspace access and requesting deletion of information collected via the Google Workspace API by asking Instinct; disconnecting device calendars; deleting the account; and blocking or deleting cookies. Depending on where the user lives, the rights named are access, deletion, correction, portability, restriction, objection, opting out of marketing and withdrawing consent, exercised at privacy@instinct.com, with authorized agents and a complaint to a data protection authority.",
+          "quote": "you can opt out by visiting app.instinct.com/settings.\nYou can control whether other Instinct users can find you by your phone number at Settings > Privacy > Who can find me by number. You can stop sharing your device contacts at any time at Settings > Connectors or by turning off contacts access in your device settings.\nYou can disconnect a Connected Service in our mobile apps at Settings > Connectors or by visiting app.instinct.com/workspace\nYou can choose to revoke our access to your Google Workspace and request deletion of information collected via the Google Workspace API at any time by asking your Instinct\nYou can disconnect your device calendars at any time at Settings > Connectors or in your device settings.\nOur Services allow you to delete your Instinct account.\nIf you so choose, you may block or delete our cookies from your browser\n- Access: You may have the right to request access to the personal information we hold about you.\n- Deletion: You may have the right to request that we delete personal information we hold about you.\n- Correction: You may have the right to request that we correct inaccurate personal information we hold about you.\n- Portability: You may have the right to receive a copy of the personal information we hold about you\n- Restriction of Processing: You may have the right to require us to stop, suspend, or restrict our processing of personal information we hold about you.\n- Objection: You may have the right to object to our processing of your personal information.\n- Opt Out of Marketing: You may opt out of marketing at any time\n- Withdrawal of Consent: When we rely on your consent to process your personal information, you may have the right to withdraw that consent at any time.\nTo make a request described in this section, please email us at privacy@instinct.com.\nYou may designate, in writing, an authorized agent to make requests on your behalf to exercise your rights.\nYou may also have the right to file a complaint with your local data protection authority about how we process your personal information.",
+          "clause_ref": "Privacy rights and choices; Information from third party platforms and services; Data retention; Information we collect automatically",
+          "retrieved_at": "2026-12-11",
+          "category": "permitted_default",
+          "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+        }
+      ],
+      "label": "Free",
+      "short": "Free",
+      "governing_document": [
+        {
+          "name": "Instinct Terms of Service",
+          "url": "https://instinct.com/terms",
+          "doc_id": "terms",
+          "why": "Govern \"your access to and use of Instinct\", defined as the Website and the AI-powered personal assistant. Section 4: \"Instinct is currently available without charge to you.\""
+        },
+        {
+          "name": "Instinct Privacy Policy",
+          "url": "https://instinct.com/privacy-policy",
+          "doc_id": "privacy-policy",
+          "why": "Describes how information is collected, used and disclosed through the website, the mobile applications and the AI-powered personal assistant; the Terms point to it in Section 5."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"Spear Street Technology, Inc.\" (d/b/a Instinct).",
+        "The Terms describe no paid plan. They reserve the right to introduce fees (\"we reserve the right, at any time, to introduce fees for access to or use of Instinct\").",
+        "Business use runs under the same Terms: \"If you are using Instinct on behalf of a company, we hereby permit you to use Instinct solely for that entity’s internal and lawful business purposes.\""
+      ]
+    }
+  },
+  "tier_order": [
+    "free"
+  ],
+  "known_gaps": [
+    "Not reviewed: the Acceptable Use Policy (usage rules) and the SMS/Text Messaging Terms, which the Terms incorporate by reference for text messages.",
+    "Human review is \"Not addressed\": the Terms say calls \"may be recorded and processed for quality assurance\" and refer to material \"flagged for safety review\", but neither document says people read conversations."
+  ],
+  "watch_for": [
+    "Fees may be introduced; a paid plan would need its own column once its terms exist."
+  ],
+  "regional_note": "The Privacy Policy has added sections for the European Economic Area and United Kingdom, the United States and India, and the Terms have an India Addendum. The Terms also state that some sections, including dispute resolution (Section 9), do not apply to Consumers in the EU or UK. The cells use the general sections.",
+  "snapshots": {
+    "https://instinct.com/terms": {
+      "url": "https://instinct.com/terms",
+      "status": "ok",
+      "hash": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/instinct/terms/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Last revised on November 17, 2026",
+      "method": "http",
+      "versions": [
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
+          "path": "archive/instinct/terms/2026-12-11/text.txt",
+          "version_marker": "Last revised on November 17, 2026",
+          "baseline": false
+        }
+      ]
+    },
+    "https://instinct.com/privacy-policy": {
+      "url": "https://instinct.com/privacy-policy",
+      "status": "ok",
+      "hash": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/instinct/privacy-policy/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Last revised on December 1, 2026",
+      "method": "http",
+      "versions": [
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c",
+          "path": "archive/instinct/privacy-policy/2026-12-11/text.txt",
+          "version_marker": "Last revised on December 1, 2026",
+          "baseline": false
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "https://instinct.com/terms": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
+    "https://instinct.com/privacy-policy": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
+  },
+  "retrieved_at": "2026-12-11",
+  "verification_summary": {
+    "checked_at": "2026-12-11",
+    "quotes_checked": 12,
+    "misses": 0,
+    "passed": true
+  }
+}

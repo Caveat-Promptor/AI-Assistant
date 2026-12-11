@@ -1,0 +1,1334 @@
+{
+  "provider": "xai-grok",
+  "display_name": "xAI Grok",
+  "tiers": {
+    "free": {
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms permit using User Content to train models, with a choice when logged in.",
+          "detail": "When logged in, the user can select whether User Content is used to improve products and services and train models. When the Service is used without logging in, where permitted, the user grants full rights to use any data provided for product development and model training. Separately, submitting Inputs grants an irrevocable, perpetual, transferable, sublicensable, royalty-free and worldwide right to use them for any purpose, including improving products and the Service.",
+          "quote": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.\nWhere available, you may access our Service without logging in; when doing so, where permitted, you grant us full rights to use any data you provide to or obtain from our Service for product development and model training purposes.\nyou grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish, upload, download, display in public forums, list information regarding, make derivative works of, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose\n(ii) improve our products and the Service and for our other business purposes",
+          "clause_ref": "4. User Content: Our Use of User Content; Electing whether your User Content is used for product development or model training",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the training choice covers User Content, which the terms define to include Output.",
+          "detail": "The terms define User Content as Input and Output together. When logged in, the user can select whether User Content is used to improve products and services and train models; logged-out use grants full rights to use data provided to or obtained from the Service for model training, where permitted.",
+          "quote": "Collectively, Input and Output are “User Content.”\nWhen logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.\nWhere available, you may access our Service without logging in; when doing so, where permitted, you grant us full rights to use any data you provide to or obtain from our Service for product development and model training purposes.",
+          "clause_ref": "4. User Content: You Own Your User Content; Electing whether your User Content is used for product development or model training",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms permit authorized personnel to review User Content for specific business purposes.",
+          "detail": "The listed purposes include improving product features, investigating security incidents and potential misuse, and complying with legal obligations. Automated systems may also analyze use of the Service and User Content for business, safety and compliance purposes.",
+          "quote": "Automated systems that analyze your use of the Service and User Content may be used for business, safety, and compliance purposes. Our authorized personnel may review how you use the Service and your User Content for specific business purposes, including improving product features, investigating security incidents and potential misuse of our Service, and complying with our legal obligations.",
+          "clause_ref": "4. User Content: Our Use of User Content",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Up to 30 days for Private Chat and content the user asks to delete, except as required by law.",
+          "detail": "The terms state that Private Chat and User Content the user requests to be deleted are queued for deletion, which may take up to 30 days, except as required by law. They also permit deleting an account that has been inactive for more than 120 days.",
+          "quote": "Private Chat and User Content that you request to be deleted will be queued for deletion, which may take up to 30 days, except as required by law.\nWe may terminate or suspend your access to our Service, cancel your subscription or account, or delete your account at any time without notice to you if\nYour account has been inactive for more than 120 days.",
+          "clause_ref": "4. User Content; 9. Termination, Suspension, Discontinuation",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms state requested deletions are queued and may take up to 30 days, except as required by law.",
+          "detail": "The terms state Private Chat and User Content the user requests to be deleted are queued for deletion. The stated period of up to 30 days is subject to an exception where law requires otherwise.",
+          "quote": "Private Chat and User Content that you request to be deleted will be queued for deletion, which may take up to 30 days, except as required by law.",
+          "clause_ref": "4. User Content",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms grant a transferable, sublicensable right to distribute and publish Inputs, and permit sharing derived Usage Data with third parties.",
+          "detail": "The licence on Inputs includes the rights to transmit, distribute, reproduce, publish and display in public forums, for any purpose. Usage Data may be processed to share analytics and other derived Usage Data with third parties. When the user selects a feature that sends User Content to a third-party service, the terms treat this as an instruction to send it out of the Service.",
+          "quote": "you grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish, upload, download, display in public forums, list information regarding, make derivative works of, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose\n(e) to share analytics and other derived Usage Data with third-parties\nIf you select a feature that involves sending your User Content to, or accessing your User Content hosted on, such a third-party service, you are instructing and authorizing SpaceXSI to send your User Content out of the Service.",
+          "clause_ref": "4. User Content: Our Use of User Content; Connecting to Third-Party Services; 6. Usage Data Relating to Our Service",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms state the user retains ownership rights to User Content, which includes Output, as between the user and SpaceXSI.",
+          "detail": "Output here excludes output from Grokipedia, system metadata and logs. The terms add that Outputs may not be unique, that rights to the Output do not extend to others' rights, and that when using Output or SpaceXSI's name, logos, trademarks or other brand elements the user must obtain permission and attribute the Output to the Service.",
+          "quote": "To the extent permitted by applicable law, and as between you and SpaceXSI, you retain your ownership rights to the User Content.\nreceive output from the Service (excluding output from Grokipedia and excluding system metadata and logs) based on the Input (“Output”). Collectively, Input and Output are “User Content.”\nYour rights to the Output do not extend to others’ rights, and you agree that we are not liable for such similarity of Outputs.\nWhen using Output or SpaceXSI’s name, logos, trademarks, or other brand elements, you are required to obtain our permission and attribute your generation of the Output to the Service\nDue to the nature of artificial intelligence, Outputs may not be unique, and different users may receive similar Output from our Service.",
+          "clause_ref": "4. User Content: You Own Your User Content; Similarity of Content",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms name a training choice for logged-in users, Private Chat, deletion requests and several account rights.",
+          "detail": "The named controls are: selecting whether User Content is used to improve products and train models (when logged in); Private Chat; requesting deletion of User Content; closing the account; appealing a suspension or termination via support@x.ai; reporting copyright infringement to copyright@x.ai; for paid subscriptions, cancelling at any time; for parents or guardians, the data controls provided in the Service; for users in Australia, limiting 18+ media in Settings > Data Control, \"Report Issue\", and complaints about report handling or Online Safety Act compliance to support@x.ai. European Consumers can also withdraw from the contract within 14 days, and can object to amended Terms by discontinuing use.",
+          "quote": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.\nPrivate Chat and User Content that you request to be deleted will be queued for deletion\nYou are free to stop using our Service at any time and close your account.\nIf you believe we have suspended or terminated your account in error, you can file an appeal with us by contacting support@x.ai.\nplease report this by contacting our designated copyright agent at copyright@x.ai\nYou can cancel your paid subscription at any time\nParents or guardians who choose to use certain features of the Service to aid in their interactions with their children, including regarding educational, enlightening, or entertaining discussions they have with their children, must make use of the data controls provided in the Service to select the appropriate features for their needs.\nWe use age assurance measures to determine whether users in Australia are under 18.\nWe also allow users to limit their access or exposure to media that may contain 18+ adult content in Settings > Data Control.\nYou can report violative content to SpaceXSI directly from Grok by clicking/tapping the three dots and choosing “Report Issue”.\nIf you would like to submit a complaint about: (a) SpaceXSI’s handling of reports or (b) SpaceXSI’s compliance with the Online Safety Act, you may do so by sending an email to support@x.ai.\nAs a European Consumer, you have the right to close your account and withdraw from this contract within 14 days of entering into the contract.\nIf you do not agree to the amended Terms, you may object and must discontinue your use of the Service.",
+          "clause_ref": "4; 8. Paid Accounts; 9. Termination; 13. Removal of Content; 2. Registration and Access; Regional Specific Terms",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy lists training models among the uses of User Content, except Google Apps content connected through Google OAuth.",
+          "detail": "The policy defines Input as prompts and other content the user provides, and lists developing and improving the Service and conducting research among the uses of User Content, with training models given as an example of that purpose. The policy rules out using Google Apps content from users who connect via Google OAuth for training purposes.",
+          "quote": "You may provide personal information in prompts and other content you input, such as files, images, audio, voice, video, and other material (“Input”).\nHow we may use it: To provide, analyze, and maintain our Service; to provide support and assistance in relation to our Service; to develop and improve our Service and to conduct research\nTo develop and improve our Service and to conduct research: For example to develop new product features, to train our models\nSpaceXSI shall not use any Google Apps content for any of its internal AI or other training purposes (such as training its machine learning models)",
+          "clause_ref": "2. Personal information we collect: User Content; 3. How we may use personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy's User Content includes Output, and training models is listed among its uses.",
+          "detail": "The policy defines User Content as Input together with Output, including responses Grok generates. It lists developing and improving the Service and conducting research among the uses of User Content, with training models given as an example.",
+          "quote": "Outputs of the Service (“Output”), including responses Grok generates, are based on your Input (together, \"User Content\").\nTo develop and improve our Service and to conduct research: For example to develop new product features, to train our models\nHow we may use it: To provide, analyze, and maintain our Service; to provide support and assistance in relation to our Service; to develop and improve our Service and to conduct research",
+          "clause_ref": "2. User Content; 3. How we may use personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Within 30 days for deleted conversations, deleted accounts and Private Chat; otherwise as long as there is an ongoing legitimate business need.",
+          "detail": "The policy states that deleted conversations, deleted accounts and Private Chat conversations are deleted within 30 days unless they need to be kept longer for legal, compliance or safety purposes. The policy permits keeping other personal information where there is an ongoing legitimate business need, and longer for legal reasons such as court orders or ongoing legal claims.",
+          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nif we receive a court order, we would retain your information for longer than our usual retention periods\nwe would retain your information if there was an ongoing legal claim and the information was relevant to the claim",
+          "clause_ref": "5. Retention of personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy states deleted conversations and accounts are deleted within 30 days unless needed for legal, compliance or safety purposes.",
+          "detail": "The policy states that if the user deletes conversations or the account, the data is deleted within 30 days, with an exception for legal, compliance or safety purposes. Personal information may be exempt from requests, for example to comply with legal obligations or for legal claims, and de-identified or pseudoanonymized information may be kept and used.",
+          "quote": "if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nWe will maintain and use pseudoanonymized or de-identified information in pseudoanonymized or de-identified form\nPlease note, however, that your personal information may be exempt from such requests in certain circumstances, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.",
+          "clause_ref": "5. Retention; 3. How we may use personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy permits disclosure to service providers, related companies, in business transfers, for legal purposes and to third parties the user interacts with.",
+          "detail": "The named recipients are: contracted service providers (hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services); other companies in connection with a merger, financing, acquisition, bankruptcy or similar transaction; recipients for legal purposes; related companies; and third parties the user interacts with or shares with, such as through the X platform. Information shared with third parties is governed by their own terms and policies.",
+          "quote": "To our contracted service providers: To assist in providing the Service to you or performing business operations, we provide your personal information to service providers including providers of hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services\nIn connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company.\nTo our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.\nTo third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party’s terms and policies.\nFor legal purposes: To (i) comply with laws or to respond to lawful requests and legal process",
+          "clause_ref": "4. How we may disclose personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy names access, correction, deletion and other rights, depending on where the user is located.",
+          "detail": "The named rights are: access, correct, update or delete personal information; a correction request where Output contains inaccurate personal information; withdrawing consent; requests through an Authorized Agent; freedom from discrimination; and appealing a decision on a rights request. The policy also names deleting conversations or the account, Private Chat (conversations deleted within 30 days), consent before precise location is collected, and exercising some rights in the Service, others through https://x.ai/privacy-portal/.",
+          "quote": "Depending on where you are located and subject to applicable legal exceptions, you may have certain rights in relation to your personal information.\nYou may have the right to request to access, correct, update or delete your personal information, subject to certain applicable legal exceptions.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nthen you can withdraw your consent at any time.\nThe right to submit certain privacy requests through an Authorized Agent.\nThe right to be free from discrimination for exercising the rights afforded to you under applicable privacy laws.\nThe right to appeal a decision we make about your rights request.\nif you choose to delete any or all of your conversations or if you choose to delete your account\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days\nWe obtain your consent prior to collecting precise location information.\nSome of these rights may be exercised in the SpaceXSI Service but for others you will need to submit a request at https://x.ai/privacy-portal/",
+          "clause_ref": "9. Privacy rights and choices; 5. Retention; 2. Location data",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum lists User Content among the data processed to train and improve models, with an objection setting.",
+          "detail": "The addendum names the purpose \"To train and improve our models\" and lists publicly available data, User Content, X public posts for over-18s and Feedback Data for it, on the basis of legitimate interests. It states the user can object to use of their information to train models in their settings.",
+          "quote": "To train and improve our models\nWe process Publicly available data, User Content, X Public posts for over 18 year olds and Feedback Data\nThis is necessary for our legitimate interests in improving the accuracy and performance of our models used to power the Services and to train more advanced models\nPlease note you can object to our use of your information to train our models in your settings.",
+          "clause_ref": "13.2 Legal basis; 13.4 Your rights",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum names a right to request deletion, with exemptions such as legal obligations or legal claims.",
+          "detail": "The addendum lists requesting deletion of personal information among the user's rights. It states personal information may sometimes be exempt from such requests, for example to comply with legal obligations or to establish, exercise or defend legal claims.",
+          "quote": "You may access, correct, update, or request deletion of your personal information.\nSometimes your personal information may be exempt from such requests, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.",
+          "clause_ref": "13.4 Your rights",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum names sharing parts of Input Data with Brave Software and use of listed service providers and payment processors.",
+          "detail": "The addendum states parts of Input Data are shared with Brave Software, Inc. to include Brave's search results. It names Google Payments, Apple Pay and Stripe for payment processing, and service providers listed on the subprocessor page. It states all personal information is processed in the United States.",
+          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.\nWe have Google Payments, Apple Pay and Stripe conduct payment processing services\nWe use service providers that may be involved in processing personal information as listed on our subprocessor page.\nWe process all of your personal information in the United States, where we maintain our primary data centers.",
+          "clause_ref": "13.3 Our service providers",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum names European data rights, including objecting to model training in settings.",
+          "detail": "The named rights are: access, correct, update or request deletion; a correction request where Output contains inaccurate personal information; objecting to processing based on legitimate interests; restriction; portability; objecting to training in settings; opting out of marketing and of profiling for direct marketing; withdrawing consent; complaining to a supervisory authority; and, in France, instructions to keep, destroy or disclose personal information after death. Some rights may be exercised through a SpaceXSI account, and others through https://x.ai/privacy-portal/.",
+          "quote": "You may access, correct, update, or request deletion of your personal information.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nYou can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information\nPlease note you can object to our use of your information to train our models in your settings.\nYou have the right to opt-out of any marketing communications we may send at any time and to opt-out of profiling for purposes of direct marketing.\nthen you can withdraw your consent at any time.\nYou have the right to complain to a supervisory authority about our collection and use of your personal information.\nIn France, you can choose to ask us to keep or destroy your personal information, after your death, to a nominated third party.\ncan be exercised by contacting us at https://x.ai/privacy-portal/\nYou may also be able to ask us to disclose your personal information, after your death, to a specified recipient.\nIf you have a SpaceXSI account to access the Service, some of these rights may be exercised through your account.",
+          "clause_ref": "13.4 Your rights",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "label": "Free",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Consumer",
+          "url": "https://x.ai/legal/terms-of-service",
+          "doc_id": "consumer-tos",
+          "why": "Applies to \"Grok, Grokipedia, and SpaceXSI’s other services for individuals\". Its \"Paid Accounts\" section covers paid subscriptions, and its \"Europe Specific Terms\" section covers residents of the EEA, UK and Switzerland."
+        },
+        {
+          "name": "SpaceXSI Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy",
+          "doc_id": "privacy-policy",
+          "why": "Covers \"the Grok mobile app (iOS or Android) or the Grok.com website\" and states it \"does not apply to data that we process on behalf of customers of our business offerings, such as the SpaceXSI API\"."
+        },
+        {
+          "name": "Europe Privacy Policy Addendum",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "doc_id": "europe-privacy-addendum",
+          "why": "Applies only to users in the EEA, UK and Switzerland: \"If you are in Europe, this Europe Privacy Policy Addendum is a continuation of the main Privacy Policy\"."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "Checked: the consumer documents draw no data-use distinction between free and paid use. The Consumer Terms add that logged-out use grants \"full rights to use any data you provide to or obtain from our Service for product development and model training purposes\"."
+      ],
+      "short": "Free"
+    },
+    "paid": {
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms permit using User Content to train models, with a choice when logged in.",
+          "detail": "When logged in, the user can select whether User Content is used to improve products and services and train models. When the Service is used without logging in, where permitted, the user grants full rights to use any data provided for product development and model training. Separately, submitting Inputs grants an irrevocable, perpetual, transferable, sublicensable, royalty-free and worldwide right to use them for any purpose, including improving products and the Service.",
+          "quote": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.\nWhere available, you may access our Service without logging in; when doing so, where permitted, you grant us full rights to use any data you provide to or obtain from our Service for product development and model training purposes.\nyou grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish, upload, download, display in public forums, list information regarding, make derivative works of, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose\n(ii) improve our products and the Service and for our other business purposes",
+          "clause_ref": "4. User Content: Our Use of User Content; Electing whether your User Content is used for product development or model training",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the training choice covers User Content, which the terms define to include Output.",
+          "detail": "The terms define User Content as Input and Output together. When logged in, the user can select whether User Content is used to improve products and services and train models; logged-out use grants full rights to use data provided to or obtained from the Service for model training, where permitted.",
+          "quote": "Collectively, Input and Output are “User Content.”\nWhen logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.\nWhere available, you may access our Service without logging in; when doing so, where permitted, you grant us full rights to use any data you provide to or obtain from our Service for product development and model training purposes.",
+          "clause_ref": "4. User Content: You Own Your User Content; Electing whether your User Content is used for product development or model training",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms permit authorized personnel to review User Content for specific business purposes.",
+          "detail": "The listed purposes include improving product features, investigating security incidents and potential misuse, and complying with legal obligations. Automated systems may also analyze use of the Service and User Content for business, safety and compliance purposes.",
+          "quote": "Automated systems that analyze your use of the Service and User Content may be used for business, safety, and compliance purposes. Our authorized personnel may review how you use the Service and your User Content for specific business purposes, including improving product features, investigating security incidents and potential misuse of our Service, and complying with our legal obligations.",
+          "clause_ref": "4. User Content: Our Use of User Content",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Up to 30 days for Private Chat and content the user asks to delete, except as required by law.",
+          "detail": "The terms state that Private Chat and User Content the user requests to be deleted are queued for deletion, which may take up to 30 days, except as required by law. They also permit deleting an account that has been inactive for more than 120 days.",
+          "quote": "Private Chat and User Content that you request to be deleted will be queued for deletion, which may take up to 30 days, except as required by law.\nWe may terminate or suspend your access to our Service, cancel your subscription or account, or delete your account at any time without notice to you if\nYour account has been inactive for more than 120 days.",
+          "clause_ref": "4. User Content; 9. Termination, Suspension, Discontinuation",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms state requested deletions are queued and may take up to 30 days, except as required by law.",
+          "detail": "The terms state Private Chat and User Content the user requests to be deleted are queued for deletion. The stated period of up to 30 days is subject to an exception where law requires otherwise.",
+          "quote": "Private Chat and User Content that you request to be deleted will be queued for deletion, which may take up to 30 days, except as required by law.",
+          "clause_ref": "4. User Content",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms grant a transferable, sublicensable right to distribute and publish Inputs, and permit sharing derived Usage Data with third parties.",
+          "detail": "The licence on Inputs includes the rights to transmit, distribute, reproduce, publish and display in public forums, for any purpose. Usage Data may be processed to share analytics and other derived Usage Data with third parties. When the user selects a feature that sends User Content to a third-party service, the terms treat this as an instruction to send it out of the Service.",
+          "quote": "you grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish, upload, download, display in public forums, list information regarding, make derivative works of, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose\n(e) to share analytics and other derived Usage Data with third-parties\nIf you select a feature that involves sending your User Content to, or accessing your User Content hosted on, such a third-party service, you are instructing and authorizing SpaceXSI to send your User Content out of the Service.",
+          "clause_ref": "4. User Content: Our Use of User Content; Connecting to Third-Party Services; 6. Usage Data Relating to Our Service",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms state the user retains ownership rights to User Content, which includes Output, as between the user and SpaceXSI.",
+          "detail": "Output here excludes output from Grokipedia, system metadata and logs. The terms add that Outputs may not be unique, that rights to the Output do not extend to others' rights, and that when using Output or SpaceXSI's name, logos, trademarks or other brand elements the user must obtain permission and attribute the Output to the Service.",
+          "quote": "To the extent permitted by applicable law, and as between you and SpaceXSI, you retain your ownership rights to the User Content.\nreceive output from the Service (excluding output from Grokipedia and excluding system metadata and logs) based on the Input (“Output”). Collectively, Input and Output are “User Content.”\nYour rights to the Output do not extend to others’ rights, and you agree that we are not liable for such similarity of Outputs.\nWhen using Output or SpaceXSI’s name, logos, trademarks, or other brand elements, you are required to obtain our permission and attribute your generation of the Output to the Service\nDue to the nature of artificial intelligence, Outputs may not be unique, and different users may receive similar Output from our Service.",
+          "clause_ref": "4. User Content: You Own Your User Content; Similarity of Content",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Terms of Service - Consumer",
+          "source_url": "https://x.ai/legal/terms-of-service",
+          "answer": "Generally, yes, the terms name a training choice for logged-in users, Private Chat, deletion requests and several account rights.",
+          "detail": "The named controls are: selecting whether User Content is used to improve products and train models (when logged in); Private Chat; requesting deletion of User Content; closing the account; appealing a suspension or termination via support@x.ai; reporting copyright infringement to copyright@x.ai; for paid subscriptions, cancelling at any time; for parents or guardians, the data controls provided in the Service; for users in Australia, limiting 18+ media in Settings > Data Control, \"Report Issue\", and complaints about report handling or Online Safety Act compliance to support@x.ai. European Consumers can also withdraw from the contract within 14 days, and can object to amended Terms by discontinuing use.",
+          "quote": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.\nPrivate Chat and User Content that you request to be deleted will be queued for deletion\nYou are free to stop using our Service at any time and close your account.\nIf you believe we have suspended or terminated your account in error, you can file an appeal with us by contacting support@x.ai.\nplease report this by contacting our designated copyright agent at copyright@x.ai\nYou can cancel your paid subscription at any time\nParents or guardians who choose to use certain features of the Service to aid in their interactions with their children, including regarding educational, enlightening, or entertaining discussions they have with their children, must make use of the data controls provided in the Service to select the appropriate features for their needs.\nWe use age assurance measures to determine whether users in Australia are under 18.\nWe also allow users to limit their access or exposure to media that may contain 18+ adult content in Settings > Data Control.\nYou can report violative content to SpaceXSI directly from Grok by clicking/tapping the three dots and choosing “Report Issue”.\nIf you would like to submit a complaint about: (a) SpaceXSI’s handling of reports or (b) SpaceXSI’s compliance with the Online Safety Act, you may do so by sending an email to support@x.ai.\nAs a European Consumer, you have the right to close your account and withdraw from this contract within 14 days of entering into the contract.\nIf you do not agree to the amended Terms, you may object and must discontinue your use of the Service.",
+          "clause_ref": "4; 8. Paid Accounts; 9. Termination; 13. Removal of Content; 2. Registration and Access; Regional Specific Terms",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy lists training models among the uses of User Content, except Google Apps content connected through Google OAuth.",
+          "detail": "The policy defines Input as prompts and other content the user provides, and lists developing and improving the Service and conducting research among the uses of User Content, with training models given as an example of that purpose. The policy rules out using Google Apps content from users who connect via Google OAuth for training purposes.",
+          "quote": "You may provide personal information in prompts and other content you input, such as files, images, audio, voice, video, and other material (“Input”).\nHow we may use it: To provide, analyze, and maintain our Service; to provide support and assistance in relation to our Service; to develop and improve our Service and to conduct research\nTo develop and improve our Service and to conduct research: For example to develop new product features, to train our models\nSpaceXSI shall not use any Google Apps content for any of its internal AI or other training purposes (such as training its machine learning models)",
+          "clause_ref": "2. Personal information we collect: User Content; 3. How we may use personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy's User Content includes Output, and training models is listed among its uses.",
+          "detail": "The policy defines User Content as Input together with Output, including responses Grok generates. It lists developing and improving the Service and conducting research among the uses of User Content, with training models given as an example.",
+          "quote": "Outputs of the Service (“Output”), including responses Grok generates, are based on your Input (together, \"User Content\").\nTo develop and improve our Service and to conduct research: For example to develop new product features, to train our models\nHow we may use it: To provide, analyze, and maintain our Service; to provide support and assistance in relation to our Service; to develop and improve our Service and to conduct research",
+          "clause_ref": "2. User Content; 3. How we may use personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Within 30 days for deleted conversations, deleted accounts and Private Chat; otherwise as long as there is an ongoing legitimate business need.",
+          "detail": "The policy states that deleted conversations, deleted accounts and Private Chat conversations are deleted within 30 days unless they need to be kept longer for legal, compliance or safety purposes. The policy permits keeping other personal information where there is an ongoing legitimate business need, and longer for legal reasons such as court orders or ongoing legal claims.",
+          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nif we receive a court order, we would retain your information for longer than our usual retention periods\nwe would retain your information if there was an ongoing legal claim and the information was relevant to the claim",
+          "clause_ref": "5. Retention of personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy states deleted conversations and accounts are deleted within 30 days unless needed for legal, compliance or safety purposes.",
+          "detail": "The policy states that if the user deletes conversations or the account, the data is deleted within 30 days, with an exception for legal, compliance or safety purposes. Personal information may be exempt from requests, for example to comply with legal obligations or for legal claims, and de-identified or pseudoanonymized information may be kept and used.",
+          "quote": "if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nWe will maintain and use pseudoanonymized or de-identified information in pseudoanonymized or de-identified form\nPlease note, however, that your personal information may be exempt from such requests in certain circumstances, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.",
+          "clause_ref": "5. Retention; 3. How we may use personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy permits disclosure to service providers, related companies, in business transfers, for legal purposes and to third parties the user interacts with.",
+          "detail": "The named recipients are: contracted service providers (hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services); other companies in connection with a merger, financing, acquisition, bankruptcy or similar transaction; recipients for legal purposes; related companies; and third parties the user interacts with or shares with, such as through the X platform. Information shared with third parties is governed by their own terms and policies.",
+          "quote": "To our contracted service providers: To assist in providing the Service to you or performing business operations, we provide your personal information to service providers including providers of hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services\nIn connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company.\nTo our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.\nTo third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party’s terms and policies.\nFor legal purposes: To (i) comply with laws or to respond to lawful requests and legal process",
+          "clause_ref": "4. How we may disclose personal information",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "SpaceXSI Privacy Policy",
+          "source_url": "https://x.ai/legal/privacy-policy",
+          "answer": "Generally, yes, the policy names access, correction, deletion and other rights, depending on where the user is located.",
+          "detail": "The named rights are: access, correct, update or delete personal information; a correction request where Output contains inaccurate personal information; withdrawing consent; requests through an Authorized Agent; freedom from discrimination; and appealing a decision on a rights request. The policy also names deleting conversations or the account, Private Chat (conversations deleted within 30 days), consent before precise location is collected, and exercising some rights in the Service, others through https://x.ai/privacy-portal/.",
+          "quote": "Depending on where you are located and subject to applicable legal exceptions, you may have certain rights in relation to your personal information.\nYou may have the right to request to access, correct, update or delete your personal information, subject to certain applicable legal exceptions.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nthen you can withdraw your consent at any time.\nThe right to submit certain privacy requests through an Authorized Agent.\nThe right to be free from discrimination for exercising the rights afforded to you under applicable privacy laws.\nThe right to appeal a decision we make about your rights request.\nif you choose to delete any or all of your conversations or if you choose to delete your account\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days\nWe obtain your consent prior to collecting precise location information.\nSome of these rights may be exercised in the SpaceXSI Service but for others you will need to submit a request at https://x.ai/privacy-portal/",
+          "clause_ref": "9. Privacy rights and choices; 5. Retention; 2. Location data",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum lists User Content among the data processed to train and improve models, with an objection setting.",
+          "detail": "The addendum names the purpose \"To train and improve our models\" and lists publicly available data, User Content, X public posts for over-18s and Feedback Data for it, on the basis of legitimate interests. It states the user can object to use of their information to train models in their settings.",
+          "quote": "To train and improve our models\nWe process Publicly available data, User Content, X Public posts for over 18 year olds and Feedback Data\nThis is necessary for our legitimate interests in improving the accuracy and performance of our models used to power the Services and to train more advanced models\nPlease note you can object to our use of your information to train our models in your settings.",
+          "clause_ref": "13.2 Legal basis; 13.4 Your rights",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum names a right to request deletion, with exemptions such as legal obligations or legal claims.",
+          "detail": "The addendum lists requesting deletion of personal information among the user's rights. It states personal information may sometimes be exempt from such requests, for example to comply with legal obligations or to establish, exercise or defend legal claims.",
+          "quote": "You may access, correct, update, or request deletion of your personal information.\nSometimes your personal information may be exempt from such requests, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.",
+          "clause_ref": "13.4 Your rights",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum names sharing parts of Input Data with Brave Software and use of listed service providers and payment processors.",
+          "detail": "The addendum states parts of Input Data are shared with Brave Software, Inc. to include Brave's search results. It names Google Payments, Apple Pay and Stripe for payment processing, and service providers listed on the subprocessor page. It states all personal information is processed in the United States.",
+          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.\nWe have Google Payments, Apple Pay and Stripe conduct payment processing services\nWe use service providers that may be involved in processing personal information as listed on our subprocessor page.\nWe process all of your personal information in the United States, where we maintain our primary data centers.",
+          "clause_ref": "13.3 Our service providers",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Europe Privacy Policy Addendum",
+          "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "answer": "Generally, yes, the addendum names European data rights, including objecting to model training in settings.",
+          "detail": "The named rights are: access, correct, update or request deletion; a correction request where Output contains inaccurate personal information; objecting to processing based on legitimate interests; restriction; portability; objecting to training in settings; opting out of marketing and of profiling for direct marketing; withdrawing consent; complaining to a supervisory authority; and, in France, instructions to keep, destroy or disclose personal information after death. Some rights may be exercised through a SpaceXSI account, and others through https://x.ai/privacy-portal/.",
+          "quote": "You may access, correct, update, or request deletion of your personal information.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nYou can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information\nPlease note you can object to our use of your information to train our models in your settings.\nYou have the right to opt-out of any marketing communications we may send at any time and to opt-out of profiling for purposes of direct marketing.\nthen you can withdraw your consent at any time.\nYou have the right to complain to a supervisory authority about our collection and use of your personal information.\nIn France, you can choose to ask us to keep or destroy your personal information, after your death, to a nominated third party.\ncan be exercised by contacting us at https://x.ai/privacy-portal/\nYou may also be able to ask us to disclose your personal information, after your death, to a specified recipient.\nIf you have a SpaceXSI account to access the Service, some of these rights may be exercised through your account.",
+          "clause_ref": "13.4 Your rights",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "label": "Paid personal (SuperGrok)",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Consumer",
+          "url": "https://x.ai/legal/terms-of-service",
+          "doc_id": "consumer-tos",
+          "why": "Applies to \"Grok, Grokipedia, and SpaceXSI’s other services for individuals\". Its \"Paid Accounts\" section covers paid subscriptions, and its \"Europe Specific Terms\" section covers residents of the EEA, UK and Switzerland."
+        },
+        {
+          "name": "SpaceXSI Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy",
+          "doc_id": "privacy-policy",
+          "why": "Covers \"the Grok mobile app (iOS or Android) or the Grok.com website\" and states it \"does not apply to data that we process on behalf of customers of our business offerings, such as the SpaceXSI API\"."
+        },
+        {
+          "name": "Europe Privacy Policy Addendum",
+          "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+          "doc_id": "europe-privacy-addendum",
+          "why": "Applies only to users in the EEA, UK and Switzerland: \"If you are in Europe, this Europe Privacy Policy Addendum is a continuation of the main Privacy Policy\"."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "Checked separately for this tier: the Consumer Terms' \"Paid Accounts\" section covers billing, renewal and cancellation only. The Terms refer to separate \"Bundled Subscription Terms\" for bundled plans, which have not been reviewed."
+      ],
+      "short": "SuperGrok"
+    },
+    "business": {
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, no, the terms state User Content will not be used to train models, subject to disclosures and customer-controlled settings.",
+          "detail": "The terms state User Content will not be used to train any foundation models, large language models or other AI systems, or to develop new products, services or features. The commitment is stated as subject to disclosures to the Customer and Customer-controlled user settings. Outside Zero Data Retention, de-identified and aggregated data derived from use of the Services may be created and used for any lawful purpose, where it is irreversibly anonymized, cannot be re-identified, and neither contains nor reveals any User Content or Confidential Information.",
+          "quote": "SpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems or to develop any new products, services, or features, subject to disclosures to Customer and Customer-controlled user settings.\nExcept when Customer elects to use SpaceXSI’s Zero Data Retention-enabled APIs (“ZDR-Enabled API” or “ZDR”), SpaceXSI may create and use, for any lawful purpose, de-identified and/or aggregated data derived from Customer’s use of the Services that is irreversibly anonymized using industry-standard techniques, cannot be re-identified, and neither contains nor reveals any User Content or Confidential Information",
+          "clause_ref": "Customer Obligations; Data: User Content; De-Identified and Aggregated Data",
+          "retrieved_at": "2026-10-20",
+          "category": "not_permitted",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, no, the no-training commitment covers User Content, which the terms define to include Output.",
+          "detail": "The terms define User Content as Input and Output, and state User Content will not be used to train models, subject to disclosures to the Customer and Customer-controlled user settings. The Customer may not use Output to train AI systems except as expressly permitted in an Order Form.",
+          "quote": "“User Content” means, collectively, Input and Output.\nSpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems or to develop any new products, services, or features, subject to disclosures to Customer and Customer-controlled user settings.\nuse any Output to train any foundation models, large language models, or other artificial intelligence systems except as may be expressly permitted in an Order Form",
+          "clause_ref": "Customer Obligations; Data: User Content; Rights in Input and Output",
+          "retrieved_at": "2026-10-20",
+          "category": "not_permitted",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Deleted no later than 30 days after the session ends; with Zero Data Retention, within one hour or on delivery of the response.",
+          "detail": "The terms state User Content is automatically and permanently deleted no later than 30 days after the end of the interaction or session, unless a different period is set in an Order Form, Documentation or conspicuous notices, selected through self-service tools, required by law, or reasonably necessary for safety, security, compliance, moderation, abuse prevention or investigations. With Zero Data Retention, User Content exists only transiently and is deleted on the earlier of one hour after the inference request or delivery of the response, with no logs, backups or persistent copies kept. Separately, the terms permit each party to keep copies of the other's Confidential Information for archival, audit, legal or regulatory purposes, and deem User Content the Customer's Confidential Information.",
+          "quote": "All User Content will be automatically and permanently deleted no later than 30 days after the end of the interaction or session in which it was submitted unless a different retention period is\n(a) explicitly agreed in an Order Form, Documentation, or conspicuous notices within the Services or otherwise selected by Customer via self-service tools made available by SpaceXSI\n(b) required by applicable law; or (c) reasonably necessary for safety, security, compliance, moderation, abuse prevention, or investigation of suspected violations of this Agreement\nwhen and to the extent Customer elects to use ZDR, User Content will exist in SpaceXSI systems only transiently\nSpaceXSI will delete all such User Content, including any transient storage or processing artifacts, upon the earlier of (a) one hour after completion of the applicable inference request; or (b) delivery of the response; and no logs, backups, persistent copies, or other durable storage containing User Content will thereafter be retained for any purpose\neach Party will be permitted to retain copies of the other Party’s Confidential Information solely for archival, audit, legal, and/or regulatory purposes\nall User Content will be deemed Customer’s Confidential Information.",
+          "clause_ref": "Customer Obligations; Data: Deletion and Retention of User Content",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, the terms state User Content is automatically and permanently deleted within 30 days, with listed exceptions.",
+          "detail": "The listed exceptions are a period set in an Order Form, Documentation or notices or selected by the Customer, legal requirements, and safety, security, compliance, moderation, abuse prevention or investigation needs, in which case only the minimum data is kept and deleted when the justification ends. With Zero Data Retention, the terms state deleted User Content cannot be recovered or produced under any circumstances. Separately, the terms permit each party to keep copies of the other's Confidential Information for archival, audit, legal or regulatory purposes, and deem User Content the Customer's Confidential Information.",
+          "quote": "All User Content will be automatically and permanently deleted no later than 30 days after the end of the interaction or session in which it was submitted unless a different retention period is\n(a) explicitly agreed in an Order Form, Documentation, or conspicuous notices within the Services or otherwise selected by Customer via self-service tools made available by SpaceXSI\n(b) required by applicable law; or (c) reasonably necessary for safety, security, compliance, moderation, abuse prevention, or investigation of suspected violations of this Agreement\nSpaceXSI will retain only the minimum data necessary and will permanently delete it promptly when the justification no longer applies.\nwhen and to the extent Customer elects to use ZDR, User Content will exist in SpaceXSI systems only transiently\nonce deleted, User Content cannot be recovered or produced by SpaceXSI under any circumstances (including subpoenas, regulatory requests, or legal process)\neach Party will be permitted to retain copies of the other Party’s Confidential Information solely for archival, audit, legal, and/or regulatory purposes\nall User Content will be deemed Customer’s Confidential Information.",
+          "clause_ref": "Customer Obligations; Data: Deletion and Retention of User Content; Confidential Information: Return or Destruction",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, but only to listed Authorized Recipients bound by confidentiality, subcontractors, or where law requires.",
+          "detail": "The terms deem all User Content the Customer's Confidential Information. It may be disclosed to Authorized Recipients with a need to know (employees, directors, officers, bona fide potential acquirers or investors, contractors, agents, consultants and advisors) who are bound by confidentiality obligations at least as restrictive as the terms, or where law or a court order requires, with reasonable prior notice to the extent legally permitted. Subcontractors may be used, with SpaceXSI remaining fully liable for them.",
+          "quote": "all User Content will be deemed Customer’s Confidential Information.\nThe Receiving Party agrees that it will hold in strict confidence and not disclose Confidential Information to any individual or third party except to the Receiving Party’s employees, directors, officers, bona fide potential acquirers or investors in connection with a proposed transaction, independent contractors, agents, consultants, and professional advisors (collectively, “Authorized Recipients”) who have a need to know\nwho have signed confidentiality agreements containing, or are otherwise bound by, confidentiality obligations at least as restrictive as those contained herein\nThe Receiving Party may disclose certain Confidential Information without violating the obligations of this Agreement to the extent such disclosure is required by applicable law or a valid order of a court or other governmental body having jurisdiction provided that the Receiving Party: (x) provides the Disclosing Party with reasonable prior notice of such disclosure (to the extent legally permitted)\nSpaceXSI may use the services of subcontractors for performance of services under this Agreement, provided that SpaceXSI remains fully liable for such subcontractors’ compliance with the terms of this Agreement.",
+          "clause_ref": "Confidential Information; General Terms: Subcontractors",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, the terms state the Customer owns the Output, with SpaceXSI assigning its rights in it.",
+          "detail": "The terms state the Customer owns all right, title and interest in the Output in perpetuity, and SpaceXSI assigns its rights in the Output to the Customer, excluding the SpaceXSI Technology. The Customer also retains all rights in the Input, and the terms note Outputs may not be unique.",
+          "quote": "Customer (a) retains all right, title, and interest (including all intellectual-property rights) in and to the Input; and (b) owns all right, title, and interest in the Output in perpetuity and, to the fullest extent possible under applicable law, SpaceXSI hereby assigns to Customer all of its right, title, and interest in such Output (but excluding, for clarity, the SpaceXSI Technology (defined below)).\nOutputs are probabilistic and may not be unique",
+          "clause_ref": "Customer Obligations; Data: Rights in Input and Output",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, the terms name retention choices, Zero Data Retention for the API, customer-controlled user settings and contract controls.",
+          "detail": "The named controls are: Zero Data Retention, which the terms describe as \"Zero Data Retention-enabled APIs\"; selecting a retention period via self-service tools; Customer-controlled user settings that the no-training commitment refers to; requesting return or destruction of Confidential Information; challenging or limiting a compelled disclosure; non-renewal on 30 days' written notice; and terminating the Agreement on 30 days' notice. When personal data is submitted, the DPA applies automatically; the terms do not say whether Zero Data Retention is available for business use of Grok outside the API.",
+          "quote": "Except when Customer elects to use SpaceXSI’s Zero Data Retention-enabled APIs (“ZDR-Enabled API” or “ZDR”)\notherwise selected by Customer via self-service tools made available by SpaceXSI\nsubject to disclosures to Customer and Customer-controlled user settings.\nUpon written request of the Disclosing Party, the Receiving Party will promptly return to the Disclosing Party or destroy all documents and other tangible materials representing the Disclosing Party’s Confidential Information\ngives the Disclosing Party an opportunity to challenge or limit the disclosure requirement or seek an appropriate protective order\nunless either Party provides 30 days’ written notice before the end of the then-current Subscription Term\nAt any time in its sole discretion upon 30 days’ notice, either Party may terminate this Agreement\nSpaceXSI’s Data Processing Addendum located at https://x.ai/legal/data-processing-addendum as it may be updated from time to time (“DPA”), which is incorporated herein by reference, shall automatically apply.",
+          "clause_ref": "De-Identified and Aggregated Data; Deletion and Retention; Confidential Information; Subscription Term; Term and Termination; Privacy",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA permits access to User Content by authorized personnel only, under confidentiality agreements.",
+          "detail": "Appendix 2 states access to User Content is restricted to authorized personnel, who are subject to confidentiality agreements and, where legally permissible, background checks. It states User Content is accessed in a de-identified manner and is further restricted through hash-based pseudonymisation.",
+          "quote": "Access to User Content is restricted to authorized personnel only, and all personnel with access are subject to confidentiality agreements. Background checks are performed (where legally permissible) of employees with access to User Content.\nAccess to User Content and any identifying information is further restricted through the use of hash based pseudonymisation.\nall User Content is accessed in a de-identified manner.",
+          "clause_ref": "Appendix 2: Security Measures",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Typically within 30 days of a deletion request; Personal Data deleted on termination; with Zero Data Retention, immediately after processing.",
+          "detail": "Appendix 2 states the retention period is at the customer's discretion, subject to legal requirements, and that after a deletion request login data, prompt/response pairs and billing information are deleted typically within 30 days. Section 9 states Personal Data is deleted on termination except where law requires copies, and that with Zero Data Retention User Content is deleted immediately after processing.",
+          "quote": "Our data retention period is at our customer's discretion as it regards their user data, subject to legal requirements. Customers are able to delete their data at will. Following a data deletion request, our systems automatically delete all login data, prompt/response pairs, and billing information stored within our systems typically within 30 days.\nUpon termination of the Agreement, we shall delete any Personal Data in our possession in accordance with the Agreement, except to the extent that we are required to retain copies under applicable laws\nCustomer acknowledges and agrees that, when using ZDR, SpaceXSI will immediately delete User Content after processing.",
+          "clause_ref": "9. Deletion of Personal Data; Appendix 2: Measures for ensuring limited data retention",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA states data is deleted on request typically within 30 days and on termination, except copies required by law.",
+          "detail": "Copies that must be kept under law are isolated and protected from further processing, and information derived from Personal Data the customer instructed to be de-identified, anonymized or aggregated may continue to be processed. With Zero Data Retention, User Content is deleted immediately after processing. Appendix 2 also states User Content is continuously backed up and versioned so that it can be reverted to a previous state.",
+          "quote": "Upon termination of the Agreement, we shall delete any Personal Data in our possession in accordance with the Agreement, except to the extent that we are required to retain copies under applicable laws, in which case we shall isolate and protect such Personal Data from any further processing except to the extent required by applicable laws. For clarity, SpaceXSI may continue to process information derived from Personal Data that you have instructed us to de-identify, anonymize, and/or aggregate\nFollowing a data deletion request, our systems automatically delete all login data, prompt/response pairs, and billing information stored within our systems typically within 30 days.\nCustomer acknowledges and agrees that, when using ZDR, SpaceXSI will immediately delete User Content after processing.\nUser Content is continuously backed up\nUser Content is versioned and encrypted such that it is possible to revert to a previous state",
+          "clause_ref": "9. Deletion of Personal Data; Appendix 2",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA permits engaging Subprocessors under a general authorization, with notice and a right to object.",
+          "detail": "Subprocessors are listed at the Subprocessor List and bound by substantially the same data protection obligations; changes are notified at least 15 days in advance and may be objected to. Disclosure to government authorities is limited to the customer's instruction or what law or a binding order requires, and only the minimum information. For data under U.S. Privacy Laws, Personal Data is not to be sold or shared, or combined with other parties' data, except as necessary to provide the Services.",
+          "quote": "You agree and provide a general written authorization that SpaceXSI may engage Subprocessors to process Personal Data.\nSpaceXSI will notify you if we add or replace Subprocessors at least fifteen (15) days before such changes take effect.\nWe do not intend to disclose Personal Data to any law enforcement agency or government authority (collectively, \"Government Authority\") unless instructed by you or as necessary to comply with applicable laws or a valid and binding order of a Government Authority\nwe shall only disclose the minimum information required to comply with the request.\nif Personal Data is subject to U.S. Privacy Laws, not (i) \"sell\" or \"share\" Customer Personal Data (as defined by the CCPA or equivalent concepts under U.S. Privacy Laws); (ii) retain, use, disclose, or otherwise process Personal Data outside of our direct business relationship; or (iii) combine Personal Data with Personal Data collected or received from or on behalf of any third party; except to the extent necessary to provide the Services\nSpaceXSI's list of general Subprocessors is available at https://x.ai/legal/subprocessor-list\nSpaceXSI shall (a) enter into a written agreement with each Subprocessor containing data protection obligations that are substantially the same as those in this DPA\nYou may object on reasonable grounds relating to data protection to our engagement of any new or replacement Subprocessor",
+          "clause_ref": "3. Subprocessors; 4. Confidentiality: Government Requests; 2. SpaceXSI's Responsibilities",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA names processing on the customer's instructions, objections to new Subprocessors, deletion at will and control of breach notification.",
+          "detail": "The named controls are: processing solely on the customer's documented instructions; objecting to a new or replacement Subprocessor within 15 days, and terminating the affected Services if unresolved; deleting data at will; controlling the breach notification process; no direct response to data subjects without the customer's written authorization; requesting compliance documentation such as certifications and audit reports; and help with data protection impact assessments, billed hourly. Workspace administrators can authorize additional parties.",
+          "quote": "process Personal Data solely in accordance with your lawful and documented processing instructions\nYou may object on reasonable grounds relating to data protection to our engagement of any new or replacement Subprocessor by informing us in writing within fifteen (15) days after receiving notice.\npermit you to terminate the affected part of the Services\nCustomers are able to delete their data at will.\nCustomer has the right to control the breach notification process\nwe will promptly notify you and not respond directly to the data subject without your prior written authorization\nincluding copies of certifications, audit reports, and/or other relevant documentation\nprovide you with reasonable cooperation and assistance necessary to fulfill your obligation to carry out data protection impact assessments\nSpaceXSI’s assistance to Customer under this Section shall be billed to Customer at an hourly rate.\nWorkspace administrators (customers) are able to authorize additional parties as they see fit.",
+          "clause_ref": "2. SpaceXSI's Responsibilities; 3.2 Changes to Subprocessors; 5 Security; Data Subject Rights Requests; Data Protection Impact Assessments; Appendix 2",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "label": "Business (Grok Enterprise)",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Enterprise",
+          "url": "https://x.ai/legal/terms-of-service-enterprise",
+          "doc_id": "enterprise-tos",
+          "why": "\"These terms are for enterprise (business) users of the SpaceXSI API and related SpaceXSI Services (including Grok)\". The Consumer Terms state that an organisation's \"Grok Enterprise subscription\" is governed by the Enterprise Terms of Service."
+        },
+        {
+          "name": "SpaceXSI Data Processing Addendum",
+          "url": "https://x.ai/legal/data-processing-addendum",
+          "doc_id": "dpa",
+          "why": "\"incorporated into and forms a part of the Terms of Service - Enterprise\"; applies to Personal Data provided \"through our API or other business services\" and controls where it conflicts with the Enterprise Terms."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "The Enterprise Terms and DPA apply to both business use of Grok and the API. They describe Zero Data Retention only as \"ZDR-Enabled APIs\", and the DPA states \"Customer agrees that it will process Personal Data through the Services only using SpaceXSI’s ZDR-Enabled API\". The documents do not say how this applies to business use of the Grok app.",
+        "The Consumer Terms state that where an account is linked to an organisation's Grok Enterprise subscription, \"the organization’s administrator may access, monitor and control your account in accordance with SpaceXSI’s Enterprise Terms of Service\"."
+      ],
+      "short": "Business"
+    },
+    "api": {
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, no, the terms state User Content will not be used to train models, subject to disclosures and customer-controlled settings.",
+          "detail": "The terms state User Content will not be used to train any foundation models, large language models or other AI systems, or to develop new products, services or features. The commitment is stated as subject to disclosures to the Customer and Customer-controlled user settings. Outside Zero Data Retention, de-identified and aggregated data derived from use of the Services may be created and used for any lawful purpose, where it is irreversibly anonymized, cannot be re-identified, and neither contains nor reveals any User Content or Confidential Information.",
+          "quote": "SpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems or to develop any new products, services, or features, subject to disclosures to Customer and Customer-controlled user settings.\nExcept when Customer elects to use SpaceXSI’s Zero Data Retention-enabled APIs (“ZDR-Enabled API” or “ZDR”), SpaceXSI may create and use, for any lawful purpose, de-identified and/or aggregated data derived from Customer’s use of the Services that is irreversibly anonymized using industry-standard techniques, cannot be re-identified, and neither contains nor reveals any User Content or Confidential Information",
+          "clause_ref": "Customer Obligations; Data: User Content; De-Identified and Aggregated Data",
+          "retrieved_at": "2026-10-20",
+          "category": "not_permitted",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, no, the no-training commitment covers User Content, which the terms define to include Output.",
+          "detail": "The terms define User Content as Input and Output, and state User Content will not be used to train models, subject to disclosures to the Customer and Customer-controlled user settings. The Customer may not use Output to train AI systems except as expressly permitted in an Order Form.",
+          "quote": "“User Content” means, collectively, Input and Output.\nSpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems or to develop any new products, services, or features, subject to disclosures to Customer and Customer-controlled user settings.\nuse any Output to train any foundation models, large language models, or other artificial intelligence systems except as may be expressly permitted in an Order Form",
+          "clause_ref": "Customer Obligations; Data: User Content; Rights in Input and Output",
+          "retrieved_at": "2026-10-20",
+          "category": "not_permitted",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Deleted no later than 30 days after the session ends; with Zero Data Retention, within one hour or on delivery of the response.",
+          "detail": "The terms state User Content is automatically and permanently deleted no later than 30 days after the end of the interaction or session, unless a different period is set in an Order Form, Documentation or conspicuous notices, selected through self-service tools, required by law, or reasonably necessary for safety, security, compliance, moderation, abuse prevention or investigations. With Zero Data Retention, User Content exists only transiently and is deleted on the earlier of one hour after the inference request or delivery of the response, with no logs, backups or persistent copies kept. Separately, the terms permit each party to keep copies of the other's Confidential Information for archival, audit, legal or regulatory purposes, and deem User Content the Customer's Confidential Information.",
+          "quote": "All User Content will be automatically and permanently deleted no later than 30 days after the end of the interaction or session in which it was submitted unless a different retention period is\n(a) explicitly agreed in an Order Form, Documentation, or conspicuous notices within the Services or otherwise selected by Customer via self-service tools made available by SpaceXSI\n(b) required by applicable law; or (c) reasonably necessary for safety, security, compliance, moderation, abuse prevention, or investigation of suspected violations of this Agreement\nwhen and to the extent Customer elects to use ZDR, User Content will exist in SpaceXSI systems only transiently\nSpaceXSI will delete all such User Content, including any transient storage or processing artifacts, upon the earlier of (a) one hour after completion of the applicable inference request; or (b) delivery of the response; and no logs, backups, persistent copies, or other durable storage containing User Content will thereafter be retained for any purpose\neach Party will be permitted to retain copies of the other Party’s Confidential Information solely for archival, audit, legal, and/or regulatory purposes\nall User Content will be deemed Customer’s Confidential Information.",
+          "clause_ref": "Customer Obligations; Data: Deletion and Retention of User Content",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, the terms state User Content is automatically and permanently deleted within 30 days, with listed exceptions.",
+          "detail": "The listed exceptions are a period set in an Order Form, Documentation or notices or selected by the Customer, legal requirements, and safety, security, compliance, moderation, abuse prevention or investigation needs, in which case only the minimum data is kept and deleted when the justification ends. With Zero Data Retention, the terms state deleted User Content cannot be recovered or produced under any circumstances. Separately, the terms permit each party to keep copies of the other's Confidential Information for archival, audit, legal or regulatory purposes, and deem User Content the Customer's Confidential Information.",
+          "quote": "All User Content will be automatically and permanently deleted no later than 30 days after the end of the interaction or session in which it was submitted unless a different retention period is\n(a) explicitly agreed in an Order Form, Documentation, or conspicuous notices within the Services or otherwise selected by Customer via self-service tools made available by SpaceXSI\n(b) required by applicable law; or (c) reasonably necessary for safety, security, compliance, moderation, abuse prevention, or investigation of suspected violations of this Agreement\nSpaceXSI will retain only the minimum data necessary and will permanently delete it promptly when the justification no longer applies.\nwhen and to the extent Customer elects to use ZDR, User Content will exist in SpaceXSI systems only transiently\nonce deleted, User Content cannot be recovered or produced by SpaceXSI under any circumstances (including subpoenas, regulatory requests, or legal process)\neach Party will be permitted to retain copies of the other Party’s Confidential Information solely for archival, audit, legal, and/or regulatory purposes\nall User Content will be deemed Customer’s Confidential Information.",
+          "clause_ref": "Customer Obligations; Data: Deletion and Retention of User Content; Confidential Information: Return or Destruction",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, but only to listed Authorized Recipients bound by confidentiality, subcontractors, or where law requires.",
+          "detail": "The terms deem all User Content the Customer's Confidential Information. It may be disclosed to Authorized Recipients with a need to know (employees, directors, officers, bona fide potential acquirers or investors, contractors, agents, consultants and advisors) who are bound by confidentiality obligations at least as restrictive as the terms, or where law or a court order requires, with reasonable prior notice to the extent legally permitted. Subcontractors may be used, with SpaceXSI remaining fully liable for them.",
+          "quote": "all User Content will be deemed Customer’s Confidential Information.\nThe Receiving Party agrees that it will hold in strict confidence and not disclose Confidential Information to any individual or third party except to the Receiving Party’s employees, directors, officers, bona fide potential acquirers or investors in connection with a proposed transaction, independent contractors, agents, consultants, and professional advisors (collectively, “Authorized Recipients”) who have a need to know\nwho have signed confidentiality agreements containing, or are otherwise bound by, confidentiality obligations at least as restrictive as those contained herein\nThe Receiving Party may disclose certain Confidential Information without violating the obligations of this Agreement to the extent such disclosure is required by applicable law or a valid order of a court or other governmental body having jurisdiction provided that the Receiving Party: (x) provides the Disclosing Party with reasonable prior notice of such disclosure (to the extent legally permitted)\nSpaceXSI may use the services of subcontractors for performance of services under this Agreement, provided that SpaceXSI remains fully liable for such subcontractors’ compliance with the terms of this Agreement.",
+          "clause_ref": "Confidential Information; General Terms: Subcontractors",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, the terms state the Customer owns the Output, with SpaceXSI assigning its rights in it.",
+          "detail": "The terms state the Customer owns all right, title and interest in the Output in perpetuity, and SpaceXSI assigns its rights in the Output to the Customer, excluding the SpaceXSI Technology. The Customer also retains all rights in the Input, and the terms note Outputs may not be unique.",
+          "quote": "Customer (a) retains all right, title, and interest (including all intellectual-property rights) in and to the Input; and (b) owns all right, title, and interest in the Output in perpetuity and, to the fullest extent possible under applicable law, SpaceXSI hereby assigns to Customer all of its right, title, and interest in such Output (but excluding, for clarity, the SpaceXSI Technology (defined below)).\nOutputs are probabilistic and may not be unique",
+          "clause_ref": "Customer Obligations; Data: Rights in Input and Output",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "Terms of Service - Enterprise",
+          "source_url": "https://x.ai/legal/terms-of-service-enterprise",
+          "answer": "Generally, yes, the terms name retention choices, Zero Data Retention for the API, customer-controlled user settings and contract controls.",
+          "detail": "The named controls are: Zero Data Retention, which the terms describe as \"Zero Data Retention-enabled APIs\"; selecting a retention period via self-service tools; Customer-controlled user settings that the no-training commitment refers to; requesting return or destruction of Confidential Information; challenging or limiting a compelled disclosure; non-renewal on 30 days' written notice; and terminating the Agreement on 30 days' notice. When personal data is submitted, the DPA applies automatically; the terms do not say whether Zero Data Retention is available for business use of Grok outside the API.",
+          "quote": "Except when Customer elects to use SpaceXSI’s Zero Data Retention-enabled APIs (“ZDR-Enabled API” or “ZDR”)\notherwise selected by Customer via self-service tools made available by SpaceXSI\nsubject to disclosures to Customer and Customer-controlled user settings.\nUpon written request of the Disclosing Party, the Receiving Party will promptly return to the Disclosing Party or destroy all documents and other tangible materials representing the Disclosing Party’s Confidential Information\ngives the Disclosing Party an opportunity to challenge or limit the disclosure requirement or seek an appropriate protective order\nunless either Party provides 30 days’ written notice before the end of the then-current Subscription Term\nAt any time in its sole discretion upon 30 days’ notice, either Party may terminate this Agreement\nSpaceXSI’s Data Processing Addendum located at https://x.ai/legal/data-processing-addendum as it may be updated from time to time (“DPA”), which is incorporated herein by reference, shall automatically apply.",
+          "clause_ref": "De-Identified and Aggregated Data; Deletion and Retention; Confidential Information; Subscription Term; Term and Termination; Privacy",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_inputs",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "training_outputs",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "human_review",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA permits access to User Content by authorized personnel only, under confidentiality agreements.",
+          "detail": "Appendix 2 states access to User Content is restricted to authorized personnel, who are subject to confidentiality agreements and, where legally permissible, background checks. It states User Content is accessed in a de-identified manner and is further restricted through hash-based pseudonymisation.",
+          "quote": "Access to User Content is restricted to authorized personnel only, and all personnel with access are subject to confidentiality agreements. Background checks are performed (where legally permissible) of employees with access to User Content.\nAccess to User Content and any identifying information is further restricted through the use of hash based pseudonymisation.\nall User Content is accessed in a de-identified manner.",
+          "clause_ref": "Appendix 2: Security Measures",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "retention_period",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Typically within 30 days of a deletion request; Personal Data deleted on termination; with Zero Data Retention, immediately after processing.",
+          "detail": "Appendix 2 states the retention period is at the customer's discretion, subject to legal requirements, and that after a deletion request login data, prompt/response pairs and billing information are deleted typically within 30 days. Section 9 states Personal Data is deleted on termination except where law requires copies, and that with Zero Data Retention User Content is deleted immediately after processing.",
+          "quote": "Our data retention period is at our customer's discretion as it regards their user data, subject to legal requirements. Customers are able to delete their data at will. Following a data deletion request, our systems automatically delete all login data, prompt/response pairs, and billing information stored within our systems typically within 30 days.\nUpon termination of the Agreement, we shall delete any Personal Data in our possession in accordance with the Agreement, except to the extent that we are required to retain copies under applicable laws\nCustomer acknowledges and agrees that, when using ZDR, SpaceXSI will immediately delete User Content after processing.",
+          "clause_ref": "9. Deletion of Personal Data; Appendix 2: Measures for ensuring limited data retention",
+          "retrieved_at": "2026-10-20",
+          "category": "stated",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "deletion_effective",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA states data is deleted on request typically within 30 days and on termination, except copies required by law.",
+          "detail": "Copies that must be kept under law are isolated and protected from further processing, and information derived from Personal Data the customer instructed to be de-identified, anonymized or aggregated may continue to be processed. With Zero Data Retention, User Content is deleted immediately after processing. Appendix 2 also states User Content is continuously backed up and versioned so that it can be reverted to a previous state.",
+          "quote": "Upon termination of the Agreement, we shall delete any Personal Data in our possession in accordance with the Agreement, except to the extent that we are required to retain copies under applicable laws, in which case we shall isolate and protect such Personal Data from any further processing except to the extent required by applicable laws. For clarity, SpaceXSI may continue to process information derived from Personal Data that you have instructed us to de-identify, anonymize, and/or aggregate\nFollowing a data deletion request, our systems automatically delete all login data, prompt/response pairs, and billing information stored within our systems typically within 30 days.\nCustomer acknowledges and agrees that, when using ZDR, SpaceXSI will immediately delete User Content after processing.\nUser Content is continuously backed up\nUser Content is versioned and encrypted such that it is possible to revert to a previous state",
+          "clause_ref": "9. Deletion of Personal Data; Appendix 2",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA permits engaging Subprocessors under a general authorization, with notice and a right to object.",
+          "detail": "Subprocessors are listed at the Subprocessor List and bound by substantially the same data protection obligations; changes are notified at least 15 days in advance and may be objected to. Disclosure to government authorities is limited to the customer's instruction or what law or a binding order requires, and only the minimum information. For data under U.S. Privacy Laws, Personal Data is not to be sold or shared, or combined with other parties' data, except as necessary to provide the Services.",
+          "quote": "You agree and provide a general written authorization that SpaceXSI may engage Subprocessors to process Personal Data.\nSpaceXSI will notify you if we add or replace Subprocessors at least fifteen (15) days before such changes take effect.\nWe do not intend to disclose Personal Data to any law enforcement agency or government authority (collectively, \"Government Authority\") unless instructed by you or as necessary to comply with applicable laws or a valid and binding order of a Government Authority\nwe shall only disclose the minimum information required to comply with the request.\nif Personal Data is subject to U.S. Privacy Laws, not (i) \"sell\" or \"share\" Customer Personal Data (as defined by the CCPA or equivalent concepts under U.S. Privacy Laws); (ii) retain, use, disclose, or otherwise process Personal Data outside of our direct business relationship; or (iii) combine Personal Data with Personal Data collected or received from or on behalf of any third party; except to the extent necessary to provide the Services\nSpaceXSI's list of general Subprocessors is available at https://x.ai/legal/subprocessor-list\nSpaceXSI shall (a) enter into a written agreement with each Subprocessor containing data protection obligations that are substantially the same as those in this DPA\nYou may object on reasonable grounds relating to data protection to our engagement of any new or replacement Subprocessor",
+          "clause_ref": "3. Subprocessors; 4. Confidentiality: Government Requests; 2. SpaceXSI's Responsibilities",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_conditional",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "output_ownership",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Not addressed",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "retrieved_at": "2026-12-11",
+          "category": "not_addressed",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "dimension": "user_controls",
+          "document": "SpaceXSI Data Processing Addendum",
+          "source_url": "https://x.ai/legal/data-processing-addendum",
+          "answer": "Generally, yes, the DPA names processing on the customer's instructions, objections to new Subprocessors, deletion at will and control of breach notification.",
+          "detail": "The named controls are: processing solely on the customer's documented instructions; objecting to a new or replacement Subprocessor within 15 days, and terminating the affected Services if unresolved; deleting data at will; controlling the breach notification process; no direct response to data subjects without the customer's written authorization; requesting compliance documentation such as certifications and audit reports; and help with data protection impact assessments, billed hourly. Workspace administrators can authorize additional parties.",
+          "quote": "process Personal Data solely in accordance with your lawful and documented processing instructions\nYou may object on reasonable grounds relating to data protection to our engagement of any new or replacement Subprocessor by informing us in writing within fifteen (15) days after receiving notice.\npermit you to terminate the affected part of the Services\nCustomers are able to delete their data at will.\nCustomer has the right to control the breach notification process\nwe will promptly notify you and not respond directly to the data subject without your prior written authorization\nincluding copies of certifications, audit reports, and/or other relevant documentation\nprovide you with reasonable cooperation and assistance necessary to fulfill your obligation to carry out data protection impact assessments\nSpaceXSI’s assistance to Customer under this Section shall be billed to Customer at an hourly rate.\nWorkspace administrators (customers) are able to authorize additional parties as they see fit.",
+          "clause_ref": "2. SpaceXSI's Responsibilities; 3.2 Changes to Subprocessors; 5 Security; Data Subject Rights Requests; Data Protection Impact Assessments; Appendix 2",
+          "retrieved_at": "2026-10-20",
+          "category": "permitted_default",
+          "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "label": "API",
+      "governing_document": [
+        {
+          "name": "Terms of Service - Enterprise",
+          "url": "https://x.ai/legal/terms-of-service-enterprise",
+          "doc_id": "enterprise-tos",
+          "why": "The Consumer Terms state: \"Our Enterprise Terms of Service govern the use of our Services for developers and businesses, including SpaceXSI APIs and PromptIDE.\" The Enterprise Terms grant the right to \"use SpaceXSI’s application programming interfaces (“APIs”) to develop integrations\"."
+        },
+        {
+          "name": "SpaceXSI Data Processing Addendum",
+          "url": "https://x.ai/legal/data-processing-addendum",
+          "doc_id": "dpa",
+          "why": "\"incorporated into and forms a part of the Terms of Service - Enterprise\"; applies to Personal Data provided \"through our API or other business services\" and controls where it conflicts with the Enterprise Terms."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"SpaceX Super Intelligence LLC\" (\"SpaceXSI\"); until October 2026 they said \"SpaceXAI LLC\". Contact details still use x.ai addresses.",
+        "Zero Data Retention is described as \"ZDR-Enabled APIs\"; the DPA requires Personal Data to be processed only through the ZDR-Enabled API."
+      ],
+      "short": "API"
+    }
+  },
+  "tier_order": [
+    "free",
+    "paid",
+    "business",
+    "api"
+  ],
+  "known_gaps": [
+    "Grok on X is out of scope. The Privacy Policy states that use of \"Grok on the X platform, is governed by the X Privacy Policy and X Terms\".",
+    "Bundled Subscription Terms (referred to in the Consumer Terms for bundled plans) have not been reviewed.",
+    "The Acceptable Use Policy and Cookie Policy are referred to but not reviewed, since they don't govern the eight dimensions.",
+    "The documents point to Consumer FAQs, Enterprise FAQs and the Help Center for training details. These are help articles, so they are not used as sources.",
+    "Neither the Privacy Policy (which excludes data processed \"on behalf of customers of our business offerings\") nor the DPA (which covers Personal Data provided \"as User Content\") says which document governs data about business users themselves, such as account and billing data."
+  ],
+  "watch_for": [
+    "The Enterprise Terms list previous versions (May 12, 2026; April 10, 2026; earlier). They can be filed through the inbox as history.",
+    "The company name changed again in October 2026 (SpaceXAI LLC → SpaceX Super Intelligence LLC); watch for further changes that follow from it."
+  ],
+  "snapshots": {
+    "https://x.ai/legal/terms-of-service": {
+      "url": "https://x.ai/legal/terms-of-service",
+      "status": "ok",
+      "hash": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/xai-grok/consumer-tos/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Updated: October 27, 2026",
+      "method": "browser",
+      "versions": [
+        {
+          "date": "2026-10-20",
+          "folder": "2026-10-20",
+          "sha256": "90eaf214cb15c206b5b8bb122d94c60b40330969c4a48cebbc0efea2ad05b4bd",
+          "path": "archive/xai-grok/consumer-tos/2026-10-20/text.txt",
+          "version_marker": "Updated: October 12, 2026",
+          "baseline": false
+        },
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+          "path": "archive/xai-grok/consumer-tos/2026-12-11/text.txt",
+          "version_marker": "Updated: October 27, 2026",
+          "baseline": false
+        }
+      ]
+    },
+    "https://x.ai/legal/privacy-policy": {
+      "url": "https://x.ai/legal/privacy-policy",
+      "status": "ok",
+      "hash": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/xai-grok/privacy-policy/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Updated: October 27, 2026",
+      "method": "browser",
+      "versions": [
+        {
+          "date": "2026-10-20",
+          "folder": "2026-10-20",
+          "sha256": "8e00c370bc85eeb14d9abdf14652e6e928fef178df094ca2445e234e29e43eb3",
+          "path": "archive/xai-grok/privacy-policy/2026-10-20/text.txt",
+          "version_marker": "Updated: October 11, 2026",
+          "baseline": false
+        },
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+          "path": "archive/xai-grok/privacy-policy/2026-12-11/text.txt",
+          "version_marker": "Updated: October 27, 2026",
+          "baseline": false
+        }
+      ]
+    },
+    "https://x.ai/legal/europe-privacy-policy-addendum": {
+      "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+      "status": "ok",
+      "hash": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/xai-grok/europe-privacy-addendum/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Effective: August 24, 2026",
+      "method": "browser",
+      "versions": [
+        {
+          "date": "2026-10-20",
+          "folder": "2026-10-20",
+          "sha256": "9d3bb7c77cbe6c37c633bf6e1221eba41f570d9dff5668d1fe8aeba41dbf3485",
+          "path": "archive/xai-grok/europe-privacy-addendum/2026-10-20/text.txt",
+          "version_marker": "Effective: August 24, 2026",
+          "baseline": false
+        },
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+          "path": "archive/xai-grok/europe-privacy-addendum/2026-12-11/text.txt",
+          "version_marker": "Effective: August 24, 2026",
+          "baseline": false
+        }
+      ]
+    },
+    "https://x.ai/legal/terms-of-service-enterprise": {
+      "url": "https://x.ai/legal/terms-of-service-enterprise",
+      "status": "ok",
+      "hash": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/xai-grok/enterprise-tos/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Updated: October 27, 2026",
+      "method": "browser",
+      "versions": [
+        {
+          "date": "2026-10-20",
+          "folder": "2026-10-20",
+          "sha256": "fb23d2a7293ba2b7473547ae7310d90b6a6f5287012fb97e0fa84e53269439df",
+          "path": "archive/xai-grok/enterprise-tos/2026-10-20/text.txt",
+          "version_marker": "Updated: August 14, 2026",
+          "baseline": false
+        },
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+          "path": "archive/xai-grok/enterprise-tos/2026-12-11/text.txt",
+          "version_marker": "Updated: October 27, 2026",
+          "baseline": false
+        }
+      ]
+    },
+    "https://x.ai/legal/data-processing-addendum": {
+      "url": "https://x.ai/legal/data-processing-addendum",
+      "status": "ok",
+      "hash": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+      "retrieved_at": "2026-12-11",
+      "last_confirmed": "2026-12-11",
+      "snapshot_path": "archive/xai-grok/dpa/2026-12-11/text.txt",
+      "scope": "full",
+      "version_marker": "Effective: September 22, 2026",
+      "method": "browser",
+      "versions": [
+        {
+          "date": "2026-10-20",
+          "folder": "2026-10-20",
+          "sha256": "6a08941086862c8625599682ee6a10a2a0686dd416a66e20f55efe16c9f60b47",
+          "path": "archive/xai-grok/dpa/2026-10-20/text.txt",
+          "version_marker": "Effective: September 22, 2026",
+          "baseline": false
+        },
+        {
+          "date": "2026-12-11",
+          "folder": "2026-12-11",
+          "sha256": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
+          "path": "archive/xai-grok/dpa/2026-12-11/text.txt",
+          "version_marker": "Effective: September 22, 2026",
+          "baseline": false
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "https://x.ai/legal/terms-of-service": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
+    "https://x.ai/legal/privacy-policy": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
+    "https://x.ai/legal/europe-privacy-policy-addendum": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+    "https://x.ai/legal/terms-of-service-enterprise": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
+    "https://x.ai/legal/data-processing-addendum": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd"
+  },
+  "verification_summary": {
+    "checked_at": "2026-12-11",
+    "quotes_checked": 60,
+    "misses": 0,
+    "passed": true
+  },
+  "regional_note": "The Europe Privacy Policy Addendum and the Europe Specific Terms (a section of the Consumer Terms) apply only to users in the EEA, UK and Switzerland.",
+  "retrieved_at": "2026-12-11"
+}

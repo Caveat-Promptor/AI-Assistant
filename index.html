@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notice Review</title>
+<meta name="description" content="Per plan tier, what AI providers' legal documents permit regarding your data, each answer backed by a verbatim quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f5f2ec;
+    --panel: #fbfaf7;
+    --tint: #efebe3;
+    --ink: #1d1b18;
+    --muted: #5f5a52;
+    --soft: #8c877e;
+    --rule: #e2ddd3;
+    --accent: #3f5f86;
+    --accent-tint: rgba(63, 95, 134, 0.07);
+    --accent-line: rgba(63, 95, 134, 0.45);
+    --shadow: 0 1px 2px rgba(29, 27, 24, 0.05), 0 4px 14px rgba(29, 27, 24, 0.06), 0 18px 40px rgba(29, 27, 24, 0.05);
+    --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+    --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161513; --panel: #1e1d1a; --tint: #26241f; --ink: #ebe7e0; --muted: #b0aaa0;
+      --soft: #827d74; --rule: #34312c; --accent: #93b2d8; --accent-tint: rgba(147, 178, 216, 0.09);
+      --accent-line: rgba(147, 178, 216, 0.5);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 20px rgba(0, 0, 0, 0.3);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161513; --panel: #1e1d1a; --tint: #26241f; --ink: #ebe7e0; --muted: #b0aaa0;
+    --soft: #827d74; --rule: #34312c; --accent: #93b2d8; --accent-tint: rgba(147, 178, 216, 0.09);
+    --accent-line: rgba(147, 178, 216, 0.5);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 20px rgba(0, 0, 0, 0.3);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15.5px/1.55 var(--sans); }
+  a { color: inherit; text-underline-offset: 2px; text-decoration-thickness: 1px; text-decoration-color: var(--soft); }
+  a:hover { text-decoration-color: var(--accent); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 24px 64px; }
+
+  .pub { font: 500 12px/1.4 var(--mono); color: var(--soft); letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 14px; }
+
+  /* provider tabs: pills */
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; }
+  .pill { border: 1px solid var(--rule); background: var(--panel); border-radius: 999px; padding: 7px 16px; cursor: pointer; font-weight: 500; color: var(--muted); transition: background .15s, color .15s, border-color .15s; }
+  .pill:hover { border-color: var(--accent-line); color: var(--ink); }
+  .pill[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+  .pills.small .pill { padding: 5px 13px; font-size: 14px; }
+
+  /* masthead: a card on a small stack of paper */
+  .stack { position: relative; margin: 6px 4px 26px; }
+  .stack::before, .stack::after {
+    content: ""; position: absolute; inset: 0; background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; z-index: 0;
+  }
+  .stack::before { transform: rotate(-1.1deg) translate(-3px, 4px); opacity: .7; }
+  .stack::after { transform: rotate(0.7deg) translate(4px, 3px); opacity: .85; }
+  .card { position: relative; z-index: 1; background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; box-shadow: var(--shadow); padding: 22px 26px; }
+  .masthead h1 { font: 600 30px/1.15 var(--serif); margin: 0 0 8px; letter-spacing: -0.01em; }
+  .masthead p { margin: 0 0 6px; color: var(--muted); }
+  .masthead .docs-line a { color: var(--ink); }
+  .hint { font: 12.5px/1.5 var(--mono); color: var(--soft); }
+  .regional { font-size: 14px; color: var(--muted); font-style: italic; margin-top: 8px !important; }
+
+  /* matrix */
+  .table-card { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+  table.matrix { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  .matrix th, .matrix td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); padding: 0; }
+  .matrix tr:last-child td, .matrix tr:last-child th { border-bottom: 0; }
+  .matrix thead th { font: 500 12px/1.3 var(--sans); font-variant: all-small-caps; letter-spacing: 0.06em; color: var(--soft); padding: 14px 16px 10px; }
+  .matrix .rowhead { width: 22%; padding: 16px 12px 16px 18px; font-weight: 500; }
+  .matrix .rowhead .label { display: inline; }
+  .matrix tr.gov td, .matrix tr.gov th { background: var(--tint); }
+  .matrix tr.gov th { font: 500 12px/1.4 var(--sans); color: var(--muted); padding: 10px 12px 10px 18px; }
+  .matrix tr.gov td { font: 11.5px/1.5 var(--mono); color: var(--muted); padding: 10px 16px; }
+  .matrix tr.gov td span { display: block; }
+  .matrix td.same { background: var(--accent-tint); }
+  .matrix .group-start { border-left: 2px solid var(--accent-line); }
+
+  .cellbtn {
+    display: block; width: 100%; height: 100%; text-align: left; background: none; border: 1px solid transparent; border-radius: 8px;
+    padding: 14px 26px 14px 14px; margin: 2px; width: calc(100% - 4px); cursor: pointer; position: relative; font-weight: 400;
+    transition: background .15s, border-color .15s, transform .15s;
+  }
+  .cellbtn::after { content: "›"; position: absolute; right: 10px; top: 13px; color: var(--accent); opacity: 0; transition: opacity .15s; font-size: 17px; }
+  .cellbtn:hover, .cellbtn:focus-visible { background: var(--accent-tint); border-color: var(--rule); transform: translateY(-1px); }
+  .cellbtn:hover::after, .cellbtn:focus-visible::after { opacity: .8; }
+  .tag { display: block; font: 11px/1.4 var(--mono); color: var(--soft); margin: 0 0 3px; }
+  .one { display: block; margin: 0 0 10px; }
+  .one:last-child { margin-bottom: 0; }
+  .ans-text { color: var(--ink); }
+  .dot { color: var(--accent); margin-left: 3px; }
+  .na { color: var(--soft); font-style: italic; }
+  .cellnote { display: block; font-size: 13px; color: var(--muted); font-style: italic; margin-top: 8px; }
+
+  .help { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-left: 6px; border-radius: 50%; border: 1px solid var(--rule); background: var(--panel); color: var(--muted); font: italic 12px/1 var(--serif); cursor: pointer; vertical-align: 1px; padding: 0; }
+  .help:hover { border-color: var(--accent-line); color: var(--accent); }
+  .popover { position: absolute; z-index: 40; max-width: 300px; background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; box-shadow: var(--shadow); padding: 10px 12px; font: 13.5px/1.5 var(--sans); color: var(--muted); font-weight: 400; }
+
+  /* below the matrix */
+  .section-title { font: 600 19px/1.3 var(--serif); margin: 34px 0 10px; }
+  .notes p { margin: 0 0 8px; color: var(--muted); font-size: 14.5px; }
+  ul.doclist { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
+  ul.doclist li { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  ul.doclist .m { font: 12px/1.6 var(--mono); color: var(--soft); }
+  ul.doclist .why { color: var(--muted); }
+  .disclaimer { margin-top: 34px; }
+  .disclaimer .card { background: var(--tint); box-shadow: none; }
+  .disclaimer .stack::after { display: none; }
+  .disclaimer p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  footer { margin-top: 28px; font-size: 13px; color: var(--soft); }
+  .status { padding: 40px 0; color: var(--muted); }
+
+  /* drawer */
+  .backdrop { position: fixed; inset: 0; background: rgba(20, 18, 15, 0.32); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); z-index: 50; opacity: 0; transition: opacity .2s; }
+  .backdrop.open { opacity: 1; }
+  .drawer { position: fixed; top: 0; right: 0; bottom: 0; width: 420px; max-width: 100%; background: var(--panel); border-left: 1px solid var(--rule); box-shadow: var(--shadow); z-index: 60; overflow-y: auto; transform: translateX(100%); transition: transform .22s ease; padding: 22px 24px 40px; }
+  .drawer.open { transform: none; }
+  .drawer .close { position: absolute; top: 14px; right: 14px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--rule); background: var(--panel); cursor: pointer; font-size: 18px; line-height: 1; color: var(--muted); }
+  .drawer h2 { font: 600 23px/1.2 var(--serif); margin: 0 40px 4px 0; }
+  .drawer .tier { font: 500 11.5px/1.4 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--soft); margin: 0 0 18px; }
+  .block { border-top: 1px solid var(--rule); padding: 16px 0 6px; }
+  .block h3 { font: 500 12px/1.4 var(--mono); color: var(--muted); margin: 0 0 8px; }
+  .block .answer { margin: 0 0 10px; text-decoration: underline; text-decoration-color: var(--accent-line); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .block .detail { margin: 0 0 12px; color: var(--muted); }
+  .block blockquote { margin: 0 0 14px; padding: 2px 0 2px 14px; border-left: 3px solid var(--accent); font: italic 15.5px/1.55 var(--serif); white-space: pre-line; }
+  .block dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; font: 12px/1.5 var(--mono); color: var(--muted); margin: 0 0 10px; }
+  .block dt { color: var(--soft); }
+  .block dd { margin: 0; overflow-wrap: anywhere; }
+  .note { font-size: 13.5px; color: var(--muted); font-style: italic; margin: 0 0 10px; }
+  .note.changed { font-style: normal; background: var(--accent-tint); border-left: 2px solid var(--accent); padding: 8px 10px; border-radius: 4px; }
+  .summary { border-top: 1px solid var(--rule); padding-top: 14px; color: var(--muted); font-style: italic; }
+
+  @media (max-width: 720px) {
+    .wrap { padding: 18px 16px 48px; }
+    .masthead h1 { font-size: 24px; }
+    .card { padding: 18px; }
+    .matrix .rowhead { width: 36%; padding-left: 12px; }
+    .drawer { width: 100%; border-left: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="pub" id="pub"></p>
+  <div class="pills" id="providers" role="tablist" aria-label="Providers"></div>
+  <main id="main"><p class="status">Loading…</p></main>
+  <footer id="footer"></footer>
+</div>
+<div id="layer"></div>
+<script>
+(function () {
+  "use strict";
+
+  var DIMENSIONS = [
+    ["training_inputs", "Training on inputs", "Whether the documents permit using what you type, upload or say to train or improve the provider's models."],
+    ["training_outputs", "Training on outputs", "Whether the documents permit using what the AI generates for you to train or improve models."],
+    ["human_review", "Human review", "Whether the documents permit people (staff or contractors) to read your conversations."],
+    ["retention_period", "Retention", "How long the documents say your data is kept, in plain words. Often there is no fixed period."],
+    ["deletion_effective", "Deletion", "Whether deleting data really removes it."],
+    ["third_party_sharing", "Sharing with others", "Whether, and with whom, the documents permit sharing your data outside the provider."],
+    ["output_ownership", "Ownership of outputs", "What the documents say about who owns what the AI generates."],
+    ["user_controls", "Your controls", "The opt-outs, settings and rights the documents name, listed by name when you open the cell."]
+  ];
+  var HIDDEN = { deletion_effective: true };
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var PHONE = window.matchMedia("(max-width: 720px)");
+
+  var state = { config: null, build: { texts: true }, providers: {}, provider: null, tier: null };
+  var lastTrigger = null, popover = null;
+
+  // ---------- helpers
+  function el(tag, attrs, children) {
+    var n = document.createElement(tag);
+    if (attrs) for (var k in attrs) {
+      if (attrs[k] == null) continue;
+      if (k === "text") n.textContent = attrs[k];
+      else if (k === "class") n.className = attrs[k];
+      else n.setAttribute(k, attrs[k]);
+    }
+    (children || []).forEach(function (c) { if (c != null) n.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return n;
+  }
+  // YYYY-MM-DD read as a local calendar day, so it never shows a day early
+  function localDate(s) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  function fmtDate(s) { var d = localDate(s); return d ? d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() : ""; }
+  function getJSON(path) { return fetch(path, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(path + ": HTTP " + r.status); return r.json(); }); }
+  function polarity(cat) { return cat === "permitted_default" || cat === "permitted_conditional" ? "yes" : cat === "not_permitted" ? "no" : null; }
+  function isAddressed(a) { return a.category !== "not_addressed" && a.category !== "not_available"; }
+  function tierOrder(p) { return p.tier_order || Object.keys(p.tiers || {}); }
+  function tierName(p, k) { var t = p.tiers[k]; return t.short || t.label || k; }
+  function snap(p, url) { return (p.snapshots || {})[url] || null; }
+  function savedHref(p, url) { var s = snap(p, url); return state.build.texts && s && s.snapshot_path ? s.snapshot_path : null; }
+
+  function readHash() {
+    var h = {};
+    location.hash.replace(/^#/, "").split("&").forEach(function (kv) { var x = kv.split("="); if (x[0]) h[decodeURIComponent(x[0])] = decodeURIComponent(x[1] || ""); });
+    return h;
+  }
+  function writeHash() {
+    var h = "#provider=" + encodeURIComponent(state.provider) + "&tier=" + encodeURIComponent(state.tier);
+    if (location.hash !== h) history.replaceState(null, "", h);
+  }
+
+  // what one cell holds: every governing document's state for this tier and dimension
+  function cellModel(p, tierKey, dim) {
+    var t = p.tiers[tierKey], docs = t.governing_document || [];
+    if (t.status === "document_not_located" || !docs.length) return { notLocated: true, docs: [] };
+    var answers = (t.answers || []).filter(function (a) { return a.dimension === dim; });
+    var rows = docs.map(function (d) {
+      var a = answers.filter(function (x) { return x.source_url === d.url; })[0] || null;
+      var s = snap(p, d.url);
+      var state = a ? (isAddressed(a) ? "addressed" : a.category) : (!s || !s.snapshot_path ? "unread" : "unchecked");
+      return { doc: d, answer: a, state: state };
+    });
+    var addressed = rows.filter(function (r) { return r.state === "addressed"; });
+    var pols = addressed.map(function (r) { return polarity(r.answer.category); });
+    var consistent = addressed.length > 1 && pols.every(function (x) { return x && x === pols[0]; });
+    return { docs: rows, addressed: addressed, consistent: consistent, multi: docs.length > 1 };
+  }
+
+  // tiers whose answers are byte-identical (computed from the data, never assumed)
+  function tierSignature(p, k) {
+    var t = p.tiers[k], ans = (t.answers || []).filter(function (a) { return !HIDDEN[a.dimension]; });
+    if (!ans.some(isAddressed)) return null;
+    var key = ans.map(function (a) { return JSON.stringify(a); }).sort();
+    return JSON.stringify([(t.governing_document || []).map(function (d) { return d.url; }), key]);
+  }
+
+  // ---------- popover (row help)
+  function closePopover() { if (popover) { popover.remove(); popover = null; } }
+  function openPopover(btn, text) {
+    if (popover && popover._for === btn) { closePopover(); return; }
+    closePopover();
+    popover = el("div", { class: "popover", role: "tooltip", text: text });
+    popover._for = btn;
+    document.body.appendChild(popover);
+    var r = btn.getBoundingClientRect();
+    var left = Math.min(window.scrollX + r.left, window.scrollX + document.documentElement.clientWidth - popover.offsetWidth - 12);
+    popover.style.left = Math.max(12, left) + "px";
+    popover.style.top = (window.scrollY + r.bottom + 6) + "px";
+  }
+  document.addEventListener("click", function (e) { if (popover && !popover.contains(e.target) && e.target !== popover._for) closePopover(); });
+
+  function helpButton(label, text) {
+    var b = el("button", { class: "help", type: "button", "aria-label": "About: " + label, text: "i" });
+    b.addEventListener("click", function (e) { e.stopPropagation(); openPopover(b, text); });
+    return b;
+  }
+
+  // ---------- drawer
+  function closeDrawer() {
+    var layer = document.getElementById("layer");
+    var d = layer.querySelector(".drawer"), b = layer.querySelector(".backdrop");
+    if (!d) return;
+    d.classList.remove("open"); b.classList.remove("open");
+    var done = function () { layer.textContent = ""; };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) done(); else setTimeout(done, 220);
+    document.body.style.overflow = "";
+    if (lastTrigger) lastTrigger.focus();
+  }
+
+  function metaList(p, a) {
+    var dl = el("dl");
+    function row(k, v) { dl.appendChild(el("dt", { text: k })); dl.appendChild(el("dd", null, [v])); }
+    if (a.clause_ref) row("Clause", a.clause_ref);
+    row("Source", el("a", { href: a.source_url, target: "_blank", rel: "noopener", text: a.document }));
+    var saved = savedHref(p, a.source_url), s = snap(p, a.source_url);
+    if (saved) row("Saved copy", el("a", { href: saved, target: "_blank", text: "Copy of " + fmtDate(s.retrieved_at) }));
+    if (a.retrieved_at) row("Checked", fmtDate(a.retrieved_at));
+    return dl;
+  }
+
+  function openDrawer(p, tierKey, dim, trigger) {
+    lastTrigger = trigger;
+    closePopover();
+    var m = cellModel(p, tierKey, dim), dimInfo = DIMENSIONS.filter(function (d) { return d[0] === dim; })[0];
+    var layer = document.getElementById("layer");
+    layer.textContent = "";
+    var backdrop = el("div", { class: "backdrop" });
+    var drawer = el("aside", { class: "drawer", role: "dialog", "aria-modal": "true", "aria-labelledby": "drawer-title" });
+    var close = el("button", { class: "close", type: "button", "aria-label": "Close", text: "×" });
+    close.addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", closeDrawer);
+    drawer.appendChild(close);
+    drawer.appendChild(el("h2", { id: "drawer-title", text: dimInfo[1] }));
+    drawer.appendChild(el("p", { class: "tier", text: (p.display_name || p.provider) + " · " + (p.tiers[tierKey].label || tierKey) }));
+
+    if (m.notLocated) {
+      drawer.appendChild(el("p", { class: "note", text: "Not available: the document that governs this plan has not been located, so nothing is reported." }));
+      (p.tiers[tierKey].notes || []).forEach(function (n) { drawer.appendChild(el("p", { class: "note", text: n })); });
+    }
+    m.docs.forEach(function (r) {
+      var b = el("section", { class: "block" });
+      b.appendChild(el("h3", { text: r.doc.name }));
+      if (r.state === "addressed") {
+        var a = r.answer, s = snap(p, a.source_url);
+        b.appendChild(el("p", { class: "answer", text: a.answer }));
+        if (a.detail) b.appendChild(el("p", { class: "detail", text: a.detail }));
+        if (a.quote) b.appendChild(el("blockquote", { text: a.quote.replace(/\s*\.\.\.\s*/g, "\n") }));
+        b.appendChild(metaList(p, a));
+        if (a.document_changed_since) b.appendChild(el("p", { class: "note changed", text: "This document changed since the previous check" + (a.retrieved_at ? " (" + fmtDate(a.retrieved_at) + ")" : "") + ": a new version was saved on " + fmtDate(a.document_changed_since) + ", and this answer has not yet been re-read against it." }));
+        if (s && s.scope === "excerpt") b.appendChild(el("p", { class: "note", text: "Only part of this document could be read." }));
+      } else if (r.state === "not_addressed") {
+        b.appendChild(el("p", { class: "note", text: "This document does not address this dimension." }));
+        if (r.answer.document_changed_since) b.appendChild(el("p", { class: "note changed", text: "This document changed since the previous check (new version " + fmtDate(r.answer.document_changed_since) + "); it may now address this." }));
+      } else if (r.state === "not_available") {
+        b.appendChild(el("p", { class: "note", text: r.answer.answer }));
+      } else if (r.state === "unread") {
+        b.appendChild(el("p", { class: "note", text: "This document could not be read, so this dimension has not been checked against it." }));
+      } else {
+        b.appendChild(el("p", { class: "note", text: "Not yet checked against this document." }));
+      }
+      drawer.appendChild(b);
+    });
+    if (m.addressed && m.addressed.length > 1) {
+      drawer.appendChild(el("p", { class: "summary", text: m.consistent ? "Consistent across documents." : "These documents differ." }));
+    }
+
+    layer.appendChild(backdrop);
+    layer.appendChild(drawer);
+    document.body.style.overflow = "hidden";
+    requestAnimationFrame(function () { backdrop.classList.add("open"); drawer.classList.add("open"); close.focus(); });
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (popover) { closePopover(); return; }
+    closeDrawer();
+  });
+  // keep keyboard focus inside the open drawer
+  document.addEventListener("focusin", function (e) {
+    var d = document.querySelector(".drawer.open");
+    if (d && !d.contains(e.target)) { var c = d.querySelector(".close"); if (c) c.focus(); }
+  });
+
+  // ---------- cell
+  function cellContent(p, tierKey, dim) {
+    var m = cellModel(p, tierKey, dim), out = [];
+    if (m.notLocated) return [el("span", { class: "na", text: "Not available: governing document not located" })];
+    function one(r, withTag) {
+      var a = r.answer;
+      var s = el("span", { class: "one" });
+      if (withTag) s.appendChild(el("span", { class: "tag", text: r.doc.name }));
+      s.appendChild(el("span", { class: "ans-text", text: a.answer }));
+      if (a.document_changed_since) s.appendChild(el("span", { class: "dot", title: "This document changed since the previous check", "aria-label": "(document changed since the previous check)", text: "•" }));
+      return s;
+    }
+    if (!m.addressed.length) {
+      var unread = m.docs.filter(function (r) { return r.state === "unread"; });
+      var na = m.docs.filter(function (r) { return r.state === "not_available"; });
+      if (unread.length || na.length) out.push(el("span", { class: "na", text: "Not available: " + (unread.length === m.docs.length ? "the documents could not be read" : "not every document could be read") }));
+      else out.push(el("span", { class: "na", text: "Not addressed" }));
+      return out;
+    }
+    if (m.addressed.length === 1 || m.consistent) {
+      out.push(one(m.addressed[0], m.multi));
+      if (m.consistent) out.push(el("span", { class: "cellnote", text: (m.addressed.length - 1) + (m.addressed.length === 2 ? " other document agrees." : " other documents agree.") }));
+    } else {
+      m.addressed.forEach(function (r) { out.push(one(r, true)); });
+      out.push(el("span", { class: "cellnote", text: "These documents differ." }));
+    }
+    if (m.docs.some(function (r) { return r.state === "unread"; })) out.push(el("span", { class: "cellnote", text: "Some documents could not be read." }));
+    return out;
+  }
+
+  // ---------- page
+  function render() {
+    var p = state.providers[state.provider], main = document.getElementById("main");
+    main.textContent = "";
+    closePopover();
+    if (!p) { main.appendChild(el("p", { class: "status", text: "This provider's data could not be loaded." })); return; }
+    var name = p.display_name || p.provider;
+    document.title = name + " Notice Review";
+    var tiers = tierOrder(p);
+    if (state.tier !== "all" && tiers.indexOf(state.tier) < 0) state.tier = PHONE.matches ? tiers[0] : "all";
+    writeHash();
+
+    // masthead
+    var allDocs = [], seen = {};
+    tiers.forEach(function (k) { (p.tiers[k].governing_document || []).forEach(function (d) { if (!seen[d.url]) { seen[d.url] = 1; allDocs.push(d); } }); });
+    var mast = el("div", { class: "stack" }, [el("section", { class: "card masthead" })]);
+    var card = mast.firstChild;
+    card.appendChild(el("h1", { text: name }));
+    var line = el("p", { class: "docs-line" });
+    allDocs.forEach(function (d, i) {
+      if (i) line.appendChild(document.createTextNode(i === allDocs.length - 1 ? " and " : ", "));
+      line.appendChild(el("a", { href: savedHref(p, d.url) || d.url, target: "_blank", rel: "noopener", text: d.name }));
+    });
+    line.appendChild(document.createTextNode((allDocs.length ? ", " : "") + "reviewed across " + tiers.length + (tiers.length === 1 ? " tier." : " tiers.") + (p.retrieved_at ? " Reviewed " + fmtDate(p.retrieved_at) + "." : "")));
+    card.appendChild(line);
+    card.appendChild(el("p", { class: "hint", text: state.build.texts ? "Document names link to the copy saved at review time." : "Document names link to the live documents." }));
+    if (p.regional_note) card.appendChild(el("p", { class: "regional", text: p.regional_note }));
+    main.appendChild(mast);
+
+    // tier tabs
+    var tabs = el("div", { class: "pills small", role: "tablist", "aria-label": "Plans" });
+    [["all", "All tiers"]].concat(tiers.map(function (k) { return [k, tierName(p, k)]; })).forEach(function (pair) {
+      var b = el("button", { class: "pill", role: "tab", type: "button", "aria-selected": String(state.tier === pair[0]), text: pair[1] });
+      b.addEventListener("click", function () { state.tier = pair[0]; render(); });
+      tabs.appendChild(b);
+    });
+    main.appendChild(tabs);
+
+    // matrix
+    var shown = state.tier === "all" ? tiers : [state.tier];
+    var sigs = {}, firstOf = {};
+    tiers.forEach(function (k) { var s = tierSignature(p, k); sigs[k] = s; if (s && !(s in firstOf)) firstOf[s] = k; });
+    function sameAs(k) { var s = sigs[k]; return s && firstOf[s] !== k ? firstOf[s] : null; }
+    function inGroup(k) { var s = sigs[k]; return s && tiers.filter(function (x) { return sigs[x] === s; }).length > 1; }
+    function groupStart(k) { var s = sigs[k]; return inGroup(k) && firstOf[s] === k; }
+
+    var table = el("table", { class: "matrix" });
+    var colgroup = el("colgroup", null, [el("col", { class: "rowhead-col" })]);
+    shown.forEach(function () { colgroup.appendChild(el("col")); });
+    table.appendChild(colgroup);
+    var thead = el("thead"), hr = el("tr");
+    hr.appendChild(el("th", { scope: "col", class: "rowhead", text: "" }));
+    shown.forEach(function (k) {
+      var th = el("th", { scope: "col", class: (state.tier === "all" && inGroup(k) ? "same" : "") + (state.tier === "all" && groupStart(k) ? " group-start" : "") }, [tierName(p, k)]);
+      var twin = sameAs(k);
+      if (twin && state.tier === "all") th.appendChild(helpButton(tierName(p, k), tierName(p, k) + " shows the same answers as " + tierName(p, twin) + "; their governing documents don't distinguish between them."));
+      hr.appendChild(th);
+    });
+    thead.appendChild(hr);
+    var gov = el("tr", { class: "gov" }, [el("th", { scope: "row", text: "Governing document" })]);
+    shown.forEach(function (k) {
+      var docs = p.tiers[k].governing_document || [];
+      gov.appendChild(el("td", null, docs.length ? docs.map(function (d) { return el("span", { text: d.name }); }) : [el("span", { text: "Not located" })]));
+    });
+    thead.appendChild(gov);
+    table.appendChild(thead);
+
+    var tbody = el("tbody");
+    DIMENSIONS.forEach(function (d) {
+      if (HIDDEN[d[0]]) return;
+      var tr = el("tr");
+      var th = el("th", { scope: "row", class: "rowhead" }, [el("span", { class: "label", text: d[1] })]);
+      th.appendChild(helpButton(d[1], d[2]));
+      tr.appendChild(th);
+      shown.forEach(function (k) {
+        var td = el("td", { class: (state.tier === "all" && inGroup(k) ? "same" : "") + (state.tier === "all" && groupStart(k) ? " group-start" : "") });
+        var btn = el("button", { class: "cellbtn", type: "button", "aria-label": d[1] + ", " + (p.tiers[k].label || k) + ": open details" }, cellContent(p, k, d[0]));
+        btn.addEventListener("click", function () { openDrawer(p, k, d[0], btn); });
+        td.appendChild(btn);
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    main.appendChild(el("div", { class: "table-card" }, [table]));
+
+    // notes, documents, gaps
+    var noteOrder = [], noteTiers = {};
+    shown.forEach(function (k) { (p.tiers[k].notes || []).forEach(function (n) { if (!noteTiers[n]) { noteTiers[n] = []; noteOrder.push(n); } noteTiers[n].push(tierName(p, k)); }); });
+    if (noteOrder.length) {
+      main.appendChild(el("h2", { class: "section-title", text: "Notes" }));
+      var nb = el("div", { class: "notes" });
+      noteOrder.forEach(function (n) { nb.appendChild(el("p", { text: (shown.length > 1 && noteTiers[n].length < shown.length ? noteTiers[n].join(", ") + ": " : "") + n })); });
+      main.appendChild(nb);
+    }
+    main.appendChild(el("h2", { class: "section-title", text: "Documents" }));
+    var ul = el("ul", { class: "doclist" });
+    allDocs.forEach(function (d) {
+      var s = snap(p, d.url) || {}, li = el("li");
+      var used = tiers.filter(function (k) { return (p.tiers[k].governing_document || []).some(function (x) { return x.url === d.url; }); }).map(function (k) { return tierName(p, k); });
+      li.appendChild(el("a", { href: d.url, target: "_blank", rel: "noopener", text: d.name }));
+      li.appendChild(document.createTextNode(" · " + used.join(", ")));
+      if (d.why) li.appendChild(el("div", { class: "why", text: d.why }));
+      var status = !s.snapshot_path ? (s.status === "blocked" ? "Could not be read: the site refuses automated access. Waiting for a hand-saved copy." : "Not yet saved.")
+        : (s.version_marker ? s.version_marker + " · " : "") + "saved " + fmtDate(s.retrieved_at) + (s.last_confirmed && s.last_confirmed !== s.retrieved_at ? " · unchanged as of " + fmtDate(s.last_confirmed) : "") + (s.scope === "excerpt" ? " · only partly read" : "");
+      li.appendChild(el("div", { class: "m", text: status }));
+      if (state.build.texts && s.versions && s.versions.length) {
+        var v = el("div", { class: "m" }, ["Saved versions: "]);
+        s.versions.slice().reverse().forEach(function (x, i) {
+          if (i) v.appendChild(document.createTextNode(", "));
+          v.appendChild(el("a", { href: x.path, target: "_blank", text: fmtDate(x.date) + (x.folder !== x.date ? " (" + x.folder.slice(11) + ")" : "") }));
+        });
+        li.appendChild(v);
+      }
+      ul.appendChild(li);
+    });
+    main.appendChild(ul);
+    if ((p.known_gaps || []).length || (p.watch_for || []).length) {
+      main.appendChild(el("h2", { class: "section-title", text: "Known gaps and things to watch" }));
+      var g = el("div", { class: "notes" });
+      (p.known_gaps || []).forEach(function (x) { g.appendChild(el("p", { text: x })); });
+      (p.watch_for || []).forEach(function (x) { g.appendChild(el("p", { text: "Watch for: " + x })); });
+      main.appendChild(g);
+    }
+
+    // disclaimer
+    var disc = el("div", { class: "disclaimer" }, [el("div", { class: "stack" }, [el("div", { class: "card" }, [el("p", {
+      text: "This review is generated from " + name + "'s published notices" + (p.retrieved_at ? ", retrieved on " + fmtDate(p.retrieved_at) : "") + ". It reports what those documents permit. It is general information, not legal advice, and not a statement about what the company does in practice. Notices change; check the retrieval date."
+    })])])]);
+    main.appendChild(disc);
+  }
+
+  function renderTabs() {
+    var nav = document.getElementById("providers");
+    nav.textContent = "";
+    state.config.providers.forEach(function (id) {
+      var p = state.providers[id];
+      var b = el("button", { class: "pill", role: "tab", type: "button", "aria-selected": String(state.provider === id), text: p ? (p.display_name || id) : id });
+      b.addEventListener("click", function () {
+        state.provider = id;
+        state.tier = PHONE.matches && state.providers[id] ? tierOrder(state.providers[id])[0] : "all";
+        renderTabs(); render();
+      });
+      nav.appendChild(b);
+    });
+  }
+
+  function renderFooter() {
+    var c = state.config, f = document.getElementById("footer");
+    var pub = c.publication_url ? el("a", { href: c.publication_url, text: c.publication }) : document.createTextNode(c.publication || "");
+    f.appendChild(el("p", null, ["Published by ", pub, ". Every answer rests on a verbatim quote checked against a dated saved copy of the document; where no passage is found, the answer is “Not addressed”."]));
+    if (state.build.built_at) f.appendChild(el("p", { text: "Built " + fmtDate(state.build.built_at) + "." }));
+  }
+
+  getJSON("config.json").then(function (config) {
+    state.config = config;
+    document.getElementById("pub").textContent = (config.publication || "") + (config.title ? " · " + config.title : "");
+    return Promise.all([
+      getJSON("build.json").catch(function () { return { texts: true }; }),
+      Promise.all(config.providers.map(function (id) {
+        return getJSON("providers/" + id + ".json").then(function (d) { state.providers[id] = d; }, function () { state.providers[id] = null; });
+      }))
+    ]);
+  }).then(function (res) {
+    state.build = res[0];
+    var h = readHash();
+    state.provider = state.providers[h.provider] ? h.provider : state.config.providers[0];
+    var p = state.providers[state.provider];
+    state.tier = h.tier || (PHONE.matches && p ? tierOrder(p)[0] : "all");
+    renderTabs(); render(); renderFooter();
+  }).catch(function (e) {
+    var m = document.getElementById("main");
+    m.textContent = "";
+    m.appendChild(el("p", { class: "status", text: "The data could not be loaded (" + e.message + "). If you opened this file directly, serve the folder over HTTP instead." }));
+  });
+})();
+</script>
+</body>
+</html>

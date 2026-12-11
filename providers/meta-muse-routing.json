@@ -1,0 +1,201 @@
+{
+  "provider": "meta-muse",
+  "display_name": "Meta Muse",
+  "tier_order": [
+    "free",
+    "paid",
+    "api-standard",
+    "api-contributor"
+  ],
+  "tiers": {
+    "free": {
+      "label": "Free",
+      "governing_document": [
+        {
+          "name": "Muse Supplemental Terms of Service",
+          "url": "https://muse.ai/terms",
+          "doc_id": "muse-terms",
+          "why": "Applies to \"the product, tools, services, documentation, content, functionalities and generative AI features that we make available to you through the Muse product\"; its Fees clause covers free access. Users in the European Region, the UK, Australia and New Zealand are referred to a separate version."
+        },
+        {
+          "name": "Muse Privacy Policy",
+          "url": "https://muse.ai/privacy",
+          "doc_id": "muse-privacy",
+          "why": "\"This Muse Privacy Policy adds details specific to Muse\"; it states it takes precedence over the Meta Privacy Policy where the two conflict. Users in the European Region are referred to a separate Muse Privacy Policy (EU)."
+        },
+        {
+          "name": "Meta AI Terms of Service (US version)",
+          "url": "https://www.facebook.com/legal/ai-terms",
+          "doc_id": "meta-ai-terms",
+          "why": "The Muse Terms state: \"By using Muse, you agree to be bound by these Terms, the Meta Terms of Service, the Meta AI Terms of Service\". The archived copy is the US version; UK, Brazil and EU versions differ."
+        },
+        {
+          "name": "Meta Terms of Service",
+          "url": "https://www.facebook.com/terms/",
+          "doc_id": "meta-terms",
+          "why": "Incorporated by the Muse Terms (same sentence). The Muse Terms state the Meta Terms' content licence does not apply to Your Content as used on Muse."
+        },
+        {
+          "name": "Meta Privacy Policy",
+          "url": "https://www.facebook.com/privacy/policy/printable/",
+          "doc_id": "meta-privacy",
+          "why": "The Muse Privacy Policy states: \"The Meta Privacy Policy applies to all Meta Products, including Muse.\" Archived from Meta's printable version, which carries the full text."
+        }
+      ],
+      "notes": [
+        "The Muse Terms state: \"The content licenses in the Meta Terms of Service and Meta AI Terms of Service do not apply to Your Content as used on Muse. Your Content is instead governed by the license below.\" Answers from the Meta Terms and Meta AI Terms are still shown, document by document, so they can be compared.",
+        "The Muse Privacy Policy states: \"If the two policies conflict, this Policy takes precedence.\" (the two policies being the Muse Privacy Policy and the Meta Privacy Policy).",
+        "Checked: none of these documents distinguishes free from paid use for any of the eight dimensions."
+      ],
+      "short": "Free"
+    },
+    "paid": {
+      "label": "Paid personal (Muse Subscription)",
+      "governing_document": [
+        {
+          "name": "Muse Supplemental Terms of Service",
+          "url": "https://muse.ai/terms",
+          "doc_id": "muse-terms",
+          "why": "Applies to \"the product, tools, services, documentation, content, functionalities and generative AI features that we make available to you through the Muse product\"; its Fees clause covers free access. Users in the European Region, the UK, Australia and New Zealand are referred to a separate version."
+        },
+        {
+          "name": "Muse Privacy Policy",
+          "url": "https://muse.ai/privacy",
+          "doc_id": "muse-privacy",
+          "why": "\"This Muse Privacy Policy adds details specific to Muse\"; it states it takes precedence over the Meta Privacy Policy where the two conflict. Users in the European Region are referred to a separate Muse Privacy Policy (EU)."
+        },
+        {
+          "name": "Meta AI Terms of Service (US version)",
+          "url": "https://www.facebook.com/legal/ai-terms",
+          "doc_id": "meta-ai-terms",
+          "why": "The Muse Terms state: \"By using Muse, you agree to be bound by these Terms, the Meta Terms of Service, the Meta AI Terms of Service\". The archived copy is the US version; UK, Brazil and EU versions differ."
+        },
+        {
+          "name": "Meta Terms of Service",
+          "url": "https://www.facebook.com/terms/",
+          "doc_id": "meta-terms",
+          "why": "Incorporated by the Muse Terms (same sentence). The Muse Terms state the Meta Terms' content licence does not apply to Your Content as used on Muse."
+        },
+        {
+          "name": "Meta Privacy Policy",
+          "url": "https://www.facebook.com/privacy/policy/printable/",
+          "doc_id": "meta-privacy",
+          "why": "The Muse Privacy Policy states: \"The Meta Privacy Policy applies to all Meta Products, including Muse.\" Archived from Meta's printable version, which carries the full text."
+        },
+        {
+          "name": "Meta Subscription Terms of Service",
+          "url": "https://www.facebook.com/legal/meta_subs_terms",
+          "doc_id": "meta-subs-terms",
+          "why": "The Muse Terms state: \"Your purchase of, and the subscription relationship under a Muse Subscription are governed by the Meta Subscription Terms of Service.\""
+        }
+      ],
+      "notes": [
+        "The Muse Terms state: \"The content licenses in the Meta Terms of Service and Meta AI Terms of Service do not apply to Your Content as used on Muse. Your Content is instead governed by the license below.\" Answers from the Meta Terms and Meta AI Terms are still shown, document by document, so they can be compared.",
+        "The Muse Privacy Policy states: \"If the two policies conflict, this Policy takes precedence.\" (the two policies being the Muse Privacy Policy and the Meta Privacy Policy).",
+        "Checked separately for this tier: the Muse Terms, Muse Privacy Policy, Meta AI Terms, Meta Terms and Meta Privacy Policy draw no data-use distinction between free and subscription access; the Subscription Terms address billing, cancellation and refunds only.",
+        "The Meta Subscription Terms state: \"If your Meta Subscription includes access to an application programming interface (“API”), your access and use of the API are also governed by the Meta Model API Terms of Service\". The documents do not say whether a Muse Subscription includes API access; if it does, the API columns apply to that use."
+      ],
+      "short": "Paid"
+    },
+    "api-standard": {
+      "label": "API: Standard",
+      "short": "API Standard",
+      "governing_document": [
+        {
+          "name": "Meta Model API Terms of Service",
+          "url": "https://dev.meta.ai/legal/terms-of-service",
+          "doc_id": "meta-api-terms",
+          "why": "Section 5 \"Standard Services\" applies when a Standard Model is used; the Model Designation and Geographic Use Policy (December 8, 2026) lists Muse Image, Muse Spark 1.1–1.3, Muse Voice Transcribe, SAM 3.1, Muse Wonder, Muse Wonder Full, Muse Ember and Muse Ember 1.1 as Standard Models."
+        },
+        {
+          "name": "Meta Model API Data Commitments",
+          "url": "https://dev.meta.ai/legal/commitments",
+          "doc_id": "meta-api-commitments",
+          "why": "Its \"Standard Services\" paragraph and its sections on Content, retention and deletion."
+        },
+        {
+          "name": "Meta Global Processor Terms",
+          "url": "https://www.facebook.com/legal/terms/Meta-Global-Processor-Terms",
+          "doc_id": "meta-global-processor-terms",
+          "why": "Section 5.1 of the API Terms: \"When you use Standard Services, Meta will process applicable data as described in the MGPT.\""
+        },
+        {
+          "name": "Supplemental Zero Data Retention Terms",
+          "url": "https://dev.meta.ai/legal/zero-data-retention-terms",
+          "doc_id": "meta-api-zdr",
+          "why": "Apply \"solely where Meta has enabled Zero Data Retention (“ZDR”) for your Account\"; Section 2.5: \"ZDR does not apply to Contributor Services\"."
+        },
+        {
+          "name": "Meta Privacy Policy",
+          "url": "https://www.facebook.com/privacy/policy/printable/",
+          "doc_id": "meta-privacy",
+          "why": "Section 3.1 of the API Terms: \"The collection and use of your information and data (including account, contact, and website interaction information) when you use the Services are governed by the Privacy Policy.\" For Standard, Content itself is processed under the MGPT."
+        },
+        {
+          "name": "Meta Data Security Terms",
+          "url": "https://www.facebook.com/legal/terms/data_security_terms",
+          "doc_id": "meta-data-security-terms",
+          "why": "Section 14 of the API Terms: \"Meta shall treat your Content and Customer Data in accordance with the Data Security Terms.\""
+        }
+      ],
+      "notes": [
+        "The ZDR Terms apply only when Meta has enabled Zero Data Retention for the account.",
+        "Only the Meta Privacy Policy's general statements are applied to the API. Its statements about \"features that are part of AI at Meta\" are not, because the policy does not name the Meta Model API.",
+        "Not used as a governing document: the Model Designation and Geographic Use Policy (it only decides which models are Standard or Contributor), the Acceptable Use Policy (usage rules), and the Supplemental Managed Accounts Terms (the link in the API Terms resolves to a differently titled document, \"Meta Horizon Managed Solutions Terms of Service\")."
+      ]
+    },
+    "api-contributor": {
+      "label": "API: Contributor",
+      "short": "API Contributor",
+      "governing_document": [
+        {
+          "name": "Meta Model API Terms of Service",
+          "url": "https://dev.meta.ai/legal/terms-of-service",
+          "doc_id": "meta-api-terms",
+          "why": "Section 6 \"Contributor Services\" applies when a Contributor Model is used (Muse Spark 1.2 Contributor, Muse Spark 1.3 Contributor), and by default for a Coding Harness Subscription."
+        },
+        {
+          "name": "Meta Model API Data Commitments",
+          "url": "https://dev.meta.ai/legal/commitments",
+          "doc_id": "meta-api-commitments",
+          "why": "Its \"Discounted Services\" paragraph and its sections on Content, retention and deletion. See the note on the term \"Discounted\"."
+        },
+        {
+          "name": "Meta Privacy Policy",
+          "url": "https://www.facebook.com/privacy/policy/printable/",
+          "doc_id": "meta-privacy",
+          "why": "Section 6.1 of the API Terms: \"Meta will process Content from Contributor Services as described in these Terms and Privacy Policy.\""
+        },
+        {
+          "name": "Meta Data Security Terms",
+          "url": "https://www.facebook.com/legal/terms/data_security_terms",
+          "doc_id": "meta-data-security-terms",
+          "why": "Section 14 of the API Terms: \"Meta shall treat your Content and Customer Data in accordance with the Data Security Terms.\""
+        }
+      ],
+      "notes": [
+        "The Data Commitments page uses the term \"Discounted Services\", which no current document defines. The October 2026 version of the Supplemental ZDR Terms (archived 2026-10-21) linked it to Section 6 of the API Terms (\"Contributor Services\"): \"ZDR does not apply to Discounted Services or to any Content processed using Discounted Models, which are governed by Section 6 of the Terms.\" The current ZDR Terms (last updated 10/22/2026) use \"Contributor Services\" in the same place.",
+        "Using the Services through a Coding Harness Subscription counts as Contributor by default (API Terms, Section 3.3).",
+        "Only the Meta Privacy Policy's general statements are applied to the API. Its statements about \"features that are part of AI at Meta\" are not, because the policy does not name the Meta Model API.",
+        "Not used as a governing document: the Model Designation and Geographic Use Policy (it only decides which models are Standard or Contributor), the Acceptable Use Policy (usage rules), and the Supplemental Managed Accounts Terms (the link in the API Terms resolves to a differently titled document, \"Meta Horizon Managed Solutions Terms of Service\")."
+      ]
+    }
+  },
+  "known_gaps": [
+    "No business, team or enterprise tier is named in the Muse Terms.",
+    "Meta AI Terms: only the US version is archived. The UK, Brazil and EU versions are separate documents.",
+    "Out of scope: Muse Device Supplemental Terms (hardware), Muse Gadget SDK token terms, Community Payment Terms (billing), the \"AI at Meta\" explainer page, help-centre articles.",
+    "Meta Privacy Policy: the interactive page keeps sections collapsed; the printable version is archived instead (the partial capture is kept as an excerpt).",
+    "Supplemental Managed Accounts Terms: incorporated by the Meta Model API Terms, but the link they give redirects to the \"Meta Horizon Managed Solutions Terms of Service\", a differently titled document. Not used until the right document is located.",
+    "Meta Global Processor Terms: the jurisdiction-specific terms (Europe, USA, LATAM/AMET/Canada, APAC) and the Global Data Transfer Addendum they incorporate have not been reviewed.",
+    "The Meta Privacy Policy's statements about \"features that are part of AI at Meta\" are not applied to the API, because the policy does not name the Meta Model API.",
+    "Muse now publishes separate regional versions: the Muse Privacy Policy (EU) and the Muse Supplemental Terms of Service (EU/UK/Australia/New Zealand). Only the US versions are reviewed."
+  ],
+  "watch_for": [
+    "Muse Privacy Policy describes a future \"Muse Confidential VM\". Watch for a policy update when it launches.",
+    "Muse Wonder (announced 2026-10-12) may arrive with new terms.",
+    "Meta AI Terms effective May 13, 2026; Meta Privacy Policy effective July 23, 2026; Meta Terms effective January 1, 2025.",
+    "The Data Commitments page still says \"Discounted Services\" while the API Terms say \"Contributor Services\"; watch for the page to be updated."
+  ],
+  "regional_note": "Only the US versions were reviewed: the Meta AI Terms, the Muse Terms and the Muse Privacy Policy each have separate versions for other regions (the UK, Brazil and the European Region for the Meta AI Terms; the EU, UK, Australia and New Zealand for Muse)."
+}

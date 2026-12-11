@@ -1,0 +1,40 @@
+{
+  "provider": "instinct",
+  "display_name": "Instinct",
+  "tier_order": [
+    "free"
+  ],
+  "regional_note": "The Privacy Policy has added sections for the European Economic Area and United Kingdom, the United States and India, and the Terms have an India Addendum. The Terms also state that some sections, including dispute resolution (Section 9), do not apply to Consumers in the EU or UK. The cells use the general sections.",
+  "tiers": {
+    "free": {
+      "label": "Free",
+      "short": "Free",
+      "governing_document": [
+        {
+          "name": "Instinct Terms of Service",
+          "url": "https://instinct.com/terms",
+          "doc_id": "terms",
+          "why": "Govern \"your access to and use of Instinct\", defined as the Website and the AI-powered personal assistant. Section 4: \"Instinct is currently available without charge to you.\""
+        },
+        {
+          "name": "Instinct Privacy Policy",
+          "url": "https://instinct.com/privacy-policy",
+          "doc_id": "privacy-policy",
+          "why": "Describes how information is collected, used and disclosed through the website, the mobile applications and the AI-powered personal assistant; the Terms point to it in Section 5."
+        }
+      ],
+      "notes": [
+        "The documents name the provider \"Spear Street Technology, Inc.\" (d/b/a Instinct).",
+        "The Terms describe no paid plan. They reserve the right to introduce fees (\"we reserve the right, at any time, to introduce fees for access to or use of Instinct\").",
+        "Business use runs under the same Terms: \"If you are using Instinct on behalf of a company, we hereby permit you to use Instinct solely for that entity’s internal and lawful business purposes.\""
+      ]
+    }
+  },
+  "known_gaps": [
+    "Not reviewed: the Acceptable Use Policy (usage rules) and the SMS/Text Messaging Terms, which the Terms incorporate by reference for text messages.",
+    "Human review is \"Not addressed\": the Terms say calls \"may be recorded and processed for quality assurance\" and refer to material \"flagged for safety review\", but neither document says people read conversations."
+  ],
+  "watch_for": [
+    "Fees may be introduced; a paid plan would need its own column once its terms exist."
+  ]
+}
