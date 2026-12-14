@@ -36,7 +36,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
         },
@@ -120,7 +120,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
         },
@@ -132,7 +132,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
         },
@@ -180,7 +180,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
         },
@@ -237,7 +237,7 @@
       "status": "ok",
       "hash": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
       "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-14",
       "snapshot_path": "archive/instinct/terms/2026-12-11/text.txt",
       "scope": "full",
       "version_marker": "Last revised on November 17, 2026",
@@ -258,7 +258,7 @@
       "status": "ok",
       "hash": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c",
       "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-14",
       "snapshot_path": "archive/instinct/privacy-policy/2026-12-11/text.txt",
       "scope": "full",
       "version_marker": "Last revised on December 1, 2026",
@@ -279,9 +279,9 @@
     "https://instinct.com/terms": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
     "https://instinct.com/privacy-policy": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
   },
-  "retrieved_at": "2026-12-11",
+  "retrieved_at": "2026-12-14",
   "verification_summary": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-14",
     "quotes_checked": 12,
     "misses": 0,
     "passed": true

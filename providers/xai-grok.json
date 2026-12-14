@@ -118,8 +118,8 @@
           "clause_ref": "2. Personal information we collect: User Content; 3. How we may use personal information",
           "retrieved_at": "2026-10-20",
           "category": "permitted_default",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "training_outputs",
@@ -131,8 +131,8 @@
           "clause_ref": "2. User Content; 3. How we may use personal information",
           "retrieved_at": "2026-10-20",
           "category": "permitted_default",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "human_review",
@@ -142,49 +142,49 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "retention_period",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
           "answer": "Within 30 days for deleted conversations, deleted accounts and Private Chat; otherwise as long as there is an ongoing legitimate business need.",
-          "detail": "The policy states that deleted conversations, deleted accounts and Private Chat conversations are deleted within 30 days unless they need to be kept longer for legal, compliance or safety purposes. The policy permits keeping other personal information where there is an ongoing legitimate business need, and longer for legal reasons such as court orders or ongoing legal claims.",
-          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nif we receive a court order, we would retain your information for longer than our usual retention periods\nwe would retain your information if there was an ongoing legal claim and the information was relevant to the claim",
+          "detail": "The policy states that deleted conversations, deleted accounts and Private Chat conversations are deleted within 30 days unless they need to be kept longer for legal, compliance or safety purposes. The policy permits keeping other personal information where there is an ongoing legitimate business need, and longer for legal reasons such as court orders or ongoing legal claims. A visitor identifier shared with Anysphere may be kept by Anysphere in a cookie on cursor.com for up to 7 days.",
+          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nif we receive a court order, we would retain your information for longer than our usual retention periods\nwe would retain your information if there was an ongoing legal claim and the information was relevant to the claim\nWhere a visitor identifier is shared with Anysphere as described in section 4, Anysphere may keep it in a cookie on cursor.com for up to 7 days.",
           "clause_ref": "5. Retention of personal information",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "stated",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "deletion_effective",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
           "answer": "Generally, yes, the policy states deleted conversations and accounts are deleted within 30 days unless needed for legal, compliance or safety purposes.",
-          "detail": "The policy states that if the user deletes conversations or the account, the data is deleted within 30 days, with an exception for legal, compliance or safety purposes. Personal information may be exempt from requests, for example to comply with legal obligations or for legal claims, and de-identified or pseudoanonymized information may be kept and used.",
-          "quote": "if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nWe will maintain and use pseudoanonymized or de-identified information in pseudoanonymized or de-identified form\nPlease note, however, that your personal information may be exempt from such requests in certain circumstances, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.",
+          "detail": "The policy states that if the user deletes conversations or the account, the data is deleted within 30 days, with an exception for legal, compliance or safety purposes. Personal information may be exempt from requests, for example to comply with legal obligations or for legal claims, and de-identified or pseudoanonymized information may be kept and used. Turning cookies off stops further sharing with Anysphere, but the policy states it is not a way to remove an identifier already shared, and a record Anysphere has already made is not removed.",
+          "quote": "if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nWe will maintain and use pseudoanonymized or de-identified information in pseudoanonymized or de-identified form\nPlease note, however, that your personal information may be exempt from such requests in certain circumstances, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.\nTurning the advertising or analytics cookies off on grok.com stops further sharing as described in section 4.\nIt does not remove an identifier that has already been shared: the cookie on cursor.com remains for up to 7 days, Anysphere may still record the identifier if you sign in to the app in that time, and a record that has already been made is not removed.",
           "clause_ref": "5. Retention; 3. How we may use personal information",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_conditional",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "third_party_sharing",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
-          "answer": "Generally, yes, the policy permits disclosure to service providers, related companies, in business transfers, for legal purposes and to third parties the user interacts with.",
-          "detail": "The named recipients are: contracted service providers (hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services); other companies in connection with a merger, financing, acquisition, bankruptcy or similar transaction; recipients for legal purposes; related companies; and third parties the user interacts with or shares with, such as through the X platform. Information shared with third parties is governed by their own terms and policies.",
-          "quote": "To our contracted service providers: To assist in providing the Service to you or performing business operations, we provide your personal information to service providers including providers of hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services\nIn connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company.\nTo our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.\nTo third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party’s terms and policies.\nFor legal purposes: To (i) comply with laws or to respond to lawful requests and legal process",
+          "answer": "Generally, yes, the policy permits disclosure to service providers, related companies, in business transfers, for legal purposes, to third parties the user interacts with, and to Anysphere.",
+          "detail": "The named recipients are: contracted service providers (hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services); other companies in connection with a merger, financing, acquisition, bankruptcy or similar transaction; recipients for legal purposes; related companies; third parties the user interacts with or shares with, such as through the X platform; and Anysphere. When advertising and analytics cookies are both on for grok.com and the Grok Bot desktop app is downloaded there, the visitor identifier stored in the browser may be shared with Anysphere, which operates the app's sign-in on cursor.com, to measure which visits and ads lead to downloads and sign-ins; Anysphere's privacy policy applies to its handling of the identifier.",
+          "quote": "To our contracted service providers: To assist in providing the Service to you or performing business operations, we provide your personal information to service providers including providers of hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services\nIn connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company.\nTo our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.\nTo third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party’s terms and policies.\nFor legal purposes: To (i) comply with laws or to respond to lawful requests and legal process\nTo Anysphere: If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, which operates the app’s sign-in on cursor.com, so that we and Anysphere can measure which visits and ads lead to Grok Bot downloads and sign-ins to the app.\nAnysphere’s privacy policy applies to its handling of the identifier.",
           "clause_ref": "4. How we may disclose personal information",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_default",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "output_ownership",
@@ -194,23 +194,23 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "user_controls",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
           "answer": "Generally, yes, the policy names access, correction, deletion and other rights, depending on where the user is located.",
-          "detail": "The named rights are: access, correct, update or delete personal information; a correction request where Output contains inaccurate personal information; withdrawing consent; requests through an Authorized Agent; freedom from discrimination; and appealing a decision on a rights request. The policy also names deleting conversations or the account, Private Chat (conversations deleted within 30 days), consent before precise location is collected, and exercising some rights in the Service, others through https://x.ai/privacy-portal/.",
-          "quote": "Depending on where you are located and subject to applicable legal exceptions, you may have certain rights in relation to your personal information.\nYou may have the right to request to access, correct, update or delete your personal information, subject to certain applicable legal exceptions.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nthen you can withdraw your consent at any time.\nThe right to submit certain privacy requests through an Authorized Agent.\nThe right to be free from discrimination for exercising the rights afforded to you under applicable privacy laws.\nThe right to appeal a decision we make about your rights request.\nif you choose to delete any or all of your conversations or if you choose to delete your account\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days\nWe obtain your consent prior to collecting precise location information.\nSome of these rights may be exercised in the SpaceXSI Service but for others you will need to submit a request at https://x.ai/privacy-portal/",
+          "detail": "The named rights are: access, correct, update or delete personal information; a correction request where Output contains inaccurate personal information; withdrawing consent; requests through an Authorized Agent; freedom from discrimination; and appealing a decision on a rights request. The policy also names deleting conversations or the account, Private Chat (conversations deleted within 30 days), consent before precise location is collected, exercising some rights in the Service and others through https://x.ai/privacy-portal/, turning off advertising or analytics cookies in the cookie settings to stop sharing a visitor identifier with Anysphere, and a \"Do Not Track\" or Global Privacy Control signal, which also stops that sharing.",
+          "quote": "Depending on where you are located and subject to applicable legal exceptions, you may have certain rights in relation to your personal information.\nYou may have the right to request to access, correct, update or delete your personal information, subject to certain applicable legal exceptions.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nthen you can withdraw your consent at any time.\nThe right to submit certain privacy requests through an Authorized Agent.\nThe right to be free from discrimination for exercising the rights afforded to you under applicable privacy laws.\nThe right to appeal a decision we make about your rights request.\nif you choose to delete any or all of your conversations or if you choose to delete your account\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days\nWe obtain your consent prior to collecting precise location information.\nSome of these rights may be exercised in the SpaceXSI Service but for others you will need to submit a request at https://x.ai/privacy-portal/\nYou can turn them off at any time in your cookie settings (see our Cookie Policy), and we then stop sharing the identifier in this way.\nWhen your browser sends a \"Do Not Track\" or Global Privacy Control signal, we do not share your visitor identifier with Anysphere in the way described in section 4.",
           "clause_ref": "9. Privacy rights and choices; 5. Retention; 2. Location data",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_conditional",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "training_inputs",
@@ -222,8 +222,8 @@
           "clause_ref": "13.2 Legal basis; 13.4 Your rights",
           "retrieved_at": "2026-10-20",
           "category": "permitted_default",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "training_outputs",
@@ -233,10 +233,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "human_review",
@@ -246,10 +246,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "retention_period",
@@ -259,10 +259,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "deletion_effective",
@@ -274,21 +274,21 @@
           "clause_ref": "13.4 Your rights",
           "retrieved_at": "2026-10-20",
           "category": "permitted_conditional",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "third_party_sharing",
           "document": "Europe Privacy Policy Addendum",
           "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
-          "answer": "Generally, yes, the addendum names sharing parts of Input Data with Brave Software and use of listed service providers and payment processors.",
-          "detail": "The addendum states parts of Input Data are shared with Brave Software, Inc. to include Brave's search results. It names Google Payments, Apple Pay and Stripe for payment processing, and service providers listed on the subprocessor page. It states all personal information is processed in the United States.",
-          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.\nWe have Google Payments, Apple Pay and Stripe conduct payment processing services\nWe use service providers that may be involved in processing personal information as listed on our subprocessor page.\nWe process all of your personal information in the United States, where we maintain our primary data centers.",
+          "answer": "Generally, yes, the addendum names sharing parts of Input Data with Brave Software, a visitor identifier with Anysphere with consent, and use of service providers.",
+          "detail": "The addendum states parts of Input Data are shared with Brave Software, Inc. to include Brave's search results, and names Google Payments, Apple Pay and Stripe for payment processing and service providers listed on the subprocessor page. Where the user has consented by allowing both advertising and analytics cookies and then downloads the Grok Bot desktop app on grok.com, the visitor identifier may be shared with Anysphere, which is based in the USA. It states all personal information is processed in the United States.",
+          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.\nWe have Google Payments, Apple Pay and Stripe conduct payment processing services\nWe use service providers that may be involved in processing personal information as listed on our subprocessor page.\nWe process all of your personal information in the United States, where we maintain our primary data centers.\nWhere you have consented as described in section 13.2 and then download the Grok Bot desktop app on grok.com, we may share the visitor identifier with Anysphere, which is based in the USA and operates the app’s sign-in on cursor.com.",
           "clause_ref": "13.3 Our service providers",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_default",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "output_ownership",
@@ -298,23 +298,23 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "user_controls",
           "document": "Europe Privacy Policy Addendum",
           "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
           "answer": "Generally, yes, the addendum names European data rights, including objecting to model training in settings.",
-          "detail": "The named rights are: access, correct, update or request deletion; a correction request where Output contains inaccurate personal information; objecting to processing based on legitimate interests; restriction; portability; objecting to training in settings; opting out of marketing and of profiling for direct marketing; withdrawing consent; complaining to a supervisory authority; and, in France, instructions to keep, destroy or disclose personal information after death. Some rights may be exercised through a SpaceXSI account, and others through https://x.ai/privacy-portal/.",
-          "quote": "You may access, correct, update, or request deletion of your personal information.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nYou can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information\nPlease note you can object to our use of your information to train our models in your settings.\nYou have the right to opt-out of any marketing communications we may send at any time and to opt-out of profiling for purposes of direct marketing.\nthen you can withdraw your consent at any time.\nYou have the right to complain to a supervisory authority about our collection and use of your personal information.\nIn France, you can choose to ask us to keep or destroy your personal information, after your death, to a nominated third party.\ncan be exercised by contacting us at https://x.ai/privacy-portal/\nYou may also be able to ask us to disclose your personal information, after your death, to a specified recipient.\nIf you have a SpaceXSI account to access the Service, some of these rights may be exercised through your account.",
+          "detail": "The named rights are: access, correct, update or request deletion; a correction request where Output contains inaccurate personal information; objecting to processing based on legitimate interests; restriction; portability; objecting to training in settings; opting out of marketing and of profiling for direct marketing; withdrawing consent; complaining to a supervisory authority; and, in France, instructions to keep, destroy or disclose personal information after death. Some rights may be exercised through a SpaceXSI account, and others through https://x.ai/privacy-portal/; consent to sharing the visitor identifier with Anysphere can be withdrawn in the cookie settings, and rights over it exercised with SpaceXSI or Anysphere.",
+          "quote": "You may access, correct, update, or request deletion of your personal information.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nYou can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information\nPlease note you can object to our use of your information to train our models in your settings.\nYou have the right to opt-out of any marketing communications we may send at any time and to opt-out of profiling for purposes of direct marketing.\nthen you can withdraw your consent at any time.\nYou have the right to complain to a supervisory authority about our collection and use of your personal information.\nIn France, you can choose to ask us to keep or destroy your personal information, after your death, to a nominated third party.\ncan be exercised by contacting us at https://x.ai/privacy-portal/\nYou may also be able to ask us to disclose your personal information, after your death, to a specified recipient.\nIf you have a SpaceXSI account to access the Service, some of these rights may be exercised through your account.\nThis is based on your consent, which you give by allowing both advertising (Targeting) and analytics (Performance) cookies on grok.com and can withdraw at any time in your cookie settings\nYou can exercise your rights over the identifier by contacting us (see section 12 of the main Privacy Policy) or by contacting Anysphere.",
           "clause_ref": "13.4 Your rights",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_default",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         }
       ],
       "label": "Free",
@@ -460,8 +460,8 @@
           "clause_ref": "2. Personal information we collect: User Content; 3. How we may use personal information",
           "retrieved_at": "2026-10-20",
           "category": "permitted_default",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "training_outputs",
@@ -473,8 +473,8 @@
           "clause_ref": "2. User Content; 3. How we may use personal information",
           "retrieved_at": "2026-10-20",
           "category": "permitted_default",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "human_review",
@@ -484,49 +484,49 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "retention_period",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
           "answer": "Within 30 days for deleted conversations, deleted accounts and Private Chat; otherwise as long as there is an ongoing legitimate business need.",
-          "detail": "The policy states that deleted conversations, deleted accounts and Private Chat conversations are deleted within 30 days unless they need to be kept longer for legal, compliance or safety purposes. The policy permits keeping other personal information where there is an ongoing legitimate business need, and longer for legal reasons such as court orders or ongoing legal claims.",
-          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nif we receive a court order, we would retain your information for longer than our usual retention periods\nwe would retain your information if there was an ongoing legal claim and the information was relevant to the claim",
+          "detail": "The policy states that deleted conversations, deleted accounts and Private Chat conversations are deleted within 30 days unless they need to be kept longer for legal, compliance or safety purposes. The policy permits keeping other personal information where there is an ongoing legitimate business need, and longer for legal reasons such as court orders or ongoing legal claims. A visitor identifier shared with Anysphere may be kept by Anysphere in a cookie on cursor.com for up to 7 days.",
+          "quote": "We retain your personal information where we have an ongoing legitimate business need to do so.\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nif we receive a court order, we would retain your information for longer than our usual retention periods\nwe would retain your information if there was an ongoing legal claim and the information was relevant to the claim\nWhere a visitor identifier is shared with Anysphere as described in section 4, Anysphere may keep it in a cookie on cursor.com for up to 7 days.",
           "clause_ref": "5. Retention of personal information",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "stated",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "deletion_effective",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
           "answer": "Generally, yes, the policy states deleted conversations and accounts are deleted within 30 days unless needed for legal, compliance or safety purposes.",
-          "detail": "The policy states that if the user deletes conversations or the account, the data is deleted within 30 days, with an exception for legal, compliance or safety purposes. Personal information may be exempt from requests, for example to comply with legal obligations or for legal claims, and de-identified or pseudoanonymized information may be kept and used.",
-          "quote": "if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nWe will maintain and use pseudoanonymized or de-identified information in pseudoanonymized or de-identified form\nPlease note, however, that your personal information may be exempt from such requests in certain circumstances, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.",
+          "detail": "The policy states that if the user deletes conversations or the account, the data is deleted within 30 days, with an exception for legal, compliance or safety purposes. Personal information may be exempt from requests, for example to comply with legal obligations or for legal claims, and de-identified or pseudoanonymized information may be kept and used. Turning cookies off stops further sharing with Anysphere, but the policy states it is not a way to remove an identifier already shared, and a record Anysphere has already made is not removed.",
+          "quote": "if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.\nWe will maintain and use pseudoanonymized or de-identified information in pseudoanonymized or de-identified form\nPlease note, however, that your personal information may be exempt from such requests in certain circumstances, for example if we need to keep using your information to comply with our own legal obligations or to establish, exercise or defend legal claims.\nTurning the advertising or analytics cookies off on grok.com stops further sharing as described in section 4.\nIt does not remove an identifier that has already been shared: the cookie on cursor.com remains for up to 7 days, Anysphere may still record the identifier if you sign in to the app in that time, and a record that has already been made is not removed.",
           "clause_ref": "5. Retention; 3. How we may use personal information",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_conditional",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "third_party_sharing",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
-          "answer": "Generally, yes, the policy permits disclosure to service providers, related companies, in business transfers, for legal purposes and to third parties the user interacts with.",
-          "detail": "The named recipients are: contracted service providers (hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services); other companies in connection with a merger, financing, acquisition, bankruptcy or similar transaction; recipients for legal purposes; related companies; and third parties the user interacts with or shares with, such as through the X platform. Information shared with third parties is governed by their own terms and policies.",
-          "quote": "To our contracted service providers: To assist in providing the Service to you or performing business operations, we provide your personal information to service providers including providers of hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services\nIn connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company.\nTo our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.\nTo third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party’s terms and policies.\nFor legal purposes: To (i) comply with laws or to respond to lawful requests and legal process",
+          "answer": "Generally, yes, the policy permits disclosure to service providers, related companies, in business transfers, for legal purposes, to third parties the user interacts with, and to Anysphere.",
+          "detail": "The named recipients are: contracted service providers (hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services); other companies in connection with a merger, financing, acquisition, bankruptcy or similar transaction; recipients for legal purposes; related companies; third parties the user interacts with or shares with, such as through the X platform; and Anysphere. When advertising and analytics cookies are both on for grok.com and the Grok Bot desktop app is downloaded there, the visitor identifier stored in the browser may be shared with Anysphere, which operates the app's sign-in on cursor.com, to measure which visits and ads lead to downloads and sign-ins; Anysphere's privacy policy applies to its handling of the identifier.",
+          "quote": "To our contracted service providers: To assist in providing the Service to you or performing business operations, we provide your personal information to service providers including providers of hosting, cloud, analytics, content delivery, support and safety monitoring, payment and transaction, and other technology services\nIn connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company.\nTo our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.\nTo third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party’s terms and policies.\nFor legal purposes: To (i) comply with laws or to respond to lawful requests and legal process\nTo Anysphere: If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, which operates the app’s sign-in on cursor.com, so that we and Anysphere can measure which visits and ads lead to Grok Bot downloads and sign-ins to the app.\nAnysphere’s privacy policy applies to its handling of the identifier.",
           "clause_ref": "4. How we may disclose personal information",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_default",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "output_ownership",
@@ -536,23 +536,23 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "user_controls",
           "document": "SpaceXSI Privacy Policy",
           "source_url": "https://x.ai/legal/privacy-policy",
           "answer": "Generally, yes, the policy names access, correction, deletion and other rights, depending on where the user is located.",
-          "detail": "The named rights are: access, correct, update or delete personal information; a correction request where Output contains inaccurate personal information; withdrawing consent; requests through an Authorized Agent; freedom from discrimination; and appealing a decision on a rights request. The policy also names deleting conversations or the account, Private Chat (conversations deleted within 30 days), consent before precise location is collected, and exercising some rights in the Service, others through https://x.ai/privacy-portal/.",
-          "quote": "Depending on where you are located and subject to applicable legal exceptions, you may have certain rights in relation to your personal information.\nYou may have the right to request to access, correct, update or delete your personal information, subject to certain applicable legal exceptions.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nthen you can withdraw your consent at any time.\nThe right to submit certain privacy requests through an Authorized Agent.\nThe right to be free from discrimination for exercising the rights afforded to you under applicable privacy laws.\nThe right to appeal a decision we make about your rights request.\nif you choose to delete any or all of your conversations or if you choose to delete your account\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days\nWe obtain your consent prior to collecting precise location information.\nSome of these rights may be exercised in the SpaceXSI Service but for others you will need to submit a request at https://x.ai/privacy-portal/",
+          "detail": "The named rights are: access, correct, update or delete personal information; a correction request where Output contains inaccurate personal information; withdrawing consent; requests through an Authorized Agent; freedom from discrimination; and appealing a decision on a rights request. The policy also names deleting conversations or the account, Private Chat (conversations deleted within 30 days), consent before precise location is collected, exercising some rights in the Service and others through https://x.ai/privacy-portal/, turning off advertising or analytics cookies in the cookie settings to stop sharing a visitor identifier with Anysphere, and a \"Do Not Track\" or Global Privacy Control signal, which also stops that sharing.",
+          "quote": "Depending on where you are located and subject to applicable legal exceptions, you may have certain rights in relation to your personal information.\nYou may have the right to request to access, correct, update or delete your personal information, subject to certain applicable legal exceptions.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nthen you can withdraw your consent at any time.\nThe right to submit certain privacy requests through an Authorized Agent.\nThe right to be free from discrimination for exercising the rights afforded to you under applicable privacy laws.\nThe right to appeal a decision we make about your rights request.\nif you choose to delete any or all of your conversations or if you choose to delete your account\nwhen Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days\nWe obtain your consent prior to collecting precise location information.\nSome of these rights may be exercised in the SpaceXSI Service but for others you will need to submit a request at https://x.ai/privacy-portal/\nYou can turn them off at any time in your cookie settings (see our Cookie Policy), and we then stop sharing the identifier in this way.\nWhen your browser sends a \"Do Not Track\" or Global Privacy Control signal, we do not share your visitor identifier with Anysphere in the way described in section 4.",
           "clause_ref": "9. Privacy rights and choices; 5. Retention; 2. Location data",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_conditional",
-          "checked_version_sha": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "training_inputs",
@@ -564,8 +564,8 @@
           "clause_ref": "13.2 Legal basis; 13.4 Your rights",
           "retrieved_at": "2026-10-20",
           "category": "permitted_default",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "training_outputs",
@@ -575,10 +575,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "human_review",
@@ -588,10 +588,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "retention_period",
@@ -601,10 +601,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "deletion_effective",
@@ -616,21 +616,21 @@
           "clause_ref": "13.4 Your rights",
           "retrieved_at": "2026-10-20",
           "category": "permitted_conditional",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "third_party_sharing",
           "document": "Europe Privacy Policy Addendum",
           "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
-          "answer": "Generally, yes, the addendum names sharing parts of Input Data with Brave Software and use of listed service providers and payment processors.",
-          "detail": "The addendum states parts of Input Data are shared with Brave Software, Inc. to include Brave's search results. It names Google Payments, Apple Pay and Stripe for payment processing, and service providers listed on the subprocessor page. It states all personal information is processed in the United States.",
-          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.\nWe have Google Payments, Apple Pay and Stripe conduct payment processing services\nWe use service providers that may be involved in processing personal information as listed on our subprocessor page.\nWe process all of your personal information in the United States, where we maintain our primary data centers.",
+          "answer": "Generally, yes, the addendum names sharing parts of Input Data with Brave Software, a visitor identifier with Anysphere with consent, and use of service providers.",
+          "detail": "The addendum states parts of Input Data are shared with Brave Software, Inc. to include Brave's search results, and names Google Payments, Apple Pay and Stripe for payment processing and service providers listed on the subprocessor page. Where the user has consented by allowing both advertising and analytics cookies and then downloads the Grok Bot desktop app on grok.com, the visitor identifier may be shared with Anysphere, which is based in the USA. It states all personal information is processed in the United States.",
+          "quote": "We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service.\nWe have Google Payments, Apple Pay and Stripe conduct payment processing services\nWe use service providers that may be involved in processing personal information as listed on our subprocessor page.\nWe process all of your personal information in the United States, where we maintain our primary data centers.\nWhere you have consented as described in section 13.2 and then download the Grok Bot desktop app on grok.com, we may share the visitor identifier with Anysphere, which is based in the USA and operates the app’s sign-in on cursor.com.",
           "clause_ref": "13.3 Our service providers",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_default",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "output_ownership",
@@ -640,23 +640,23 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         },
         {
           "dimension": "user_controls",
           "document": "Europe Privacy Policy Addendum",
           "source_url": "https://x.ai/legal/europe-privacy-policy-addendum",
           "answer": "Generally, yes, the addendum names European data rights, including objecting to model training in settings.",
-          "detail": "The named rights are: access, correct, update or request deletion; a correction request where Output contains inaccurate personal information; objecting to processing based on legitimate interests; restriction; portability; objecting to training in settings; opting out of marketing and of profiling for direct marketing; withdrawing consent; complaining to a supervisory authority; and, in France, instructions to keep, destroy or disclose personal information after death. Some rights may be exercised through a SpaceXSI account, and others through https://x.ai/privacy-portal/.",
-          "quote": "You may access, correct, update, or request deletion of your personal information.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nYou can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information\nPlease note you can object to our use of your information to train our models in your settings.\nYou have the right to opt-out of any marketing communications we may send at any time and to opt-out of profiling for purposes of direct marketing.\nthen you can withdraw your consent at any time.\nYou have the right to complain to a supervisory authority about our collection and use of your personal information.\nIn France, you can choose to ask us to keep or destroy your personal information, after your death, to a nominated third party.\ncan be exercised by contacting us at https://x.ai/privacy-portal/\nYou may also be able to ask us to disclose your personal information, after your death, to a specified recipient.\nIf you have a SpaceXSI account to access the Service, some of these rights may be exercised through your account.",
+          "detail": "The named rights are: access, correct, update or request deletion; a correction request where Output contains inaccurate personal information; objecting to processing based on legitimate interests; restriction; portability; objecting to training in settings; opting out of marketing and of profiling for direct marketing; withdrawing consent; complaining to a supervisory authority; and, in France, instructions to keep, destroy or disclose personal information after death. Some rights may be exercised through a SpaceXSI account, and others through https://x.ai/privacy-portal/; consent to sharing the visitor identifier with Anysphere can be withdrawn in the cookie settings, and rights over it exercised with SpaceXSI or Anysphere.",
+          "quote": "You may access, correct, update, or request deletion of your personal information.\nIf Output contains factually inaccurate personal information relating to you, you can submit a correction request\nYou can object to processing of your personal information when our processing is based on our legitimate interests, ask us to restrict processing of your personal information or request portability of your personal information\nPlease note you can object to our use of your information to train our models in your settings.\nYou have the right to opt-out of any marketing communications we may send at any time and to opt-out of profiling for purposes of direct marketing.\nthen you can withdraw your consent at any time.\nYou have the right to complain to a supervisory authority about our collection and use of your personal information.\nIn France, you can choose to ask us to keep or destroy your personal information, after your death, to a nominated third party.\ncan be exercised by contacting us at https://x.ai/privacy-portal/\nYou may also be able to ask us to disclose your personal information, after your death, to a specified recipient.\nIf you have a SpaceXSI account to access the Service, some of these rights may be exercised through your account.\nThis is based on your consent, which you give by allowing both advertising (Targeting) and analytics (Performance) cookies on grok.com and can withdraw at any time in your cookie settings\nYou can exercise your rights over the identifier by contacting us (see section 12 of the main Privacy Policy) or by contacting Anysphere.",
           "clause_ref": "13.4 Your rights",
-          "retrieved_at": "2026-10-20",
+          "retrieved_at": "2026-12-14",
           "category": "permitted_default",
-          "checked_version_sha": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-          "reviewed_at": "2026-12-11"
+          "checked_version_sha": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "reviewed_at": "2026-12-14"
         }
       ],
       "label": "Paid personal (SuperGrok)",
@@ -722,7 +722,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
           "reviewed_at": "2026-12-11"
@@ -800,7 +800,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
           "reviewed_at": "2026-12-11"
@@ -813,7 +813,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
           "reviewed_at": "2026-12-11"
@@ -878,7 +878,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
           "reviewed_at": "2026-12-11"
@@ -955,7 +955,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
           "reviewed_at": "2026-12-11"
@@ -1033,7 +1033,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
           "reviewed_at": "2026-12-11"
@@ -1046,7 +1046,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
           "reviewed_at": "2026-12-11"
@@ -1111,7 +1111,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-11",
+          "retrieved_at": "2026-12-14",
           "category": "not_addressed",
           "checked_version_sha": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
           "reviewed_at": "2026-12-11"
@@ -1163,7 +1163,8 @@
     "Bundled Subscription Terms (referred to in the Consumer Terms for bundled plans) have not been reviewed.",
     "The Acceptable Use Policy and Cookie Policy are referred to but not reviewed, since they don't govern the eight dimensions.",
     "The documents point to Consumer FAQs, Enterprise FAQs and the Help Center for training details. These are help articles, so they are not used as sources.",
-    "Neither the Privacy Policy (which excludes data processed \"on behalf of customers of our business offerings\") nor the DPA (which covers Personal Data provided \"as User Content\") says which document governs data about business users themselves, such as account and billing data."
+    "Neither the Privacy Policy (which excludes data processed \"on behalf of customers of our business offerings\") nor the DPA (which covers Personal Data provided \"as User Content\") says which document governs data about business users themselves, such as account and billing data.",
+    "The Privacy Policy and Europe Addendum (December 11, 2026) add sharing of a grok.com visitor identifier with Anysphere, Inc., which operates the Grok Bot app's sign-in on cursor.com, for download and sign-in measurement; Anysphere's own privacy policy, which governs its handling, is not reviewed."
   ],
   "watch_for": [
     "The Enterprise Terms list previous versions (May 12, 2026; April 10, 2026; earlier). They can be filed through the inbox as history.",
@@ -1175,7 +1176,7 @@
       "status": "ok",
       "hash": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
       "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-14",
       "snapshot_path": "archive/xai-grok/consumer-tos/2026-12-11/text.txt",
       "scope": "full",
       "version_marker": "Updated: October 27, 2026",
@@ -1202,12 +1203,12 @@
     "https://x.ai/legal/privacy-policy": {
       "url": "https://x.ai/legal/privacy-policy",
       "status": "ok",
-      "hash": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-      "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
-      "snapshot_path": "archive/xai-grok/privacy-policy/2026-12-11/text.txt",
+      "hash": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+      "retrieved_at": "2026-12-14",
+      "last_confirmed": "2026-12-14",
+      "snapshot_path": "archive/xai-grok/privacy-policy/2026-12-14/text.txt",
       "scope": "full",
-      "version_marker": "Updated: October 27, 2026",
+      "version_marker": "Updated: December 11, 2026",
       "method": "browser",
       "versions": [
         {
@@ -1225,18 +1226,26 @@
           "path": "archive/xai-grok/privacy-policy/2026-12-11/text.txt",
           "version_marker": "Updated: October 27, 2026",
           "baseline": false
+        },
+        {
+          "date": "2026-12-14",
+          "folder": "2026-12-14",
+          "sha256": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+          "path": "archive/xai-grok/privacy-policy/2026-12-14/text.txt",
+          "version_marker": "Updated: December 11, 2026",
+          "baseline": false
         }
       ]
     },
     "https://x.ai/legal/europe-privacy-policy-addendum": {
       "url": "https://x.ai/legal/europe-privacy-policy-addendum",
       "status": "ok",
-      "hash": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
-      "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
-      "snapshot_path": "archive/xai-grok/europe-privacy-addendum/2026-12-11/text.txt",
+      "hash": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+      "retrieved_at": "2026-12-14",
+      "last_confirmed": "2026-12-14",
+      "snapshot_path": "archive/xai-grok/europe-privacy-addendum/2026-12-14/text.txt",
       "scope": "full",
-      "version_marker": "Effective: August 24, 2026",
+      "version_marker": "Effective: December 11, 2026",
       "method": "browser",
       "versions": [
         {
@@ -1254,6 +1263,14 @@
           "path": "archive/xai-grok/europe-privacy-addendum/2026-12-11/text.txt",
           "version_marker": "Effective: August 24, 2026",
           "baseline": false
+        },
+        {
+          "date": "2026-12-14",
+          "folder": "2026-12-14",
+          "sha256": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
+          "path": "archive/xai-grok/europe-privacy-addendum/2026-12-14/text.txt",
+          "version_marker": "Effective: December 11, 2026",
+          "baseline": false
         }
       ]
     },
@@ -1262,7 +1279,7 @@
       "status": "ok",
       "hash": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
       "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-14",
       "snapshot_path": "archive/xai-grok/enterprise-tos/2026-12-11/text.txt",
       "scope": "full",
       "version_marker": "Updated: October 27, 2026",
@@ -1291,7 +1308,7 @@
       "status": "ok",
       "hash": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd",
       "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-14",
       "snapshot_path": "archive/xai-grok/dpa/2026-12-11/text.txt",
       "scope": "full",
       "version_marker": "Effective: September 22, 2026",
@@ -1318,17 +1335,17 @@
   },
   "hashes": {
     "https://x.ai/legal/terms-of-service": "84882204b1d6b32a3285d2bfb792b1b5e996852a226be7b7e5ed5bb51f6ef6e0",
-    "https://x.ai/legal/privacy-policy": "6594e21c74051ca809645adbd093ce3eeae62f0b6959d5237d3f51972e7a6c9d",
-    "https://x.ai/legal/europe-privacy-policy-addendum": "9720ff4e5c8d854926b07cdf6f265a5847766eaf7449453bcdfa80a58f3bee2f",
+    "https://x.ai/legal/privacy-policy": "47f34ef011f61f04f2a1cf4d40d50e4c774bf085fee3c924343fe8c75e001290",
+    "https://x.ai/legal/europe-privacy-policy-addendum": "7544eb97300f69e06586d8d0b6bdb7f174d0d6771d3f4354b61f9e484d29794f",
     "https://x.ai/legal/terms-of-service-enterprise": "126bb3c098f260e7ad8f88743e6e598581a3e9765d72ba2de507257fc633fedd",
     "https://x.ai/legal/data-processing-addendum": "f8b6e10542071c88ae1e4580422c7243578228f70b71c26ef93d42181c7cb4fd"
   },
   "verification_summary": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-14",
     "quotes_checked": 60,
     "misses": 0,
     "passed": true
   },
   "regional_note": "The Europe Privacy Policy Addendum and the Europe Specific Terms (a section of the Consumer Terms) apply only to users in the EEA, UK and Switzerland.",
-  "retrieved_at": "2026-12-11"
+  "retrieved_at": "2026-12-14"
 }

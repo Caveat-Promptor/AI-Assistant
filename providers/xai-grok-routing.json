@@ -116,7 +116,8 @@
     "Bundled Subscription Terms (referred to in the Consumer Terms for bundled plans) have not been reviewed.",
     "The Acceptable Use Policy and Cookie Policy are referred to but not reviewed, since they don't govern the eight dimensions.",
     "The documents point to Consumer FAQs, Enterprise FAQs and the Help Center for training details. These are help articles, so they are not used as sources.",
-    "Neither the Privacy Policy (which excludes data processed \"on behalf of customers of our business offerings\") nor the DPA (which covers Personal Data provided \"as User Content\") says which document governs data about business users themselves, such as account and billing data."
+    "Neither the Privacy Policy (which excludes data processed \"on behalf of customers of our business offerings\") nor the DPA (which covers Personal Data provided \"as User Content\") says which document governs data about business users themselves, such as account and billing data.",
+    "The Privacy Policy and Europe Addendum (December 11, 2026) add sharing of a grok.com visitor identifier with Anysphere, Inc., which operates the Grok Bot app's sign-in on cursor.com, for download and sign-in measurement; Anysphere's own privacy policy, which governs its handling, is not reviewed."
   ],
   "watch_for": [
     "The Enterprise Terms list previous versions (May 12, 2026; April 10, 2026; earlier). They can be filed through the inbox as history.",
