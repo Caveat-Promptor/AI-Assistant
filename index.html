@@ -110,6 +110,12 @@
   .popover { position: absolute; z-index: 40; max-width: 300px; background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; box-shadow: var(--shadow); padding: 10px 12px; font: 13.5px/1.5 var(--sans); color: var(--muted); font-weight: 400; }
 
   /* below the matrix */
+  .details-link { background: none; border: 0; padding: 0; font: inherit; font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .details-link:hover { color: var(--ink); }
+  .drawer .section-title { margin-top: 22px; }
+  .flag { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .flag a { color: var(--ink); }
+  .flag-note { margin: 6px 0 0; font-size: 13px; color: var(--soft); }
   .section-title { font: 600 19px/1.3 var(--serif); margin: 34px 0 10px; }
   .notes p { margin: 0 0 8px; color: var(--muted); font-size: 14.5px; }
   ul.doclist { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
@@ -157,7 +163,6 @@
 </head>
 <body>
 <div class="wrap">
-  <p class="pub" id="pub"></p>
   <div class="pills" id="providers" role="tablist" aria-label="Providers"></div>
   <main id="main"><p class="status">Loading…</p></main>
   <footer id="footer"></footer>
@@ -198,7 +203,7 @@
   }
   // YYYY-MM-DD read as a local calendar day, so it never shows a day early
   function localDate(s) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
-  function fmtDate(s) { var d = localDate(s); return d ? d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() : ""; }
+  function fmtDate(s) { var d = localDate(s); return d ? MONTHS[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear() : ""; }
   function getJSON(path) { return fetch(path, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(path + ": HTTP " + r.status); return r.json(); }); }
   function polarity(cat) { return cat === "permitted_default" || cat === "permitted_conditional" ? "yes" : cat === "not_permitted" ? "no" : null; }
   function isAddressed(a) { return a.category !== "not_addressed" && a.category !== "not_available"; }
@@ -286,10 +291,9 @@
     return dl;
   }
 
-  function openDrawer(p, tierKey, dim, trigger) {
+  function makeDrawer(title, sub, trigger) {
     lastTrigger = trigger;
     closePopover();
-    var m = cellModel(p, tierKey, dim), dimInfo = DIMENSIONS.filter(function (d) { return d[0] === dim; })[0];
     var layer = document.getElementById("layer");
     layer.textContent = "";
     var backdrop = el("div", { class: "backdrop" });
@@ -298,8 +302,35 @@
     close.addEventListener("click", closeDrawer);
     backdrop.addEventListener("click", closeDrawer);
     drawer.appendChild(close);
-    drawer.appendChild(el("h2", { id: "drawer-title", text: dimInfo[1] }));
-    drawer.appendChild(el("p", { class: "tier", text: (p.display_name || p.provider) + " · " + (p.tiers[tierKey].label || tierKey) }));
+    drawer.appendChild(el("h2", { id: "drawer-title", text: title }));
+    if (sub) drawer.appendChild(el("p", { class: "tier", text: sub }));
+    drawer._backdrop = backdrop; drawer._close = close;
+    return drawer;
+  }
+
+  function showDrawer(drawer) {
+    var layer = document.getElementById("layer");
+    layer.appendChild(drawer._backdrop);
+    layer.appendChild(drawer);
+    document.body.style.overflow = "hidden";
+    requestAnimationFrame(function () { drawer._backdrop.classList.add("open"); drawer.classList.add("open"); drawer._close.focus(); });
+  }
+
+  function flagLink(p, tierKey, dimLabel) {
+    var to = state.config.contact_email;
+    if (!to) return null;
+    var what = (p.display_name || p.provider) + " · " + (p.tiers[tierKey].label || tierKey) + " · " + dimLabel;
+    var href = "mailto:" + to + "?subject=" + encodeURIComponent("Flag an error: " + what) +
+      "&body=" + encodeURIComponent("Answer: " + what + "\nPage: " + location.href + "\n\nWhat looks wrong:\n");
+    return el("div", { class: "flag" }, [
+      el("a", { href: href, text: "Flag an error in this answer →" }),
+      el("p", { class: "flag-note", text: "Opens an email to " + to + " that already names this answer. Nothing is stored on this page." })
+    ]);
+  }
+
+  function openDrawer(p, tierKey, dim, trigger) {
+    var m = cellModel(p, tierKey, dim), dimInfo = DIMENSIONS.filter(function (d) { return d[0] === dim; })[0];
+    var drawer = makeDrawer(dimInfo[1], (p.display_name || p.provider) + " · " + (p.tiers[tierKey].label || tierKey), trigger);
 
     if (m.notLocated) {
       drawer.appendChild(el("p", { class: "note", text: "Not available: the document that governs this plan has not been located, so nothing is reported." }));
@@ -331,11 +362,9 @@
     if (m.addressed && m.addressed.length > 1) {
       drawer.appendChild(el("p", { class: "summary", text: m.consistent ? "Consistent across documents." : "These documents differ." }));
     }
-
-    layer.appendChild(backdrop);
-    layer.appendChild(drawer);
-    document.body.style.overflow = "hidden";
-    requestAnimationFrame(function () { backdrop.classList.add("open"); drawer.classList.add("open"); close.focus(); });
+    var fl = flagLink(p, tierKey, dimInfo[1]);
+    if (fl) drawer.appendChild(fl);
+    showDrawer(drawer);
   }
 
   document.addEventListener("keydown", function (e) {
@@ -379,6 +408,43 @@
     return out;
   }
 
+  function openDetails(p, tiers, allDocs, trigger) {
+    var drawer = makeDrawer("Known gaps and document details", p.display_name || p.provider, trigger);
+    if (p.regional_note) drawer.appendChild(el("p", { class: "regional", text: p.regional_note }));
+    drawer.appendChild(el("h3", { class: "section-title", text: "Documents" }));
+    var ul = el("ul", { class: "doclist" });
+    allDocs.forEach(function (d) {
+      var s = snap(p, d.url) || {}, li = el("li");
+      var used = tiers.filter(function (k) { return (p.tiers[k].governing_document || []).some(function (x) { return x.url === d.url; }); }).map(function (k) { return tierName(p, k); });
+      li.appendChild(el("a", { href: d.url, target: "_blank", rel: "noopener", text: d.name }));
+      li.appendChild(document.createTextNode(" · " + used.join(", ")));
+      if (d.why) li.appendChild(el("div", { class: "why", text: d.why }));
+      var status = !s.snapshot_path ? (s.status === "blocked" ? "Could not be read: the site refuses automated access. Waiting for a hand-saved copy." : "Not yet saved.")
+        : (s.version_marker ? s.version_marker + " · " : "") + "saved " + fmtDate(s.retrieved_at) + (s.last_confirmed && s.last_confirmed !== s.retrieved_at ? " · unchanged as of " + fmtDate(s.last_confirmed) : "") + (s.scope === "excerpt" ? " · only partly read" : "");
+      li.appendChild(el("div", { class: "m", text: status }));
+      if (state.build.texts && s.versions && s.versions.length) {
+        var v = el("div", { class: "m" }, ["Saved versions: "]);
+        s.versions.slice().reverse().forEach(function (x, i) {
+          if (i) v.appendChild(document.createTextNode(", "));
+          v.appendChild(el("a", { href: x.path, target: "_blank", text: fmtDate(x.date) + (x.folder !== x.date ? " (" + x.folder.slice(11) + ")" : "") }));
+        });
+        li.appendChild(v);
+      }
+      ul.appendChild(li);
+    });
+    drawer.appendChild(ul);
+    if ((p.known_gaps || []).length || (p.watch_for || []).length) {
+      drawer.appendChild(el("h3", { class: "section-title", text: "Known gaps and things to watch" }));
+      var g = el("div", { class: "notes" });
+      (p.known_gaps || []).forEach(function (x) { g.appendChild(el("p", { text: x })); });
+      (p.watch_for || []).forEach(function (x) { g.appendChild(el("p", { text: "Watch for: " + x })); });
+      drawer.appendChild(g);
+    }
+
+    drawer.appendChild(el("p", { class: "flag-note", text: state.build.texts ? "Document names at the top of the page link to the copy saved at review time." : "Document names at the top of the page link to the live documents." }));
+    showDrawer(drawer);
+  }
+
   // ---------- page
   function render() {
     var p = state.providers[state.provider], main = document.getElementById("main");
@@ -404,8 +470,9 @@
     });
     line.appendChild(document.createTextNode((allDocs.length ? ", " : "") + "reviewed across " + tiers.length + (tiers.length === 1 ? " tier." : " tiers.") + (p.retrieved_at ? " Reviewed " + fmtDate(p.retrieved_at) + "." : "")));
     card.appendChild(line);
-    card.appendChild(el("p", { class: "hint", text: state.build.texts ? "Document names link to the copy saved at review time." : "Document names link to the live documents." }));
-    if (p.regional_note) card.appendChild(el("p", { class: "regional", text: p.regional_note }));
+    var det = el("button", { class: "details-link", type: "button", text: "Known gaps and document details" });
+    det.addEventListener("click", function () { openDetails(p, tiers, allDocs, det); });
+    card.appendChild(el("p", { class: "hint" }, [det]));
     main.appendChild(mast);
 
     // tier tabs
@@ -465,40 +532,9 @@
     table.appendChild(tbody);
     main.appendChild(el("div", { class: "table-card" }, [table]));
 
-    // documents, gaps (per-tier notes are shown in each tier's drawer)
-    main.appendChild(el("h2", { class: "section-title", text: "Documents" }));
-    var ul = el("ul", { class: "doclist" });
-    allDocs.forEach(function (d) {
-      var s = snap(p, d.url) || {}, li = el("li");
-      var used = tiers.filter(function (k) { return (p.tiers[k].governing_document || []).some(function (x) { return x.url === d.url; }); }).map(function (k) { return tierName(p, k); });
-      li.appendChild(el("a", { href: d.url, target: "_blank", rel: "noopener", text: d.name }));
-      li.appendChild(document.createTextNode(" · " + used.join(", ")));
-      if (d.why) li.appendChild(el("div", { class: "why", text: d.why }));
-      var status = !s.snapshot_path ? (s.status === "blocked" ? "Could not be read: the site refuses automated access. Waiting for a hand-saved copy." : "Not yet saved.")
-        : (s.version_marker ? s.version_marker + " · " : "") + "saved " + fmtDate(s.retrieved_at) + (s.last_confirmed && s.last_confirmed !== s.retrieved_at ? " · unchanged as of " + fmtDate(s.last_confirmed) : "") + (s.scope === "excerpt" ? " · only partly read" : "");
-      li.appendChild(el("div", { class: "m", text: status }));
-      if (state.build.texts && s.versions && s.versions.length) {
-        var v = el("div", { class: "m" }, ["Saved versions: "]);
-        s.versions.slice().reverse().forEach(function (x, i) {
-          if (i) v.appendChild(document.createTextNode(", "));
-          v.appendChild(el("a", { href: x.path, target: "_blank", text: fmtDate(x.date) + (x.folder !== x.date ? " (" + x.folder.slice(11) + ")" : "") }));
-        });
-        li.appendChild(v);
-      }
-      ul.appendChild(li);
-    });
-    main.appendChild(ul);
-    if ((p.known_gaps || []).length || (p.watch_for || []).length) {
-      main.appendChild(el("h2", { class: "section-title", text: "Known gaps and things to watch" }));
-      var g = el("div", { class: "notes" });
-      (p.known_gaps || []).forEach(function (x) { g.appendChild(el("p", { text: x })); });
-      (p.watch_for || []).forEach(function (x) { g.appendChild(el("p", { text: "Watch for: " + x })); });
-      main.appendChild(g);
-    }
-
     // disclaimer
     var disc = el("div", { class: "disclaimer" }, [el("div", { class: "stack" }, [el("div", { class: "card" }, [el("p", {
-      text: "This review is generated from " + name + "'s published notices" + (p.retrieved_at ? ", retrieved on " + fmtDate(p.retrieved_at) : "") + ". It reports what those documents permit. It is general information, not legal advice, and not a statement about what the company does in practice. It may contain errors or omissions, and no liability is accepted for any mistake in it or for any decision made on the basis of it. Notices change; check the retrieval date and read the documents themselves."
+      text: "This review is generated from " + name + "'s published notices" + (p.retrieved_at ? ", retrieved on " + fmtDate(p.retrieved_at) : "") + ". It reports what those documents permit. It is general information, not legal advice, and not a statement about what the company does in practice. It may contain errors or omissions, and no liability is accepted for any mistake in it or for any decision made on the basis of it. Notices change; check the retrieval date and read the documents themselves." + (state.config.contact_email ? " Questions or corrections: " + state.config.contact_email + "." : "")
     })])])]);
     main.appendChild(disc);
   }
@@ -519,15 +555,11 @@
   }
 
   function renderFooter() {
-    var c = state.config, f = document.getElementById("footer");
-    var pub = c.publication_url ? el("a", { href: c.publication_url, text: c.publication }) : document.createTextNode(c.publication || "");
-    f.appendChild(el("p", null, ["Published by ", pub, ". Every answer rests on a verbatim quote checked against a dated saved copy of the document; where no passage is found, the answer is “Not addressed”."]));
-    if (state.build.built_at) f.appendChild(el("p", { text: "Built " + fmtDate(state.build.built_at) + "." }));
+    // footer intentionally empty (2026-12-14)
   }
 
   getJSON("config.json").then(function (config) {
     state.config = config;
-    document.getElementById("pub").textContent = (config.publication || "") + (config.title ? " · " + config.title : "");
     return Promise.all([
       getJSON("build.json").catch(function () { return { texts: true }; }),
       Promise.all(config.providers.map(function (id) {
