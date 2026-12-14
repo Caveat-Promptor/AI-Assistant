@@ -465,15 +465,7 @@
     table.appendChild(tbody);
     main.appendChild(el("div", { class: "table-card" }, [table]));
 
-    // notes, documents, gaps
-    var noteOrder = [], noteTiers = {};
-    shown.forEach(function (k) { (p.tiers[k].notes || []).forEach(function (n) { if (!noteTiers[n]) { noteTiers[n] = []; noteOrder.push(n); } noteTiers[n].push(tierName(p, k)); }); });
-    if (noteOrder.length) {
-      main.appendChild(el("h2", { class: "section-title", text: "Notes" }));
-      var nb = el("div", { class: "notes" });
-      noteOrder.forEach(function (n) { nb.appendChild(el("p", { text: (shown.length > 1 && noteTiers[n].length < shown.length ? noteTiers[n].join(", ") + ": " : "") + n })); });
-      main.appendChild(nb);
-    }
+    // documents, gaps (per-tier notes are shown in each tier's drawer)
     main.appendChild(el("h2", { class: "section-title", text: "Documents" }));
     var ul = el("ul", { class: "doclist" });
     allDocs.forEach(function (d) {
@@ -506,7 +498,7 @@
 
     // disclaimer
     var disc = el("div", { class: "disclaimer" }, [el("div", { class: "stack" }, [el("div", { class: "card" }, [el("p", {
-      text: "This review is generated from " + name + "'s published notices" + (p.retrieved_at ? ", retrieved on " + fmtDate(p.retrieved_at) : "") + ". It reports what those documents permit. It is general information, not legal advice, and not a statement about what the company does in practice. Notices change; check the retrieval date."
+      text: "This review is generated from " + name + "'s published notices" + (p.retrieved_at ? ", retrieved on " + fmtDate(p.retrieved_at) : "") + ". It reports what those documents permit. It is general information, not legal advice, and not a statement about what the company does in practice. It may contain errors or omissions, and no liability is accepted for any mistake in it or for any decision made on the basis of it. Notices change; check the retrieval date and read the documents themselves."
     })])])]);
     main.appendChild(disc);
   }
