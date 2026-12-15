@@ -31,7 +31,7 @@
     }
   },
   "known_gaps": [
-    "Not reviewed: the Acceptable Use Policy (usage rules) and the SMS/Text Messaging Terms, which the Terms incorporate by reference for text messages.",
+    "Not reviewed: the Acceptable Use Policy (usage rules) and the SMS/RCS/Text Messaging Terms, which the Terms incorporate by reference for text messages.",
     "Human review is \"Not addressed\": the Terms say calls \"may be recorded and processed for quality assurance\" and refer to material \"flagged for safety review\", but neither document says people read conversations."
   ],
   "watch_for": [

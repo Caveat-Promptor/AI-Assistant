@@ -14,7 +14,8 @@
           "clause_ref": "3. Using Instinct: Materials",
           "retrieved_at": "2026-12-11",
           "category": "permitted_default",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "training_outputs",
@@ -26,7 +27,8 @@
           "clause_ref": "3. Using Instinct: Inputs, outputs, and actions; Materials",
           "retrieved_at": "2026-12-11",
           "category": "permitted_default",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "human_review",
@@ -36,9 +38,10 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-14",
+          "retrieved_at": "2026-12-15",
           "category": "not_addressed",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "retention_period",
@@ -50,7 +53,8 @@
           "clause_ref": "3. Using Instinct: Third party services and materials",
           "retrieved_at": "2026-12-11",
           "category": "stated",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "deletion_effective",
@@ -62,7 +66,8 @@
           "clause_ref": "10. Termination of license and your account; 3. Third party services and materials",
           "retrieved_at": "2026-12-11",
           "category": "permitted_conditional",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "third_party_sharing",
@@ -74,7 +79,8 @@
           "clause_ref": "3. Third party services and materials; Actions and user oversight; 7. Usage data",
           "retrieved_at": "2026-12-11",
           "category": "permitted_default",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "output_ownership",
@@ -86,7 +92,8 @@
           "clause_ref": "3. Using Instinct: Materials",
           "retrieved_at": "2026-12-11",
           "category": "permitted_conditional",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "user_controls",
@@ -98,7 +105,8 @@
           "clause_ref": "3. Using Instinct; 6. Mobile access; 9. Opt out",
           "retrieved_at": "2026-12-11",
           "category": "permitted_default",
-          "checked_version_sha": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae"
+          "checked_version_sha": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "reviewed_at": "2026-12-15"
         },
         {
           "dimension": "training_inputs",
@@ -120,7 +128,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-14",
+          "retrieved_at": "2026-12-15",
           "category": "not_addressed",
           "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
         },
@@ -132,7 +140,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-14",
+          "retrieved_at": "2026-12-15",
           "category": "not_addressed",
           "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
         },
@@ -180,7 +188,7 @@
           "detail": "",
           "quote": "",
           "clause_ref": "",
-          "retrieved_at": "2026-12-14",
+          "retrieved_at": "2026-12-15",
           "category": "not_addressed",
           "checked_version_sha": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
         },
@@ -224,7 +232,7 @@
     "free"
   ],
   "known_gaps": [
-    "Not reviewed: the Acceptable Use Policy (usage rules) and the SMS/Text Messaging Terms, which the Terms incorporate by reference for text messages.",
+    "Not reviewed: the Acceptable Use Policy (usage rules) and the SMS/RCS/Text Messaging Terms, which the Terms incorporate by reference for text messages.",
     "Human review is \"Not addressed\": the Terms say calls \"may be recorded and processed for quality assurance\" and refer to material \"flagged for safety review\", but neither document says people read conversations."
   ],
   "watch_for": [
@@ -235,10 +243,10 @@
     "https://instinct.com/terms": {
       "url": "https://instinct.com/terms",
       "status": "ok",
-      "hash": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
-      "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-14",
-      "snapshot_path": "archive/instinct/terms/2026-12-11/text.txt",
+      "hash": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+      "retrieved_at": "2026-12-15",
+      "last_confirmed": "2026-12-15",
+      "snapshot_path": "archive/instinct/terms/2026-12-15/text.txt",
       "scope": "full",
       "version_marker": "Last revised on November 17, 2026",
       "method": "http",
@@ -250,6 +258,14 @@
           "path": "archive/instinct/terms/2026-12-11/text.txt",
           "version_marker": "Last revised on November 17, 2026",
           "baseline": false
+        },
+        {
+          "date": "2026-12-15",
+          "folder": "2026-12-15",
+          "sha256": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
+          "path": "archive/instinct/terms/2026-12-15/text.txt",
+          "version_marker": "Last revised on November 17, 2026",
+          "baseline": false
         }
       ]
     },
@@ -258,7 +274,7 @@
       "status": "ok",
       "hash": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c",
       "retrieved_at": "2026-12-11",
-      "last_confirmed": "2026-12-14",
+      "last_confirmed": "2026-12-15",
       "snapshot_path": "archive/instinct/privacy-policy/2026-12-11/text.txt",
       "scope": "full",
       "version_marker": "Last revised on December 1, 2026",
@@ -276,10 +292,10 @@
     }
   },
   "hashes": {
-    "https://instinct.com/terms": "b8f200d9823da22ddd747d88443a2f898e345d8aed8685f944eb96d39d4372ae",
+    "https://instinct.com/terms": "46678447a4cb3c4c9e596f17cb726e9dcf98b2b9d1586868427ff6f5fdb6fb06",
     "https://instinct.com/privacy-policy": "171c5b344e44bd3938f7bff925a68120ca332f89eee38766e407d233b7f1a98c"
   },
-  "retrieved_at": "2026-12-14",
+  "retrieved_at": "2026-12-15",
   "verification_summary": {
     "checked_at": "2026-12-14",
     "quotes_checked": 12,
