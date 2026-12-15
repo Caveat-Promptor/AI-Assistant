@@ -72,7 +72,6 @@
   .masthead p { margin: 0 0 6px; color: var(--muted); }
   .masthead .docs-line a { color: var(--ink); }
   .hint { font: 12.5px/1.5 var(--mono); color: var(--soft); }
-  .regional { font-size: 14px; color: var(--muted); font-style: italic; margin-top: 8px !important; }
 
   /* matrix */
   .table-card { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
@@ -110,18 +109,9 @@
   .popover { position: absolute; z-index: 40; max-width: 300px; background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; box-shadow: var(--shadow); padding: 10px 12px; font: 13.5px/1.5 var(--sans); color: var(--muted); font-weight: 400; }
 
   /* below the matrix */
-  .details-link { background: none; border: 0; padding: 0; font: inherit; font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-  .details-link:hover { color: var(--ink); }
-  .drawer .section-title { margin-top: 22px; }
   .flag { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--rule); }
   .flag a { color: var(--ink); }
   .flag-note { margin: 6px 0 0; font-size: 13px; color: var(--soft); }
-  .section-title { font: 600 19px/1.3 var(--serif); margin: 34px 0 10px; }
-  .notes p { margin: 0 0 8px; color: var(--muted); font-size: 14.5px; }
-  ul.doclist { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
-  ul.doclist li { padding: 10px 0; border-bottom: 1px solid var(--rule); }
-  ul.doclist .m { font: 12px/1.6 var(--mono); color: var(--soft); }
-  ul.doclist .why { color: var(--muted); }
   .disclaimer { margin-top: 34px; }
   .disclaimer .card { background: var(--tint); box-shadow: none; }
   .disclaimer .stack::after { display: none; }
@@ -408,43 +398,6 @@
     return out;
   }
 
-  function openDetails(p, tiers, allDocs, trigger) {
-    var drawer = makeDrawer("Known gaps and document details", p.display_name || p.provider, trigger);
-    if (p.regional_note) drawer.appendChild(el("p", { class: "regional", text: p.regional_note }));
-    drawer.appendChild(el("h3", { class: "section-title", text: "Documents" }));
-    var ul = el("ul", { class: "doclist" });
-    allDocs.forEach(function (d) {
-      var s = snap(p, d.url) || {}, li = el("li");
-      var used = tiers.filter(function (k) { return (p.tiers[k].governing_document || []).some(function (x) { return x.url === d.url; }); }).map(function (k) { return tierName(p, k); });
-      li.appendChild(el("a", { href: d.url, target: "_blank", rel: "noopener", text: d.name }));
-      li.appendChild(document.createTextNode(" · " + used.join(", ")));
-      if (d.why) li.appendChild(el("div", { class: "why", text: d.why }));
-      var status = !s.snapshot_path ? (s.status === "blocked" ? "Could not be read: the site refuses automated access. Waiting for a hand-saved copy." : "Not yet saved.")
-        : (s.version_marker ? s.version_marker + " · " : "") + "saved " + fmtDate(s.retrieved_at) + (s.last_confirmed && s.last_confirmed !== s.retrieved_at ? " · unchanged as of " + fmtDate(s.last_confirmed) : "") + (s.scope === "excerpt" ? " · only partly read" : "");
-      li.appendChild(el("div", { class: "m", text: status }));
-      if (state.build.texts && s.versions && s.versions.length) {
-        var v = el("div", { class: "m" }, ["Saved versions: "]);
-        s.versions.slice().reverse().forEach(function (x, i) {
-          if (i) v.appendChild(document.createTextNode(", "));
-          v.appendChild(el("a", { href: x.path, target: "_blank", text: fmtDate(x.date) + (x.folder !== x.date ? " (" + x.folder.slice(11) + ")" : "") }));
-        });
-        li.appendChild(v);
-      }
-      ul.appendChild(li);
-    });
-    drawer.appendChild(ul);
-    if ((p.known_gaps || []).length || (p.watch_for || []).length) {
-      drawer.appendChild(el("h3", { class: "section-title", text: "Known gaps and things to watch" }));
-      var g = el("div", { class: "notes" });
-      (p.known_gaps || []).forEach(function (x) { g.appendChild(el("p", { text: x })); });
-      (p.watch_for || []).forEach(function (x) { g.appendChild(el("p", { text: "Watch for: " + x })); });
-      drawer.appendChild(g);
-    }
-
-    drawer.appendChild(el("p", { class: "flag-note", text: state.build.texts ? "Document names at the top of the page link to the copy saved at review time." : "Document names at the top of the page link to the live documents." }));
-    showDrawer(drawer);
-  }
-
   // ---------- page
   function render() {
     var p = state.providers[state.provider], main = document.getElementById("main");
@@ -470,9 +423,6 @@
     });
     line.appendChild(document.createTextNode((allDocs.length ? ", " : "") + "reviewed across " + tiers.length + (tiers.length === 1 ? " tier." : " tiers.") + (p.retrieved_at ? " Reviewed " + fmtDate(p.retrieved_at) + "." : "")));
     card.appendChild(line);
-    var det = el("button", { class: "details-link", type: "button", text: "Known gaps and document details" });
-    det.addEventListener("click", function () { openDetails(p, tiers, allDocs, det); });
-    card.appendChild(el("p", { class: "hint" }, [det]));
     main.appendChild(mast);
 
     // tier tabs
